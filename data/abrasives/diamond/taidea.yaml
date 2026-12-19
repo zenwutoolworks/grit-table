@@ -1,0 +1,36 @@
+meta:
+  brand: Taidea
+  line: Diamond sharpening stone
+  type: diamond
+  grading_system: mesh+micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Taidea bench-stone spec pages (mesh number + published micron)"
+    url: "https://www.taidea.com/sharpening-stone/diamond-sharpening-stone-0831.html"
+    verified: "2026-06-29"
+entries:
+  - id: taidea-360
+    label: "360 mesh"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 29 }
+      spread: { kind: none }
+    notes: "Maker states 29 micron for 360 mesh. Runs finer than FEPA-D for the same mesh, but the maker publishes the micron, so B. Electroplated diamond."
+  - id: taidea-600
+    label: "600 mesh"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "Maker states 20 micron for 600 mesh. Runs finer than FEPA-D for the same mesh, but the maker publishes the micron, so B. Electroplated diamond."
+  - id: taidea-1000
+    label: "1000 mesh"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "Maker states 15 micron for 1000 mesh. Runs finer than FEPA-D for the same mesh, but the maker publishes the micron, so B. Electroplated diamond."

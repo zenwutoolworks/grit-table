@@ -1,0 +1,68 @@
+meta:
+  brand: CKTG (Ken Schwartz)
+  line: CBN emulsion / spray
+  type: compound
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "CKTG/Ken Schwartz CBN emulsion + spray; grade label is the median micron (dedicated product pages for 0.5 and 1)"
+    url: "https://www.chefknivestogo.com/ckcbnsp1mi.html"
+    verified: "2026-06-29"
+entries:
+  - id: cbn-emul-0.1
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. Cubic boron nitride (CBN) in emulsion; finest grade."
+  - id: cbn-emul-0.25
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. CBN."
+  - id: cbn-emul-0.5
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "Maker-stated micron (dedicated spray product page). CBN."
+  - id: cbn-emul-1
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Maker-stated micron (dedicated spray product page). CBN."
+  - id: cbn-emul-3
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. CBN."
+  - id: cbn-emul-6
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. CBN."
+  - id: cbn-emul-8
+    label: "8 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 8 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. CBN. Coarser grades (16/30/45/80) also exist in the CKTG list."

@@ -1,0 +1,32 @@
+# ZenSharp diamond cards. Diamonds sit on PET with a thin magnetic steel
+# backing. The precision-milled aluminum base sets the assembled flatness
+# (0.015 mm tolerance). Sizes are maker figures with no published spread.
+# Separate strop cards are outside this diamond line.
+meta:
+  brand: ZenSharp
+  line: Diamond card
+  type: diamond
+  grading_system: micron-native
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "ZenSharp Sharpening System: grade name plus the micron marked on each card"
+    url: "https://zenwutoolworks.com/products/zensharp-sharpening-system"
+    verified: "2026-06-27"
+entries:
+  - id: zensharp-coarse
+    label: "Coarse (45 µm)"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 45 }, spread: { kind: none } }
+    notes: "The coarse card."
+  - id: zensharp-medium
+    label: "Medium (20 µm)"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 20 }, spread: { kind: none } }
+    notes: "The everyday card."
+  - id: zensharp-fine
+    label: "Fine (9 µm)"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 9 }, spread: { kind: none } }
+    notes: "Enough to finish an edge for most woodworking."
+  - id: zensharp-ultrafine
+    label: "Ultra-fine (3 µm)"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 3 }, spread: { kind: none } }
+    notes: "For sushi knives and the finest finish."

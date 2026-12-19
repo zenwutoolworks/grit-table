@@ -1,0 +1,47 @@
+# India oilstones (Norton / Saint-Gobain, aluminum oxide, oil-filled).
+# Sold by grade name (Coarse / Medium / Fine), not a printed grit number.
+# Norton does NOT publish a micron particle size. The grade-to-grit mapping
+# (Coarse 100, Medium 150-180, Fine 320-400, depending on the source) is
+# well attested, but micron here is a CONVERSION ESTIMATE from that grit label
+# using the ANSI/CAMI scale, so tier C-estimated, not B-manufacturer.
+#
+# Grit labels attested by Sharpening Supplies (consistent with Norton catalog
+# language): India Coarse ~ 100, Medium ~ 150-180, Fine ~ 320.
+# micron from the CAMI/ANSI conversion in data/standards/cami.yaml. Recorded as
+# ranges to reflect the source disagreement on the grade-to-grit mapping.
+meta:
+  brand: Norton
+  line: India
+  type: oilstone
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Grit labels from Sharpening Supplies 'What Grit is a Norton Fine/Medium/Coarse'; micron is a CAMI-scale conversion estimate (no Norton-published micron exists)."
+    url: "https://www.sharpeningsupplies.com/blogs/articles/what-grit-is-a-norton-fine-medium-and-coarse"
+    verified: "2026-06-25"
+entries:
+  - id: india-coarse
+    label: "India Coarse"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 128.5 }
+      spread: { kind: range, min: 116, max: 141 }
+    notes: "Grade ~ CAMI 100-120 by attested grit label; micron from CAMI conversion (CAMI 100 = 141, 120 = 116 um). No Norton-published micron."
+  - id: india-medium
+    label: "India Medium"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 79.5 }
+      spread: { kind: range, min: 66, max: 93 }
+    notes: "Grade ~ CAMI 150-180; micron from CAMI conversion (150 = 93, 180 = 78, 220 = 66 um). Sources split between 150 and 180 for Medium."
+  - id: india-fine
+    label: "India Fine"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 29.8 }
+      spread: { kind: range, min: 23.6, max: 36 }
+    notes: "Grade ~ CAMI 320-400; micron from CAMI conversion (320 = 36, 400 = 23.6 um). Conversion estimate, not measured."

@@ -1,0 +1,66 @@
+# Belgian Coticule and Belgian Blue Whetstone (Ardennes, Stavelot Massif).
+# Two stones from one quarry layer in Lierneux, Belgium. The coticule is the
+# yellow seam, the Belgian Blue (BBW) the blue-purple slate that sandwiches it.
+# Both cut with the SAME abrasive: spessartine garnet (a manganese garnet)
+# embedded in a phyllosilicate matrix. The coticule is the one natural in this
+# table with a defensible MEASURED micron band, because the garnet has been
+# sized petrographically.
+#
+# WHY A RANGE, NOT A POINT: a coticule is not graded to a particle standard. The
+# garnets sit in a clay matrix at 30-45 percent by volume; the working slurry is
+# modulated by water, dilution, and rubbing a slurry stone, so the stone operates
+# across a band of effective fineness. The honest figure is the measured garnet
+# size band, recorded as {min,max}.
+#
+# MEASURED SOURCE (this is why coticule is tier A, not C): Baijot, Hatert and
+# Fransolet (2011), "Mineralogical and geochemical study of pseudocoticule from
+# the Stavelot Massif, Ardennes (Belgium), and redefinition of coticule",
+# European Journal of Mineralogy 23(4):633-644, DOI 10.1127/0935-1221/2011/0023-2115.
+# That peer-reviewed petrographic study redefines whetstone-grade coticule by its
+# spessartine grains (>=85 mol percent Sps) at 5 to 20 um. This is a measured
+# population figure, not a maker spec. (Science of Sharp separately imaged one
+# stone's garnet at 5 to 10 um, a single-specimen microscopy anecdote that sits
+# inside the measured band, not relied on as the band itself.) Manufacturer
+# Ardennes-Coticule publishes garnet CONTENT (30 to 45 percent) and an explicit
+# "no fixed grit rating" position, but no micron, so the micron citation is the
+# academic paper.
+#
+# BBW shares the garnet and the layer but has fewer, larger garnets at lower
+# concentration. No peer-reviewed micron isolates the BBW garnet specifically, so
+# BBW stays tier C-estimated with a wide range, NOT inheriting the coticule band.
+meta:
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Coticule garnet 5-20 um measured petrographically: Baijot, Hatert, Fransolet (2011), Eur. J. Mineral. 23(4):633-644, DOI 10.1127/0935-1221/2011/0023-2115 (whetstone-grade spessartine grains). Garnet content 30-45 percent and no-fixed-grit position from maker Ardennes-Coticule."
+    url: "https://doi.org/10.1127/0935-1221/2011/0023-2115"
+    verified: "2026-06-27"
+entries:
+  - id: belgian-coticule
+    label: "Belgian Coticule (yellow)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 12.5 }
+      spread: { kind: range, min: 5, max: 20 }
+    source:
+      tier: A-standard
+      ref: "Baijot, Hatert, Fransolet 2011, Eur. J. Mineral. 23(4):633-644: whetstone-grade coticule spessartine grains 5-20 um (measured petrographic redefinition)."
+      url: "https://doi.org/10.1127/0935-1221/2011/0023-2115"
+      verified: "2026-06-27"
+    notes: "The one natural in the table with a measured micron band. Abrasive is spessartine garnet (>=85 mol percent Sps) at 5-20 um (Baijot et al. 2011, peer-reviewed). Garnet content 30-45 percent by volume (maker Ardennes-Coticule, https://ardennes-coticule.com/blogs/news/ardenne-coticule-sharpening-stones). Maker states no fixed grit: roughly #4000-equivalent with slurry up, #8000-plus on water alone (https://ardennes-coticule.com/pages/faq). Science of Sharp imaged one stone's garnet at 5-10 um, a single-specimen anecdote inside the measured band (https://scienceofsharp.com/2015/03/24/sharp-and-keen-part-2/). The popularly cited 5-15 um is a tightened secondary restatement of the 5-20 um academic figure, not relied on."
+  - id: belgian-blue-whetstone
+    label: "Belgian Blue Whetstone (BBW)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 16 }
+      spread: { kind: range, min: 8, max: 24 }
+    source:
+      tier: C-estimated
+      ref: "No peer-reviewed micron isolates the BBW garnet. Same spessartine garnet and quarry layer as coticule (Baijot et al. 2011 confirms the blue slate strata sandwiching the coticule seam), fewer and larger garnets at lower concentration; range estimated coarser than coticule from that hierarchy. Grit-equivalent ~3000-6000 is community consensus across vendors."
+      url: "https://www.sharpeningsupplies.com/products/ardennes-coticule-belgian-blue-whetstones"
+      verified: "2026-06-27"
+    notes: "Same spessartine garnet abrasive and same quarry layer as the coticule (the blue-purple slate stratum that sandwiches the yellow seam), but fewer, larger garnets at lower concentration, so it cuts coarser and slower. No measured micron specific to BBW exists: a vendor-circulated 10-15 um is uncited folklore likely borrowed from coticule. Range here is inference from the garnet-size hierarchy (coarser than coticule's 5-20 um band), flagged for upgrade. Community grit-equivalent ~3000-6000, varies by source. https://poletoparis.com/what-is-the-grit-of-belgian-blue-whetstone/"

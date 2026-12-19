@@ -1,0 +1,28 @@
+meta:
+  brand: Arashiyama
+  line: Arashiyama
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; no maker micron"
+    url: "https://www.gritomatic.com/products/imanishi-arashiyama-edge-pro"
+    verified: "2026-06-29"
+entries:
+  - id: arashiyama-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#1000 = 10.5 to 12.5). Semi-natural aluminum oxide. Made by Imanishi."
+  - id: arashiyama-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4). Behaves like ~7000 to 8000 but the nominal grade is #6000."

@@ -1,0 +1,93 @@
+# Diamond paste / spray / lapping compound, generic micron progression.
+# These are micron-native: the grade IS the median particle size, so tier is
+# B-manufacturer and micron equals the label. Confirmed as standard real grades
+# across multiple industrial and sharpening lines (Kemet KD-C, Engis Hyprez,
+# UKAM Smart Cut, KME, TechDiamondTools, Eternal Tools, DMT Dia-Spray).
+# The micron-to-grit ("mesh") mapping is NOT standardized and varies a lot
+# between vendors (e.g. 6 micron is called 3000-5000 mesh depending on source),
+# so grit equivalence is deliberately kept out of label and only noted. Color
+# codes are also brand-specific and not standardized; not stored.
+# The 0.05 micron grade in the spec was omitted: no surveyed sharpening or
+# general-lapping line offers it (every line stops at 0.1 micron).
+meta:
+  brand: ""              # generic progression, not a single brand
+  line: Diamond paste / compound
+  type: compound
+  grading_system: micron-native
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "Kemet KD-C and Engis Hyprez diamond compound grade lists (grade = micron)"
+    url: "https://www.kemet-international.com/us/products/diamond-products/diamond-compound-paste"
+    verified: "2026-06-25"
+entries:
+  - id: diamond-paste-90
+    label: "90 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 90 }
+      spread: { kind: none }
+    notes: "Coarsest common paste grade (Kemet, Eternal Tools)."
+  - id: diamond-paste-45
+    label: "45 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+  - id: diamond-paste-15
+    label: "15 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+  - id: diamond-paste-6
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "Grit equivalence disputed: DMT 4000 mesh, Eternal Tools 5000, Kemet ~3000."
+  - id: diamond-paste-3
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Commonly tied to ~8000 mesh."
+  - id: diamond-paste-1
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Commonly tied to ~14000-16000 mesh; mapping is approximate above ~8000."
+  - id: diamond-paste-0.5
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "Grit equivalence 30000-50000 mesh depending on vendor; treat as approximate."
+  - id: diamond-paste-0.25
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    notes: "Grit equivalence 60000-100000 mesh by vendor; approximate."
+  - id: diamond-paste-0.1
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    notes: "Finest standard grade found (Kemet, Engis, KME, UKAM). 0.05 micron not offered by any surveyed line."

@@ -1,0 +1,27 @@
+# Washita (porous, soft natural novaculite, coarser cousin of Soft Arkansas).
+# Kept on its own file because it is a distinct stone class and its micron is
+# the least pinnable of the Arkansas family: specimen-to-specimen variation is
+# extreme (forums report behavior from ~500 to ~8000 grit-equivalent on
+# different specimens). The novaculite crystal grain is the same 3-5 um, but
+# high porosity makes Washita cut far more aggressively than grain size implies.
+#
+# No defensible point micron exists. Recorded as a wide {min,max} range with the
+# reasoning, tier C-estimated.
+meta:
+  type: oilstone
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Kitchen Knife Forums 'effective grit size of natural stones'; BladeForums Washita threads. No published micron; range reflects documented specimen spread."
+    url: "https://www.kitchenknifeforums.com/threads/effective-grit-size-of-natural-stones.70395/"
+    verified: "2026-06-25"
+entries:
+  - id: washita
+    label: "Washita"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 24.5 }
+      spread: { kind: range, min: 14, max: 35 }
+    notes: "Effective ~20-30 um for a typical well-chosen specimen (about 400-800 CAMI). Wide range because Washita is not graded and varies hugely; the high-porosity structure cuts coarser than the 3-5 um novaculite grain. Sources explicitly warn that particle size is not meaningful for natural stones. https://www.bladeforums.com/threads/washita-stone-question.1099718/"

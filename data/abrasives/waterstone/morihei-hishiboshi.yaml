@@ -1,0 +1,60 @@
+meta:
+  brand: Morihei
+  line: Hishiboshi (菱星)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; Morihei publishes no micron"
+    url: "https://hitohira-japan.com/collections/morihei-whetstone"
+    verified: "2026-06-29"
+entries:
+  - id: morihei-500
+    label: "#500"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS. Synthetic plus natural stone powder, non-magnesia, splash and go."
+  - id: morihei-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#1000 = 10.5 to 12.5)."
+  - id: morihei-3000
+    label: "#3000 (Green)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#3000 = 3.5 to 4.5)."
+  - id: morihei-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4)."
+  - id: morihei-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#8000 = 0.9 to 1.5)."
+  - id: morihei-12000
+    label: "#12000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.7 }
+      spread: { kind: none }
+    notes: "C-estimated, maker-convention # above the JIS-defined range; estimate unreliable. The #9000 Karasu is similar."

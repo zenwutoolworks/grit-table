@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Tsushima (対馬)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Tsushima black; dealer states the average slurry abrasive particle size"
+    url: "https://www.hapstone-usa.com/products/tsushima-black-water-stone"
+    verified: "2026-06-29"
+entries:
+  - id: tsushima
+    label: "Tsushima black"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 7.6 }
+      spread: { kind: none }
+    notes: "Dealer states ~7.6 micron average slurry abrasive (Mohs ~8.2), used mainly as a nagura/slurry stone. The printed JIS #4000 label is softer than the measured 7.6 micron (between #2000 and #2500), the usual loose-slurry-cuts-finer effect."

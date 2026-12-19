@@ -1,0 +1,44 @@
+# Crystolon oilstones (Norton / Saint-Gobain, silicon carbide, oil-filled).
+# Sold by grade name (Coarse / Medium / Fine), not a printed grit number.
+# As with India, Norton does NOT publish a micron particle size. Grade-to-grit
+# is attested (Coarse ~ 100-120, Medium ~ 150-180, Fine ~ 320), micron is a
+# CONVERSION ESTIMATE from that grit label, so tier C-estimated.
+#
+# Crystolon (SiC) runs a touch coarser than India (Al2O3) at the same grade name
+# in common attestations (e.g. Coarse Crystolon ~ 120 vs Coarse India ~ 100).
+meta:
+  brand: Norton
+  line: Crystolon
+  type: oilstone
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Grit labels from Sharpening Supplies 'What Grit is a Norton Fine/Medium/Coarse'; micron is a CAMI-scale conversion estimate (no Norton-published micron exists)."
+    url: "https://www.sharpeningsupplies.com/blogs/articles/what-grit-is-a-norton-fine-medium-and-coarse"
+    verified: "2026-06-25"
+entries:
+  - id: crystolon-coarse
+    label: "Crystolon Coarse"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 166.5 }
+      spread: { kind: range, min: 141, max: 192 }
+    notes: "Grade ~ CAMI 80-120 by attested grit label; micron from CAMI conversion (CAMI 80 = 192, 100 = 141 um). No Norton-published micron."
+  - id: crystolon-medium
+    label: "Crystolon Medium"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 97 }
+      spread: { kind: range, min: 78, max: 116 }
+    notes: "Grade ~ CAMI 120-180; micron from CAMI conversion (120 = 116, 180 = 78 um)."
+  - id: crystolon-fine
+    label: "Crystolon Fine"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 44.75 }
+      spread: { kind: range, min: 36, max: 53.5 }
+    notes: "Grade ~ CAMI 240-320; micron from CAMI conversion (240 = 53.5, 320 = 36 um). Conversion estimate, not measured."

@@ -1,0 +1,80 @@
+# Naniwa Diamond (Diamond Pro), resin-bonded multilayer diamond on a metal base.
+# Unlike electroplated single-layer plates, the ~1mm diamond-in-resin layer means
+# the fine grits (3000 / 6000) are genuine finishing grits, woodworker-usable in
+# a bench format. That is the reason it earns a place alongside DMT/Atoma.
+# MICRON IS NONE-PUBLISHED: Naniwa's own page (naniwa-abrasive.com) lists JIS grit
+# numbers only (#400 to #6000), no micron per grit. So every micron here is
+# C-estimated. To stay consistent with the rest of the table, the estimates reuse
+# the JIS-waterstone micron values already used for Naniwa's own Chosera line
+# (community compilation), since Naniwa grades both to the same JIS scale.
+# bond: resin-bonded (the load-bearing distinction from electroplated plates).
+# NOT conformed to FEPA-D (data/standards/fepa-d.yaml): Naniwa Diamond is graded to
+# the JIS waterstone grit scale (#400 to #6000), not the ISO 6106 / FEPA-D D-number
+# grade, and the micron is our JIS-keyed C-estimate. Left as its own estimated JIS
+# point.
+meta:
+  brand: Naniwa
+  line: Diamond (Diamond Pro)
+  type: diamond
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Naniwa lists JIS grit only (no maker micron); micron estimated from the JIS-waterstone scale used for Naniwa's own lines"
+    url: "https://www.naniwa-abrasive.com/product/sharpening_stone/index1.html"
+    verified: "2026-06-27"
+entries:
+  - id: naniwa-diamond-400
+    label: "#400"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #400 (matches Naniwa Chosera 400 community value). No Naniwa-published micron."
+  - id: naniwa-diamond-600
+    label: "#600"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #600 (~18-20 micron on the waterstone scale). No Naniwa-published micron."
+  - id: naniwa-diamond-800
+    label: "#800"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #800 (matches Naniwa Chosera 800 community value). No Naniwa-published micron."
+  - id: naniwa-diamond-1000
+    label: "#1000"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #1000 (~11-12 micron on the waterstone scale). No Naniwa-published micron."
+  - id: naniwa-diamond-3000
+    label: "#3000"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #3000 (matches Naniwa Chosera 3000 community value). Real finishing grit due to multilayer resin bond. No Naniwa-published micron."
+  - id: naniwa-diamond-6000
+    label: "#6000"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS #6000 (~2 micron on the waterstone scale). Finest Naniwa Diamond grade. No Naniwa-published micron."

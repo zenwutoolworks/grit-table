@@ -1,0 +1,60 @@
+meta:
+  brand: Columbia Gorge Stoneworks
+  line: Resin-bonded diamond
+  type: diamond
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "CGSW states the nominal micron as the grade (Gritomatic product page)"
+    url: "https://www.gritomatic.com/products/columbia-gorge-stoneworks-6-x-2-resin-bonded-diamond"
+    verified: "2026-06-29"
+entries:
+  - id: cgsw-160
+    label: "160 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 160 }
+      spread: { kind: none }
+    notes: "Maker states the micron as the grade. US-made resin-bonded diamond. No distribution published."
+  - id: cgsw-80
+    label: "80 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 80 }
+      spread: { kind: none }
+    notes: "Maker-stated micron."
+  - id: cgsw-40
+    label: "40 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    notes: "Maker-stated micron."
+  - id: cgsw-20
+    label: "20 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "Maker-stated micron."
+  - id: cgsw-10
+    label: "10 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 10 }
+      spread: { kind: none }
+    notes: "Maker-stated micron."
+  - id: cgsw-5
+    label: "5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "Maker-stated micron. The sibling Edge Pro Diamond Matrix is the same maker with slightly different, unpublished microns (C-estimated, not listed)."

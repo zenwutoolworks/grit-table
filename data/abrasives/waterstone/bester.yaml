@@ -1,0 +1,64 @@
+# Bester (Imanishi Seito, Kyoto).
+# Imanishi Seito is the OEM behind Bester, Arashiyama (= Takenoko), Kitayama 8000,
+# Beston 500, and its house Ceramic line (see arashiyama.yaml, kitayama.yaml).
+# Imanishi publishes NO particle-size data: its site is not a public technical
+# resource and no distributor reproduces a manufacturer micron. The only published
+# micron-per-grit figures come from Lee Valley's grit chart, which states its own
+# "effective (or actual) micron grit size" (a distributor-assigned comparative value,
+# explicitly not a manufacturer spec and with no disclosed derivation). Every entry
+# here is therefore C-estimated. Lee Valley splits the retail labels: 700/1000/2000
+# are sold as "Bester", the finer 4000/8000 as "Imanishi"; both are the same Imanishi
+# Ceramic family, recorded together here. Grits with no citable figure (220, 500,
+# 1200, 5000) are omitted rather than guessed.
+meta:
+  brand: Imanishi
+  line: Bester (Imanishi Ceramic)
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Lee Valley grit chart, 'effective (or actual) micron grit size' (distributor-assigned, no manufacturer spec exists)"
+    url: "https://www.leevalley.com/en-us/tools/grit-charts"
+    verified: "2026-06-27"
+entries:
+  - id: bester-700
+    label: "#700"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 17 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley 'effective micron' value (sold as Bester 700). Lee Valley states this is a comparative effective-fineness figure, not a manufacturer particle size, and does not disclose its derivation. Reproduced verbatim in the KKF stone-particle-size scan of the same Lee Valley catalogue (not an independent source)."
+  - id: bester-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley 'effective micron' value (sold as Bester 1000)."
+  - id: bester-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.7 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley 'effective micron' value (sold as Bester 2000)."
+  - id: bester-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley 'effective micron' value, listed under the 'Imanishi 4000' label (same Imanishi Ceramic family as Bester)."
+  - id: bester-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley 'effective micron' value, listed under the 'Imanishi 8000' label (same Imanishi Ceramic family as Bester)."

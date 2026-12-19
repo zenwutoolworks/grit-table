@@ -1,0 +1,44 @@
+meta:
+  brand: Smith's
+  line: Synthetic oilstones (DualGrit / Tri-Hone)
+  type: oilstone
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Smith's synthetic oilstones; maker states grit only, no micron; placement is a CAMI/mesh C-estimate"
+    url: "https://smithsproducts.com/8-dualgrit-combination-sharpening-stone/"
+    verified: "2026-06-29"
+entries:
+  - id: smiths-dualgrit-coarse
+    label: "DualGrit Coarse (100)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 141 }
+      spread: { kind: none }
+    notes: "none-published. ~141 micron is a CAMI C-estimate from Smith's 100 grit; synthetic aluminum oxide. Maker states grit only."
+  - id: smiths-dualgrit-fine
+    label: "DualGrit Fine (240)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 53.5 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 240 grit."
+  - id: smiths-trihone-coarse
+    label: "Tri-Hone diamond Coarse (325)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "none-published. Monocrystalline diamond; ~45 micron is a mesh C-estimate from 325 grit (Yellow). Maker states grit only."
+  - id: smiths-trihone-fine
+    label: "Tri-Hone diamond Fine (750)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "none-published. Diamond; ~20 micron mesh C-estimate from 750 grit (Orange)."

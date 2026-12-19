@@ -1,0 +1,314 @@
+# Diamond lapping film. Micron-native: the grade IS the median diamond diameter
+# in microns, so tier B-manufacturer (a maker micron figure; microns do not
+# raise the tier). Covers the 3M diamond family (661X / 668X / 669X) and the
+# generic multi-brand diamond film ladder (Jende, AngstromLap/XYT, etc.).
+# Diamond film cuts MagnaCut / 3V / high-vanadium steels that AlOx and SiC films
+# struggle with, which is the reason it earns its own file separate from the
+# 3M lapping/microfinishing film entry.
+# CODE NOTE: the Phase-1 survey's "868X" diamond film does NOT exist in 3M's
+# catalog. The 3M diamond codes are 661X (base), 668X (PSA-backed), 669X.
+# All monocrystalline diamond, electrostatically coated on polyester backing.
+# bond is left unset: lapping film is a fixed-grit coated medium, not a
+# bonded plate where electroplated-vs-resin changes cut.
+# SPREAD NOTE (checked 2026-06-27 against 3M SKU/product pages, distributors, and a
+# detailed third-party reproduction, brentbeach.ca/Sharpen/3m.html): 3M publishes
+# only the nominal micron grade. It markets a tight, narrow particle-size
+# distribution as the whole point of microfinishing film ("precisely graded",
+# "close tolerance", electrostatically oriented grain) but gives NO numbers: no
+# percentiles, no tolerance band, no max-particle spec, no numbered curve. So
+# spread is kind:none meaning "no published distribution, drawn as a point" -- NOT
+# a claim that the spread is zero. The narrow distribution is claimed, just not
+# quantified; do not invent a band for it.
+meta:
+  brand: ""              # 3M plus multi-brand generic; brand per-entry
+  line: Diamond lapping film
+  type: film
+  grading_system: micron-native
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "3M and multi-brand diamond lapping film listings (grade = micron)"
+    verified: "2026-06-27"
+entries:
+  # --- 3M Diamond Lapping Film 661X / 668X (PSA) : confirmed SKU grades ---
+  - id: 3m-diamond-film-30
+    brand: 3M
+    label: "30 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 661X disc"
+      url: "https://www.3m.com/3M/en_US/p/d/b20002021/"
+      verified: "2026-06-27"
+    notes: "Monocrystalline diamond on polyester. 3M's full diamond ladder spans ~0.1 to 125 micron; the grades entered here are the ones confirmed on 3M SKUs / distributor pages."
+  - id: 3m-diamond-film-15
+    brand: 3M
+    label: "15 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X (PSA) disc, SKU 7010307667"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-9
+    brand: 3M
+    label: "9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X (PSA)"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-6
+    brand: 3M
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X (PSA), SKU 7000044838"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-3
+    brand: 3M
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X / 661X"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-1
+    brand: 3M
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X (PSA), SKU 7000044840"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-0.5
+    brand: 3M
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 668X (PSA), SKU 7000044835"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005101041/"
+      verified: "2026-06-27"
+  - id: 3m-diamond-film-0.1
+    brand: 3M
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Diamond Lapping Film 661X/668X family (stated range 0.1 to 125 micron)"
+      url: "https://www.3m.com/3M/en_US/p/d/b20002021/"
+      verified: "2026-06-27"
+    notes: "Fine end of 3M's stated diamond film range."
+
+  # --- Generic multi-brand diamond film : AngstromLap/XYT 13-grade ladder ---
+  # XYT/AngstromLap publishes the widest standard ladder. Jende's overlapping
+  # 10-grade ladder (0.5 to 80) corroborates. Entered as one generic series.
+  - id: diamond-film-generic-80
+    brand: "AngstromLap/XYT"
+    label: "80 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 80 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+    notes: "Generic multi-brand diamond film ladder (AngstromLap/XYT, Jende). Coarsest standard grade."
+  - id: diamond-film-generic-60
+    brand: "AngstromLap/XYT"
+    label: "60 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-45
+    brand: "AngstromLap/XYT"
+    label: "45 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-30
+    brand: "AngstromLap/XYT"
+    label: "30 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-15
+    brand: "AngstromLap/XYT"
+    label: "15 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-12
+    brand: "AngstromLap/XYT"
+    label: "12 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-9
+    brand: "AngstromLap/XYT"
+    label: "9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-6
+    brand: "AngstromLap/XYT"
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-3
+    brand: "AngstromLap/XYT"
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-1
+    brand: "AngstromLap/XYT"
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-0.5
+    brand: "AngstromLap/XYT"
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-0.3
+    brand: "AngstromLap/XYT"
+    label: "0.3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+  - id: diamond-film-generic-0.1
+    brand: "AngstromLap/XYT"
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "AngstromLap / XYT diamond lapping film specification sheet"
+      url: "https://lapping-film.com/products/lapping_films/diamond_lapping_film__specification_sheet.html"
+      verified: "2026-06-27"
+    notes: "Finest standard generic diamond film grade."

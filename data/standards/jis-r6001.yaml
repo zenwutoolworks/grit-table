@@ -1,0 +1,201 @@
+# JIS R 6001 standard (Japanese Industrial Standard, abrasive grain size).
+# Definitional backbone. This is the microgrit series of JIS R 6001, the scale
+# Japanese waterstones borrow their "#" numbers from. micron is the nominal
+# grain size per the standard. tier A-standard, no brand.
+#
+# The "#" grit number is a label; the micron column is the physical grain size.
+# JIS R 6001 numbers do not line up with CAMI/FEPA at the same digits, so keep each
+# system's own micron value (modern JIS #1000 ds-50 is 11.5 um, not the legacy 1973
+# nominal of 16, and not FEPA P1000 = 18.3).
+#
+# Microgrit series #240 through #8000. JIS R 6001 grades each microgrit by a
+# four-point cumulative (oversize) distribution measured by sedimentation, and by
+# electrical sensing zone (Coulter) for the finest grades:
+#   - ds-0  = maximum particle diameter (coarsest grain), a max.
+#   - ds-3  = diameter at the 3 % cumulative point (coarse-tail), a max.
+#   - ds-50 = median diameter (50 % point), a range.
+#   - ds-94 = diameter at the 94 % cumulative point (fine-tail), a min.
+# (#8000's fine-tail point is the 75 % point, ds-75, not ds-94; noted on that
+# entry.) These map directly onto the schema's percentile spread d3 / d50 / d94.
+# Values below are the published JIS R 6001 ds-3 / ds-50 / ds-94 from two
+# mutually-confirming tables (they agree across all grades): Resonac
+# (Showa Denko) "Morundum MICROGRITS, JIS 6001" and Washington Mills "SiC
+# Particle Sizes (JIS Grit Size)". central.um is the JIS R 6001 ds-50.
+#
+# PRIMARY DOCUMENT (provenance, 2026-06-25): the standard itself is JIS R 6001,
+# "Bonded abrasive grain sizes" (Japanese Industrial Standards Committee). The
+# microgrit "#" grit-number series used by waterstones (#240 to #8000) comes
+# from JIS R 6001:1998; the standard was later revised and split into
+# JIS R 6001-1:2017 (macrogrits F4 to F220) and JIS R 6001-2:2017 (microgrits).
+# The full JIS text is PAYWALLED (no free reproduction of the standard document),
+# so the primary is cited by document number plus its catalog page on the ANSI
+# webstore (https://webstore.ansi.org/standards/jis/jis60011998). The complete
+# ds-3 / ds-50 / ds-94 microgrit table is, however, reproduced verbatim by two
+# authoritative manufacturer datasheets that agree to the decimal, which serve
+# as the freely-accessible verified copy of the JIS table (Washington Mills url
+# in default_source; Resonac/Showa Denko Morundum). The Washington Mills table
+# was re-checked against this file on 2026-06-25 and every ds-3 / ds-50 / ds-94
+# matches exactly (one item of note: the Washington Mills table also lists a
+# #2500 grade at ds-50 5.5 um, which this file deliberately omits, jumping
+# #2000 -> #3000, because the waterstone "#" series in common use skips it; no
+# value discrepancy, just a coverage choice).
+#
+# IMPORTANT (d50 correction): the prior central values in this file were the
+# older JIS 1973 single-value nominal series (e.g. #1000 = 16 um), as reproduced
+# by Zische / Fine-Tools. That series is offset roughly one grade from the
+# JIS R 6001 ds-50 median and does not reconcile with the ds-3 / ds-94 bounds. To
+# keep each entry internally consistent, central.um is now the JIS R 6001 ds-50;
+# the old 1973 nominal is recorded in each entry's notes. The knivesandtools
+# "#1000 = 12 um" figure was the modern ds-50 all along (matches ds-50 11.5).
+#
+# NOTE ON WATERSTONE "#10000+": grades above #8000 (#10000, #12000, #16000,
+# #30000) are MANUFACTURER continuations of the JIS scale, not part of JIS R 6001
+# itself. They are NOT included here. They belong on the individual waterstone
+# brand files (Shapton, Naniwa, etc.) as tier B-manufacturer, since each maker
+# defines its own micron for them.
+meta:
+  type: sandpaper
+  grading_system: jis-r6001
+  phase: 1
+  default_source:
+    tier: A-standard
+    ref: "PRIMARY: JIS R 6001 (Japanese Industrial Standard, Bonded abrasive grain sizes); microgrit grain size distribution ds-0 / ds-3 / ds-50 / ds-94. The # grit series comes from JIS R 6001:1998 (revised 2017 into JIS R 6001-1 macrogrits / -2 microgrits). Full JIS text PAYWALLED (catalog https://webstore.ansi.org/standards/jis/jis60011998); cited by document number. The complete ds-3 / ds-50 / ds-94 table is reproduced verbatim and verified (2026-06-25, matches to the decimal) by Resonac (Showa Denko) Morundum MICROGRITS (JIS 6001) and Washington Mills SiC Particle Sizes (JIS Grit Size, url below), which are the freely-accessible copy of the JIS values."
+    url: "https://www.washingtonmills.com/silicon-carbide/sic-particle-sizes"
+    verified: "2026-06-25"
+entries:
+  - id: jis-r6001-240
+    label: "#240"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 57 }
+      spread: { kind: percentile, d3: 103, d50: 57, d94: 40 }
+    notes: "First microgrit in JIS R 6001 (ds-50 57 +/- 3 um). Prior central value 80 um was the JIS 1973 nominal; replaced with the JIS R 6001 ds-50. d3/d94 are ds-3 (max) / ds-94 (min)."
+  - id: jis-r6001-280
+    label: "#280"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 48 }
+      spread: { kind: percentile, d3: 97, d50: 48, d94: 33 }
+    notes: "ds-50 48 +/- 3 um. Prior central 68 um was the JIS 1973 nominal."
+  - id: jis-r6001-320
+    label: "#320"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 40 }
+      spread: { kind: percentile, d3: 74, d50: 40, d94: 27 }
+    notes: "ds-50 40 +/- 2.5 um. Prior central 57 um was the JIS 1973 nominal."
+  - id: jis-r6001-360
+    label: "#360"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 35 }
+      spread: { kind: percentile, d3: 66, d50: 35, d94: 23 }
+    notes: "ds-50 35 +/- 2 um. Prior central 48 um was the JIS 1973 nominal."
+  - id: jis-r6001-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 30 }
+      spread: { kind: percentile, d3: 58, d50: 30, d94: 20 }
+    notes: "ds-50 30 +/- 2 um. Prior central 40 um was the JIS 1973 nominal."
+  - id: jis-r6001-500
+    label: "#500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 25 }
+      spread: { kind: percentile, d3: 50, d50: 25, d94: 16 }
+    notes: "ds-50 25 +/- 2 um. Prior central 34 um was the JIS 1973 nominal."
+  - id: jis-r6001-600
+    label: "#600"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 20 }
+      spread: { kind: percentile, d3: 43, d50: 20, d94: 13 }
+    notes: "ds-50 20 +/- 1.5 um. Prior central 29 um was the JIS 1973 nominal."
+  - id: jis-r6001-700
+    label: "#700"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 17 }
+      spread: { kind: percentile, d3: 37, d50: 17, d94: 11 }
+    notes: "ds-50 17 +/- 1.3 um. Prior central 24 um was the JIS 1973 nominal."
+  - id: jis-r6001-800
+    label: "#800"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14 }
+      spread: { kind: percentile, d3: 31, d50: 14, d94: 9 }
+    notes: "ds-50 14 +/- 1 um. Prior central 20 um was the JIS 1973 nominal."
+  - id: jis-r6001-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 11.5 }
+      spread: { kind: percentile, d3: 27, d50: 11.5, d94: 7 }
+    notes: "ds-50 11.5 +/- 1 um. Prior central 16 um was the JIS 1973 nominal (Zische); the knivesandtools '#1000 = 12 um' was the modern JIS R 6001 ds-50, which the percentile data confirms."
+  - id: jis-r6001-1200
+    label: "#1200"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 9.5 }
+      spread: { kind: percentile, d3: 23, d50: 9.5, d94: 5.5 }
+    notes: "ds-50 9.5 +/- 0.8 um. Prior central 13 um was the JIS 1973 nominal."
+  - id: jis-r6001-1500
+    label: "#1500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 8 }
+      spread: { kind: percentile, d3: 20, d50: 8, d94: 4.5 }
+    notes: "ds-50 8 +/- 0.6 um. Prior central 10 um was the JIS 1973 nominal."
+  - id: jis-r6001-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 6.7 }
+      spread: { kind: percentile, d3: 17, d50: 6.7, d94: 4 }
+    notes: "ds-50 6.7 +/- 0.6 um. Prior central 8 um was the JIS 1973 nominal."
+  - id: jis-r6001-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4 }
+      spread: { kind: percentile, d3: 11, d50: 4, d94: 2 }
+    notes: "ds-50 4 +/- 0.5 um. Prior central 5 um was the JIS 1973 nominal."
+  - id: jis-r6001-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 3 }
+      spread: { kind: percentile, d3: 8, d50: 3, d94: 1.3 }
+    notes: "ds-50 3 +/- 0.4 um (coincides with the prior JIS 1973 nominal here)."
+  - id: jis-r6001-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2 }
+      spread: { kind: percentile, d3: 5, d50: 2, d94: 0.8 }
+    notes: "ds-50 2 +/- 0.4 um (coincides with the prior JIS 1973 nominal here)."
+  - id: jis-r6001-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.2 }
+      spread: { kind: percentile, d3: 3.5, d50: 1.2 }
+    notes: "Finest grade defined by JIS R 6001. ds-50 1.2 +/- 0.3 um (coincides with the prior JIS 1973 nominal). d3 = ds-3 (max). The fine-tail point is omitted because for #8000 JIS specifies the 75 percent point (ds-75 = 0.6 um min), not the 94 percent point used on coarser grades, so it is not a d94. #10000 and above are manufacturer waterstone extensions, kept on brand files, not here."

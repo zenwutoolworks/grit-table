@@ -1,0 +1,60 @@
+# Naniwa Chosera / Professional Stone.
+# IMPORTANT: Naniwa publishes no per-grit micron specifications on its own sites
+# (naniwa-kenma.co.jp, naniwa-abrasive.com) or on any distributor product page. The
+# micron figures in circulation trace to a community compilation (Clay Allison's old
+# Wicked Edge forum table, now offline) and to Zahocho Knives Tokyo's product pages,
+# neither of which is Naniwa's own published spec. Every value here is therefore
+# C-estimated. Grits with no citable secondary value (600, 1000, 2000) are omitted
+# rather than guessed.
+meta:
+  brand: Naniwa
+  line: Chosera (Professional)
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Retailer-stated micron (Zahocho product page); no Naniwa-published source. The figures also trace to a community compilation (Clay Allison / Wicked Edge table, now offline)"
+    url: "https://zahocho.com/products/naniwa-chosera-800"
+    verified: "2026-06-25"
+entries:
+  - id: naniwa-chosera-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "C-estimated. Widely repeated across woodworking/knife forums, originally from the Clay Allison / Wicked Edge compilation; not traceable to a Naniwa-published spec."
+  - id: naniwa-chosera-800
+    label: "#800"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "C-estimated. Listed on Zahocho Knives Tokyo product page (zahocho.com/products/naniwa-chosera-800), source of value not stated by Zahocho; likely the Allison table."
+  - id: naniwa-chosera-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "C-estimated. Consistently cited across forum reposts of the Allison compilation; no Naniwa-published source."
+  - id: naniwa-chosera-5000
+    label: "#5000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated. Cited as 3 micron in most forum reposts (one gives 2.8). Community estimate, not Naniwa-published."
+  - id: naniwa-chosera-10000
+    label: "#10000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.74 }
+      spread: { kind: none }
+    notes: "C-estimated. Cited as 1.5 to 1.74 micron across sources; the more specific 1.74 figure recorded. Community estimate, not Naniwa-published."

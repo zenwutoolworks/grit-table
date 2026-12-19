@@ -1,0 +1,68 @@
+meta:
+  brand: JNS
+  line: JNS synthetic (Matukusuyama)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "JNS states grit only, no micron; placements are JIS C-estimates, not JNS figures"
+    url: "https://www.japanesenaturalstones.com/synthetic-stones/"
+    verified: "2026-06-29"
+entries:
+  - id: jns-220
+    label: "#220"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "none-published. ~60 micron is a JIS C-estimate, NOT a JNS spec. Aluminum oxide (Wa powder), magnesia bond, splash and go."
+  - id: jns-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "none-published. JIS C-estimate (#400 = 28 to 32)."
+  - id: jns-800
+    label: "#800"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "none-published. JIS C-estimate (#800 = 13 to 15)."
+  - id: jns-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "none-published. JIS C-estimate (#1000 = 10.5 to 12.5)."
+  - id: jns-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "none-published. JIS C-estimate (#3000 = 3.5 to 4.5)."
+  - id: jns-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "none-published. JIS C-estimate (#6000 = 1.6 to 2.4)."
+  - id: jns-10000
+    label: "#10000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "none-published. Finer than JIS scope; rough placement only."

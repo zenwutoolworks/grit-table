@@ -1,0 +1,34 @@
+# Naniwa Super Stone (the "Specialty" / Super Stone / S1-S2 line).
+# Naniwa publishes no micron specs for this line, and distributor pages list grit only.
+# The coarse and mid grits (220, 400, 1000, 2000, 3000) have no citable per-line micron
+# value and are omitted. Only the fine grits, where razor-community discussion gives a
+# line-specific figure, are recorded, all C-estimated. Do not read this as a full ladder;
+# it is the honest subset that has any citable attribution.
+meta:
+  brand: Naniwa
+  line: Super Stone
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Razor-community estimates; no Naniwa-published micron source exists"
+    url: "https://maggardrazors.com/products/naniwa-s1-491-super-stone-water-stone-12000-grit"
+    verified: "2026-06-25"
+entries:
+  - id: naniwa-superstone-10000
+    label: "#10000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.37 }
+      spread: { kind: none }
+    notes: "C-estimated. Most consistently cited value for the Super Stone 10k across razor forums (1.37, with some sources giving ~1.5). Not Naniwa-published."
+  - id: naniwa-superstone-12000
+    label: "#12000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 0.9 }
+      spread: { kind: none }
+    notes: "C-estimated. Conflicting community figures (0.5 to 1.0 micron); midpoint ~0.9 recorded with wide uncertainty. No standard covers #12000 and Naniwa publishes nothing."

@@ -1,0 +1,325 @@
+# FEPA-P standard (European coated abrasive, the "P" sandpaper scale).
+# Definitional backbone. micron values are the FEPA average grain size (d50)
+# per FEPA Standard 43 (43-1 macrogrits by sieving, 43-2 microgrits by
+# sedimentation / electrical resistance). These are published standard figures,
+# not a manufacturer's product, so tier A-standard with no brand.
+#
+# PRIMARY DOCUMENTS (provenance upgraded 2026-06-25 from retailer charts to the
+# standards themselves):
+#   - FEPA Standard 43-1:2006 (coated macrogrits P12 to P220, sieve-graded) and
+#     43-2:2006 (coated microgrits P240 to P2500, sedimentation-graded). Issued
+#     by the Federation of European Producers of Abrasives. The FEPA datasheets
+#     are member-distributed and not freely posted in full; the catalog/landing
+#     page is https://fepa-abrasives.org/abrasives/standards/ . The matching
+#     freely-posted FEPA datasheet that exists online is the FEPA-F (bonded)
+#     sheet (FEPA Standard 42.2:2006, GNP Graystar), which is the F series, not
+#     the P series, so it is cited only as a method reference, not as the P-grit
+#     source.
+#   - ISO 6344 is the ISO mirror of FEPA 43 (same P scale, same numbers). The
+#     P1500 to P2500 distribution below is taken VERBATIM from the freely
+#     accessible ISO 6344-1:1998 sample PDF on standards.iteh.ai (Table 3), and
+#     was re-verified against it on 2026-06-25 (every ds0/ds3/ds50/ds95 matches
+#     this file to the decimal; see per-entry sources). ISO catalog (paywalled
+#     full text): https://www.iso.org/standard/12643.html .
+#   - STATUS: ISO 6344-1:1998 has since been WITHDRAWN and split into
+#     ISO 6344-2:2021 (macrogrits P12 to P220) and ISO 6344-3:2021 (microgrits
+#     P240 to P5000, paywalled, https://www.iso.org/standard/56010.html). The
+#     P1500/P2000/P2500 distribution numbers are unchanged between editions, so
+#     the withdrawn-but-freely-readable 1998 sample PDF remains the accessible
+#     primary citation for the tables; the 2021 parts are the current paywalled
+#     editions.
+#
+# Cross-confirmed against three independent published tables that agree to the
+# decimal (these are now SECONDARY confirmation, not the primary citation):
+#   - Zische Abrasives grain size table
+#   - Fine-Tools abrasive grain size comparison
+#   - Washington Mills FEPA conversion guide (P grits conform to FEPA 43-1/43-2:2006)
+#
+# DIVERGENCE NOTE: at and below P240 these are microgrits and FEPA-P runs
+# COARSER than the CAMI/ANSI number of the same digits (FEPA P400 = 35 um vs
+# CAMI 400 ~ 23.6 um). Macrogrits (P220 and coarser) roughly share micron with
+# CAMI. Each system carries its own value in its own file; do not merge.
+#
+# DISTRIBUTION (size.spread):
+#   - Macrogrits P40 to P220 are SIEVE-graded (FEPA 43-1 / ISO 6344-2): graded by
+#     cumulative sieve residue tolerances, not by a sedimentation percentile
+#     curve. No d3/d50/d94 distribution is defined this way, so these stay
+#     spread: none.
+#   - Microgrits P240 to P2500 are sedimentation-graded (FEPA 43-2 / ISO 6344-1
+#     and -3). FEPA-P / ISO 6344 define the distribution by FOUR points (verbatim
+#     from ISO 6344-1:1998 section 5.2): ds0 (max grain, the first sedimented
+#     grain), ds3 (coarse-tail, max, the 3 percent point), ds50 (median, a
+#     range), and ds95 (fine-tail, min, the 95 percent point). NOTE the fine
+#     point is ds95, NOT ds94: ds94 is the FEPA-F (bonded) convention, do not
+#     apply it here. The schema spread only has a d94 slot, so where a real
+#     ds95 is published it is recorded in d94 and flagged in notes as ds95.
+#   - The full ISO 6344-1 Table 3 (ds0/ds3/ds50/ds95) for P1500, P2000, P2500 is
+#     freely citable (extracted verbatim from the ISO 6344-1:1998 sample text)
+#     and is filled in below.
+#   - The Table 2 distribution for P240 to P1200 (ds0/ds3/ds50/ds95) is NOT in
+#     the free ISO 6344-1:1998 sample (paywalled out of the preview), but it IS
+#     freely reproduced verbatim by JIS R6010:2000 (kikakurui.com full text), the
+#     Japanese adoption of the same FEPA-P / ISO 6344 microgrit scale. That table
+#     was sourced 2026-06-25 and cross-checked two ways: (1) it matches the ISO
+#     6344-1:1998 sample on the overlapping P1500/P2000/P2500 rows to the decimal,
+#     and (2) it agrees with the Grokipedia ISO 6344 reproduction on the P240 to
+#     P1200 rows. The fine-point column header reads "95%の粒子径" (ds95), confirming
+#     the FEPA-P ds95 convention (not the F/bonded ds94). All ds0/ds3/ds50/ds95
+#     values for P240 to P1200 are now filled in below from this free source. The
+#     published medians are unchanged from the prior cross-confirmed figures
+#     (Washington Mills, Zische, GB/T), so no central.um value moved.
+#   - P3000 (and finer) exist only in ISO 6344-3:2021 / FEPA 43-2:2006 (the 2021
+#     range extension); no free reproduction of the standard table for P3000 was
+#     found (JIS R6010:2000, the ISO 6344-1:1998 sample, and the GB/T 9258 family
+#     all stop at P2500). The "~7 um" figure is a conversion-chart median, not a
+#     standards-table row, so P3000 keeps spread: none. See its entry note.
+meta:
+  type: sandpaper
+  grading_system: fepa-p
+  phase: 1
+  default_source:
+    tier: A-standard
+    ref: "PRIMARY: FEPA Standard 43-1:2006 (coated macrogrits P12-P220) / 43-2:2006 (coated microgrits P240-P2500); FEPA average grain size (d50). FEPA datasheets are member-distributed (catalog page below), full text not freely posted; ISO 6344 is the equivalent ISO mirror (ISO 6344-1:1998, now withdrawn and superseded by ISO 6344-2:2021 macrogrits + ISO 6344-3:2021 microgrits, paywalled). Median values cross-confirmed against Zische, Fine-Tools, Washington Mills (secondary)."
+    url: "https://fepa-abrasives.org/abrasives/standards/"
+    verified: "2026-06-25"
+entries:
+  - id: fepa-p40
+    label: "P40"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 425 }
+      spread: { kind: none }
+  - id: fepa-p50
+    label: "P50"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 336 }
+      spread: { kind: none }
+  - id: fepa-p60
+    label: "P60"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 269 }
+      spread: { kind: none }
+  - id: fepa-p80
+    label: "P80"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 201 }
+      spread: { kind: none }
+  - id: fepa-p100
+    label: "P100"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 162 }
+      spread: { kind: none }
+  - id: fepa-p120
+    label: "P120"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 125 }
+      spread: { kind: none }
+  - id: fepa-p150
+    label: "P150"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 100 }
+      spread: { kind: none }
+  - id: fepa-p180
+    label: "P180"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 82 }
+      spread: { kind: none }
+  - id: fepa-p220
+    label: "P220"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 68 }
+      spread: { kind: none }
+  - id: fepa-p240
+    label: "P240"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 58.5 }
+      spread: { kind: percentile, d3: 81.7, d50: 58.5, d94: 44.5 }
+    source:
+      tier: A-standard
+      ref: "PRIMARY (free reproduction): JIS R6010:2000 (kikakurui.com full text), the Japanese adoption of the FEPA-P / ISO 6344 microgrit scale; ds0 / ds3 / ds50 / ds95 for P240 to P1200 (the part of the ISO 6344-1 Table 2 paywalled out of the ISO sample PDF). Cross-checked 2026-06-25: matches the ISO 6344-1:1998 sample on the overlapping P1500-P2500 rows to the decimal and the Grokipedia ISO 6344 reproduction on P240-P1200. Fine column header reads 95%の粒子径 (ds95)."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "FEPA 43-2 / ISO 6344 microgrit (sedimentation-graded). JIS R6010:2000 Table: ds0 110 (max), ds3 81.7 (max), ds50 58.5 +/- 2, ds95 44.5 (min). d94 slot holds the published ds95 (FEPA-P fine-tail min); ds0 not stored (no schema slot). Microgrit boundary: FEPA-P runs coarser than the same CAMI number. First sedimentation-graded microgrit. See file header."
+  - id: fepa-p280
+    label: "P280"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 52.2 }
+      spread: { kind: percentile, d3: 74.0, d50: 52.2, d94: 39.2 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check (matches ISO 6344-1:1998 sample on P1500-P2500 to the decimal; matches Grokipedia ISO 6344 on P240-P1200). Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 101 (max), ds3 74.0 (max), ds50 52.2 +/- 2, ds95 39.2 (min). d94 slot holds the published ds95."
+  - id: fepa-p320
+    label: "P320"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 46.2 }
+      spread: { kind: percentile, d3: 66.8, d50: 46.2, d94: 34.2 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 94 (max), ds3 66.8 (max), ds50 46.2 +/- 1.5, ds95 34.2 (min). d94 slot holds the published ds95."
+  - id: fepa-p360
+    label: "P360"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 40.5 }
+      spread: { kind: percentile, d3: 60.3, d50: 40.5, d94: 29.6 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 87 (max), ds3 60.3 (max), ds50 40.5 +/- 1.5, ds95 29.6 (min). d94 slot holds the published ds95."
+  - id: fepa-p400
+    label: "P400"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 35 }
+      spread: { kind: percentile, d3: 53.9, d50: 35, d94: 25.2 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 81 (max), ds3 53.9 (max), ds50 35.0 +/- 1.5, ds95 25.2 (min). d94 slot holds the published ds95. Headline divergence point: CAMI 400 is ~23.6 um, FEPA P400 is 35 um."
+  - id: fepa-p500
+    label: "P500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 30.2 }
+      spread: { kind: percentile, d3: 48.3, d50: 30.2, d94: 21.5 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 77 (max), ds3 48.3 (max), ds50 30.2 +/- 1.5, ds95 21.5 (min). d94 slot holds the published ds95."
+  - id: fepa-p600
+    label: "P600"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 25.8 }
+      spread: { kind: percentile, d3: 43.0, d50: 25.8, d94: 18.0 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 72 (max), ds3 43.0 (max), ds50 25.8 +/- 1, ds95 18.0 (min). d94 slot holds the published ds95."
+  - id: fepa-p800
+    label: "P800"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 21.8 }
+      spread: { kind: percentile, d3: 38.1, d50: 21.8, d94: 15.1 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 67 (max), ds3 38.1 (max), ds50 21.8 +/- 1, ds95 15.1 (min). d94 slot holds the published ds95."
+  - id: fepa-p1000
+    label: "P1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 18.3 }
+      spread: { kind: percentile, d3: 33.7, d50: 18.3, d94: 12.4 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 63 (max), ds3 33.7 (max), ds50 18.3 +/- 1, ds95 12.4 (min). d94 slot holds the published ds95."
+  - id: fepa-p1200
+    label: "P1200"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 15.3 }
+      spread: { kind: percentile, d3: 29.7, d50: 15.3, d94: 10.2 }
+    source:
+      tier: A-standard
+      ref: "JIS R6010:2000 (free reproduction of FEPA-P / ISO 6344 microgrit Table 2). See P240 entry / file header for the cross-check. Fine point is ds95."
+      url: "https://kikakurui.com/r6/R6010-2000-01.html"
+      verified: "2026-06-25"
+    notes: "JIS R6010:2000 Table: ds0 58 (max), ds3 29.7 (max), ds50 15.3 +/- 1, ds95 10.2 (min). d94 slot holds the published ds95."
+  - id: fepa-p1500
+    label: "P1500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 12.6 }
+      spread: { kind: percentile, d3: 25.8, d50: 12.6, d94: 8.3 }
+    source:
+      tier: A-standard
+      ref: "PRIMARY (accessible): ISO 6344-1:1998 Table 3 (microgrits P1500 to P2500); ds0 / ds3 / ds50 / ds95. Read verbatim from the standards.iteh.ai sample PDF (url) and re-verified 2026-06-25: file values match the standard exactly. ISO 6344-1:1998 is withdrawn (superseded by ISO 6344-3:2021, paywalled, https://www.iso.org/standard/56010.html); the 1998 sample text remains the freely-readable primary, numbers unchanged across editions."
+      url: "https://cdn.standards.iteh.ai/samples/12643/e408acf0dcdc411b961e35e632d9f742/ISO-6344-1-1998.pdf"
+      verified: "2026-06-25"
+    notes: "ISO 6344-1:1998 Table 3 (verified against the primary): ds0 58 (max), ds3 25.8 (max), ds50 12.6 +/- 1, ds95 8.3 (min). d94 here holds the published ds95 (95 percent fine-tail min): FEPA-P uses ds95, not ds94. ds0 not stored (no schema slot)."
+  - id: fepa-p2000
+    label: "P2000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 10.3 }
+      spread: { kind: percentile, d3: 22.4, d50: 10.3, d94: 6.7 }
+    source:
+      tier: A-standard
+      ref: "PRIMARY (accessible): ISO 6344-1:1998 Table 3 (microgrits P1500 to P2500); ds0 / ds3 / ds50 / ds95. Read verbatim from the standards.iteh.ai sample PDF (url) and re-verified 2026-06-25: file values match the standard exactly. ISO 6344-1:1998 is withdrawn (superseded by ISO 6344-3:2021, paywalled, https://www.iso.org/standard/56010.html); the 1998 sample text remains the freely-readable primary, numbers unchanged across editions."
+      url: "https://cdn.standards.iteh.ai/samples/12643/e408acf0dcdc411b961e35e632d9f742/ISO-6344-1-1998.pdf"
+      verified: "2026-06-25"
+    notes: "ISO 6344-1:1998 Table 3 (verified against the primary): ds0 58 (max), ds3 22.4 (max), ds50 10.3 +/- 0.8, ds95 6.7 (min). d94 holds the published ds95 (FEPA-P fine-tail min)."
+  - id: fepa-p2500
+    label: "P2500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 8.4 }
+      spread: { kind: percentile, d3: 19.3, d50: 8.4, d94: 5.4 }
+    source:
+      tier: A-standard
+      ref: "PRIMARY (accessible): ISO 6344-1:1998 Table 3 (microgrits P1500 to P2500); ds0 / ds3 / ds50 / ds95. Read verbatim from the standards.iteh.ai sample PDF (url) and re-verified 2026-06-25: file values match the standard exactly. ISO 6344-1:1998 is withdrawn (superseded by ISO 6344-3:2021, paywalled, https://www.iso.org/standard/56010.html); the 1998 sample text remains the freely-readable primary, numbers unchanged across editions."
+      url: "https://cdn.standards.iteh.ai/samples/12643/e408acf0dcdc411b961e35e632d9f742/ISO-6344-1-1998.pdf"
+      verified: "2026-06-25"
+    notes: "ISO 6344-1:1998 Table 3 (verified against the primary): ds0 58 (max), ds3 19.3 (max), ds50 8.4 +/- 0.5, ds95 5.4 (min). d94 holds the published ds95 (FEPA-P fine-tail min)."
+  - id: fepa-p3000
+    label: "P3000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 7 }
+      spread: { kind: none }
+    notes: "P3000 d50 ~7 um (conversion-chart median, e.g. Fine-Tools). The ds3/ds50/ds95 distribution row is defined only in ISO 6344-3:2021 / FEPA 43-2:2006 (the 2021 range extension, P3000 to P5000); not found in any free reproduction of that standard (JIS R6010:2000, the ISO 6344-1:1998 sample, and the GB/T 9258 family all stop at P2500), so spread stays none rather than fabricated. The ~7 um figure is a charted median, not a standards-table value."

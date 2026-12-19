@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Guangxi (广西)
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Guangxi natural; no measured grit exists, the community nickname PHIG (People's Hone of Indeterminate Grit) makes the point"
+    url: "https://www.gritomatic.com/products/guangxi-stone-kmex"
+    verified: "2026-06-29"
+entries:
+  - id: guangxi
+    label: "Guangxi (广西)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: range, min: 1, max: 2 }
+    notes: "none-published. A famous Chinese natural finisher with NO measurable grit; sellers print #8000 to #12000 as marketing and the community calls it PHIG (People's Hone of Indeterminate Grit). The placement here is nominal (finishing region), not a measurement. This is exactly the honest none-published case the table exists to show."

@@ -1,0 +1,115 @@
+# Tormek slow-speed wet grinding wheels. The grinding stage Phase 1 underweights.
+# TORMEK PUBLISHES NO MICRON for any wheel (verified per wheel: the SG/SB FAQ and
+# the DC/DF/DE diamond product pages carry grit numbers only). So every micron
+# here is C-estimated from the grit number; the wheels are still worth carrying
+# because the grit / graded range IS maker-stated.
+# Two wheel kinds:
+#  1. SG / SB stones are CONTINUOUSLY graded by the SP-650 stone grader between a
+#     coarse and a fine surface texture (220 <-> 1000). The grit is a range, so we
+#     store a `range` spread and a midpoint, with stage grinding (it is a primary
+#     bevel-grinding wheel regardless of the fine setting).
+#  2. SJ waterstone (4000) and the DC/DF/DE diamond wheels (360/600/1200) are
+#     fixed grits.
+# bond noted per entry where it changes behaviour (Al2O3 vs SiC vs Japanese
+# waterstone vs diamond).
+meta:
+  brand: Tormek
+  line: Grinding wheel
+  type: wheel
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Tormek states grit / graded range only, no micron on any wheel; micron estimated from the stated grit"
+    url: "https://tormek.com/en/products/grinding-wheels/"
+    verified: "2026-06-27"
+entries:
+  - id: tormek-sg-250
+    model: SG-250
+    label: "220 to 1000 (graded, SP-650)"
+    bond: aluminum-oxide
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 36 }
+      spread: { kind: range, min: 11.5, max: 60 }
+    stage_override: grinding
+    source:
+      tier: C-estimated
+      ref: "Tormek SG-250 Original; 'equivalent to 220 (coarse) to 1000 (fine) grit' via SP-650 grader, no micron published"
+      url: "https://faq.tormek.com/org/tormek/d/what-is-the-grit-of-the-sg250/"
+      verified: "2026-06-27"
+    notes: "Aluminium oxide. SG-200 is the 200mm version. Range estimated from JIS 220 (~60um) to 1000 (~11.5um); midpoint nominal. Primary bevel-grinding wheel, stage grinding even at the fine setting."
+  - id: tormek-sb-250
+    model: SB-250
+    label: "220 to 1000 (graded, SP-650)"
+    bond: silicon-carbide
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 36 }
+      spread: { kind: range, min: 11.5, max: 60 }
+    stage_override: grinding
+    source:
+      tier: C-estimated
+      ref: "Tormek SB-250 Blackstone Silicon; same 220-1000 graded range, no micron published"
+      url: "https://tormek.com/en/products/grinding-wheels/blackstone-silicon/sb-250-blackstone-silicon"
+      verified: "2026-06-27"
+    notes: "Silicon carbide, runs cooler on HSS / high-alloy, favoured by turners. Range estimated as for SG-250."
+  - id: tormek-sj-250
+    label: "4000"
+    bond: japanese-waterstone
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "Tormek SJ-250 Japanese waterstone, 'equivalent to 4000 grit', no micron published"
+      url: "https://tormek.com/en/products/grinding-wheels/japanese-waterstone/sj-250-japanese-waterstone"
+      verified: "2026-06-27"
+    notes: "Finest Tormek wheel, finishing pass before strop. ~3 micron estimated from JIS 4000; Tormek states grit only. SJ-200 is the 200mm version."
+  - id: tormek-dc-250
+    label: "360 (Diamond Coarse)"
+    bond: diamond
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    stage_override: grinding
+    source:
+      tier: C-estimated
+      ref: "Tormek DC-250 Diamond Coarse, grit 360 only on spec block, no micron published"
+      url: "https://tormek.com/en/products/grinding-wheels/diamond-grinding-wheels/dc-250-diamond-wheel-coarse"
+      verified: "2026-06-27"
+    notes: "Constant-diameter diamond wheel. ~40 micron estimated from 360 grit; Tormek publishes no micron (the brief's expectation that they do was wrong)."
+  - id: tormek-df-250
+    label: "600 (Diamond Fine)"
+    bond: diamond
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "Tormek DF-250 Diamond Fine, grit 600 only, no micron published"
+      url: "https://tormek.com/en/products/grinding-wheels/diamond-grinding-wheels/df-250-diamond-wheel-fine"
+      verified: "2026-06-27"
+    notes: "~25 micron estimated from 600 grit. No maker micron."
+  - id: tormek-de-250
+    label: "1200 (Diamond Extra Fine)"
+    bond: diamond
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "Tormek DE-250 Diamond Extra Fine, grit 1200 only, no micron published"
+      url: "https://tormek.com/en/products/grinding-wheels/diamond-grinding-wheels/de-250-diamond-wheel-extra-fine"
+      verified: "2026-06-27"
+    notes: "~12 micron estimated from 1200 grit. Finest Tormek diamond wheel. No maker micron."

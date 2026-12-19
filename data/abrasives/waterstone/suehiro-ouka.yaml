@@ -1,0 +1,24 @@
+# Suehiro Ouka (top-grade finishing stone; Suehiro).
+# A single-grit line: all current Ouka models are #3000 (3000 / 3000-35 / 3003 /
+# 3000-DN). There is no #8000 Ouka (any "#8000 Ouka" reference is a conflation with the
+# Cerax 8080 or the Gokumyo line).
+# NO micron data recorded. Suehiro publishes no particle size for any Ouka model, and no
+# distributor reproduces one. Per Suehiro communications relayed by the KKF community,
+# the Ouka 3000 shares its composition with the Cerax 3000 and Rika 3000, but that
+# equivalence carries no micron figure either. (For contrast, Suehiro DOES publish a
+# micron for its Gokumyo and W-8/G-8 gyomu stones; see suehiro-gokumyo.yaml and
+# suehiro-gyomu.yaml. Those are different formulations and their microns cannot be
+# transferred to the Ouka.) The entries list is intentionally empty pending a citable
+# Suehiro-published or measured source.
+meta:
+  brand: Suehiro
+  line: Ouka
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "No Suehiro-published or distributor-cited micron found for the Ouka 3000 as of 2026-06-27"
+    url: "https://www.suehiro-toishi.com/en/ouka-3000/"
+    verified: "2026-06-27"
+entries: []

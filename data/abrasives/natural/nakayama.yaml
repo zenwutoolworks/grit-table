@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Nakayama (awasedo)
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Nakayama abrasive particle size measured by SEM (radiolaria silica) in the scienceofsharp JNAT slurry study"
+    url: "https://scienceofsharp.com/2016/03/29/jnat-slurry-part-2/"
+    verified: "2026-06-29"
+entries:
+  - id: nakayama-sem
+    label: "Nakayama (Umegahata, Kyoto)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "A-standard: SEM measures the abrasive (radiolaria silica) at ~3 micron across Asagi/Kiita/Karasu/Uchigoumori; it does not break down in use (clay is binder only). Maps to ~#6000 to #8000. Mine closed, vintage stock only. Seller instrument readings of ~2 micron and the commercial 10k to 12k labels are NOT supported by the SEM data."

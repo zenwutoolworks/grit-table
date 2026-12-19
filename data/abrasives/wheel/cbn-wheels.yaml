@@ -1,0 +1,120 @@
+# CBN (cubic boron nitride) bench-grinder wheels for woodturning / tool grinding.
+# CBN is the single most micron-sourceable grinding category: the wheels are
+# graded to FEPA-B (the superabrasive B = CBN standard), whose grit designation
+# maps to a published grain-size RANGE in microns.
+#
+# THE GRIT-NUMBER PROBLEM (load-bearing): the turning brands (D-Way, Woodturners
+# Wonders, Cuttermasters) LABEL wheels with US-mesh-style grit numbers
+# (80/120/180/220/320/400/600/1000), NOT the FEPA-B B-number, and NONE of them
+# publish a micron value on their pages (verified per brand). So the micron comes
+# from the industry mesh -> FEPA-B -> micron-range table, not from the wheel maker.
+#
+# CONFORMANCE (2026-06-27): the mesh-graded grades (60 through 400, i.e. the ones
+# that map cleanly to FEPA-B B251 down to B46) now link to the FEPA-B standard
+# grade via conforms_to (basis: maker-claimed) and inherit the ISO 6106 / FEPA-B band
+# from data/standards/fepa-b.yaml, exactly the way FEPA-P wet/dry sandpaper inherits
+# its FEPA-P band. The reasoning: a CBN wheel's grit is CBN superabrasive powder,
+# which is only ever sold by its ISO 6106 / FEPA-B grade, and the wheel's mesh
+# number is a one-to-one relabel of that grade (60 = B251, 80 = B181, ... 400 = B46).
+# The band the wheel actually carries IS the ISO 6106 band; removing the per-entry
+# `range` and inheriting it removes the duplicated industry-conversion figure and
+# pins the wheels to the standard. The brands still print the mesh number rather
+# than the B-number, so the conformance source is recorded as B-manufacturer (the
+# mesh->B identification is an industry mapping, not a maker's stated B-grade), even
+# though the inherited band itself is A-standard.
+#
+# Two honesty caveats baked into the data:
+#  1. The FEPA-B/D number is NOT a median: per Haefeli it is "the largest grain in
+#     micrometres, +1". So a grade is a grain-size BAND; the standard entry stores a
+#     `range` spread (min/max) and a midpoint central value, never a false median,
+#     and the wheels inherit it.
+#  2. Superabrasive grades finer than ~500 mesh / B46 are designated by micron
+#     directly, not mesh. A wheel labelled 600 / 1000 / 1200 / 1800 is the brand's
+#     marketing mesh number; the actual CBN powder is a micron grade the brand does
+#     not disclose, with no uniform FEPA-B designation. Those grits do NOT conform:
+#     they stay tier C-estimated micron points, NOT linked to the standard.
+#
+# These are one consolidated grade ladder (the mesh->micron mapping is identical
+# across brands); per-brand grit availability is in notes. bond is left unset:
+# all are electroplated/plated single-layer CBN on a steel/aluminium hub, uniform
+# across the category, so it does not distinguish grades here.
+meta:
+  brand: ""              # consolidated CBN turning-wheel grade ladder
+  line: CBN bench-grinder wheel
+  type: wheel
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Mesh -> FEPA-B -> micron-range from Eagle Superabrasives (mesh->B) and China-Superabrasives / DiamondToolMfg (B -> micron range); FEPA-B number = largest grain +1, not median (Haefeli)"
+    url: "https://info.eaglesuperabrasives.com/blog/ultimate-guide-diamond-wheel-grit-sizes-surface-finishes"
+    verified: "2026-06-27"
+entries:
+  - id: cbn-wheel-60
+    label: "60 grit (B251)"
+    conforms_to: { ref: fepa-b251, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 60 = FEPA-B B251 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 212 to 250 um" } }
+    notes: "FEPA-B B251 (mesh 60). Offered by Woodturners Wonders. Inherits the ISO 6106 band from fepa-b251; band, not a median."
+  - id: cbn-wheel-80
+    label: "80 grit (B181)"
+    conforms_to: { ref: fepa-b181, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 80 = FEPA-B B181 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 150 to 180 um" } }
+    notes: "FEPA-B B181 (mesh 80). Offered by D-Way (limited), Woodturners Wonders, Cuttermasters Tradesman. Inherits the ISO 6106 band from fepa-b181."
+  - id: cbn-wheel-100
+    label: "100 grit (B151)"
+    conforms_to: { ref: fepa-b151, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 100 = FEPA-B B151 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 125 to 150 um" } }
+    notes: "FEPA-B B151 (mesh 100). Inherits the ISO 6106 band from fepa-b151."
+  - id: cbn-wheel-120
+    label: "120 grit (B126)"
+    conforms_to: { ref: fepa-b126, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 120 = FEPA-B B126 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 106 to 125 um" } }
+    notes: "FEPA-B B126 (mesh 120). Offered by D-Way, Woodturners Wonders. Inherits the ISO 6106 band from fepa-b126."
+  - id: cbn-wheel-150
+    label: "150 grit (B107)"
+    conforms_to: { ref: fepa-b107, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 150 = FEPA-B B107 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 90 to 106 um" } }
+    notes: "FEPA-B B107 (mesh 150). Inherits the ISO 6106 band from fepa-b107."
+  - id: cbn-wheel-180
+    label: "180 grit (B91)"
+    conforms_to: { ref: fepa-b91, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 180 = FEPA-B B91 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 75 to 90 um" } }
+    notes: "FEPA-B B91 (mesh 180). Offered by Woodturners Wonders, Cuttermasters Tradesman. Inherits the ISO 6106 band from fepa-b91."
+  - id: cbn-wheel-220
+    label: "220 grit (B76)"
+    conforms_to: { ref: fepa-b76, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 220 = FEPA-B B76 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 63 to 75 um" } }
+    notes: "FEPA-B B76 (mesh 220). Offered by D-Way, Woodturners Wonders. Inherits the ISO 6106 band from fepa-b76."
+  - id: cbn-wheel-320
+    label: "320 grit (B54)"
+    conforms_to: { ref: fepa-b54, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 320 = FEPA-B B54 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 45 to 53 um" } }
+    notes: "FEPA-B B54 (mesh 320). Offered by Cuttermasters Tradesman. Inherits the ISO 6106 band from fepa-b54."
+  - id: cbn-wheel-350
+    label: "350 grit (~B54)"
+    conforms_to: { ref: fepa-b54, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Brand-labelled 350 maps to ~FEPA-B B54, same band as 320; inherits the ISO 6106 / FEPA-B band 45 to 53 um" } }
+    notes: "Brand-labelled 350; maps to ~B54, same band as 320, so it conforms to the same fepa-b54 grade. Offered by D-Way, Woodturners Wonders. The 320 vs 350 split is brand marketing, not a distinct FEPA grade."
+  - id: cbn-wheel-400
+    label: "400 grit (B46)"
+    conforms_to: { ref: fepa-b46, basis: maker-claimed, source: { tier: B-manufacturer, ref: "Mesh 400 = FEPA-B B46 (industry mesh->B mapping); inherits the ISO 6106 / FEPA-B band 38 to 45 um" } }
+    notes: "FEPA-B B46 (mesh 400). Offered by D-Way. Last grit that maps cleanly to a mesh-graded FEPA-B band and conforms; finer wheels (600 / 1000) are micron-designated powders that do not conform."
+  - id: cbn-wheel-600
+    label: "600 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 30 }
+      spread: { kind: range, min: 25, max: 35 }
+    stage_override: honing
+    source:
+      tier: C-estimated
+      ref: "Brand marketing mesh number; actual CBN powder is a micron grade the brand does not disclose. ~25-35 micron inferred"
+      url: "https://d-waytools.com/cbn-grinding-wheels"
+      verified: "2026-06-27"
+    notes: "C-estimated. Finer than B46, so a micron-designated CBN powder, not a true mesh grade. D-Way's finest; Woodturners Wonders and Cuttermasters Tradesman also offer 600. No maker micron."
+  - id: cbn-wheel-1000
+    label: "1000 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 12 }
+      spread: { kind: range, min: 9, max: 15 }
+    stage_override: honing
+    source:
+      tier: C-estimated
+      ref: "Brand marketing mesh number; CBN micron powder, undisclosed. ~9-15 micron inferred"
+      url: "https://woodturnerswonders.com/collections/cbn-wheels"
+      verified: "2026-06-27"
+    notes: "C-estimated. Offered by Woodturners Wonders. No mainstream turning-CBN brand sells above ~1000; finer work moves to stones/film. No maker micron."

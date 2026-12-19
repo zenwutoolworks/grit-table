@@ -1,0 +1,44 @@
+meta:
+  brand: Norton
+  line: Ceramic belts (Blaze R980P / SG R981)
+  type: sandpaper
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Norton Blaze and SG seeded-gel ceramic-alumina belts; Norton states CAMI grit only, no micron; placement is a CAMI C-estimate"
+    url: "https://www.nortonabrasives.com/en-us/product/norton-blaze-r980p-ca-medium-grit-cloth-file-belt"
+    verified: "2026-06-29"
+entries:
+  - id: norton-belt-36
+    label: "36 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 538 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 36 grit. Seeded-gel ceramic alumina (SG). Norton states grit only."
+  - id: norton-belt-60
+    label: "60 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 268 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 60 grit."
+  - id: norton-belt-80
+    label: "80 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 192 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 80 grit."
+  - id: norton-belt-120
+    label: "120 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 127 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 120 grit."

@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grit.zenwutoolworks.com/schema/abrasive.schema.json",
+  "title": "Zen-Wu Grit Table abrasive entry",
+  "description": "One graded abrasive product or standard grade. micron is the only physical join key; every other field is a label.",
+  "type": "object",
+  "required": [
+    "id"
+  ],
+  "additionalProperties": false,
+  "$comment": "Curation contract. source and type may be inherited from the file's meta.default_source / meta.type. An entry must yield a size: either its own `size`, or an inherited one via `conforms_to` (basis graded-to), resolved at build. An abrasive is a distribution, not a point: size carries a central value AND a spread where known. Two orthogonal uncertainties: tier is epistemic (how sure we are), size.spread is physical (how wide the abrasive actually is). conforms_to is the relational axis: whether a product is actually graded to a standard, as opposed to merely sharing its printed grit number.",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9.-]*$",
+      "description": "Stable slug, e.g. shapton-glass-1000."
+    },
+    "model": {
+      "type": "string",
+      "description": "Maker model code, separate from the printed grade."
+    },
+    "brand": {
+      "type": "string"
+    },
+    "line": {
+      "type": "string",
+      "description": "Product line, e.g. Glass HR, Chosera, Kuromaku."
+    },
+    "label": {
+      "type": "string",
+      "description": "The grit as printed on the product, e.g. #1000, P800, 600 mesh."
+    },
+    "grading_system": {
+      "enum": [
+        "jis-waterstone",
+        "fepa-p",
+        "fepa-f",
+        "cami",
+        "jis-r6001",
+        "mesh",
+        "micron-native",
+        "none"
+      ],
+      "description": "Which grading scale label belongs to. none = naturals with no grit."
+    },
+    "type": {
+      "enum": [
+        "waterstone",
+        "diamond",
+        "film",
+        "compound",
+        "oilstone",
+        "sandpaper",
+        "wheel",
+        "ceramic",
+        "natural"
+      ]
+    },
+    "bond": {
+      "type": "string",
+      "description": "Binder / bond type when it changes cutting behavior at the same grit, e.g. ceramic, resinoid, magnesia, vitrified, electroplated, resin-bonded, novaculite. Optional."
+    },
+    "size": {
+      "type": "object",
+      "description": "Particle size as a distribution, not a point. At least one of central or a valued spread must be present (enforced at build).",
+      "required": [
+        "measure",
+        "basis"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "measure": {
+          "enum": [
+            "diameter",
+            "radius"
+          ],
+          "description": "Particle size convention. Strongly prefer diameter. Never the edge radius, which is a different quantity."
+        },
+        "basis": {
+          "enum": [
+            "nominal-grain",
+            "effective-working"
+          ],
+          "description": "nominal-grain = the size of the abrasive grain put into the product (well defined: a graded SiC/Al2O3 powder or a diamond grade). effective-working = the size that actually cuts in use (for a friable bonded waterstone this is a use-dependent slurry, knowable only by independent measurement). Fixed-grit media (diamond plates, films, paste) collapse the two; record effective-working."
+        },
+        "central": {
+          "type": "object",
+          "required": [
+            "stat",
+            "um"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "stat": {
+              "enum": [
+                "median",
+                "mean",
+                "midpoint"
+              ],
+              "description": "median = d50. mean assumes nothing about skew (milled abrasive is roughly log-normal, so mean > median). midpoint = halfway of a stated range, a label not a real statistic."
+            },
+            "um": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "spread": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "description": "Physical width of the distribution. percentile = standards-defined d3/d50/d94. geometric-sd = log-normal spread (gsd). range = a stated min/max band (a graded diamond 2 to 4 um, or a natural). none = no spread published.",
+          "properties": {
+            "kind": {
+              "enum": [
+                "percentile",
+                "geometric-sd",
+                "range",
+                "none"
+              ]
+            },
+            "d3": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "d50": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "d94": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "gsd": {
+              "type": "number",
+              "exclusiveMinimum": 1
+            },
+            "min": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        }
+      }
+    },
+    "stage_override": {
+      "enum": [
+        "grinding",
+        "honing",
+        "polishing"
+      ],
+      "description": "Only set when the micron-derived stage is wrong for this medium. Stage is normally computed, not stored."
+    },
+    "conforms_to": {
+      "type": "object",
+      "description": "Relational link from a product to a standard grade entry. Set ONLY for genuine conformance, not for merely sharing a grit number (that case is left unset and derived). When basis is graded-to, the product inherits the referenced standard's size distribution.",
+      "required": [
+        "ref",
+        "basis"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ref": {
+          "type": "string",
+          "description": "id of the standard grade entry, e.g. fepa-p-p2000."
+        },
+        "basis": {
+          "enum": [
+            "graded-to",
+            "maker-claimed",
+            "nominal-only"
+          ],
+          "description": "graded-to = genuinely manufactured to the standard grade, inherits its distribution. maker-claimed = the maker states the grade with no proof. nominal-only = shares the grit number but does not conform (normally left unset and derived, not stored)."
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "tier"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tier": {
+              "enum": [
+                "A-standard",
+                "B-manufacturer",
+                "C-estimated"
+              ]
+            },
+            "ref": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "tier"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tier": {
+          "enum": [
+            "A-standard",
+            "B-manufacturer",
+            "C-estimated",
+            "none-published",
+            "seed-schwarz"
+          ],
+          "description": "Confidence tier, about how the number was established, NOT what unit it is in. A-standard = defined by a published standard (or an independent measurement). B-manufacturer = the maker published it, including a maker's micron figure: being in microns does not raise the tier. C-estimated = estimated, with reasoning in notes. none-published = maker states no grit or micron at all (the micron is our inference and must render as such). seed-schwarz = transcribed from Sharpen This, pending upgrade."
+        },
+        "ref": {
+          "type": "string",
+          "description": "Human-readable citation."
+        },
+        "url": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+# ISO 8486-2 / FEPA-F standard (BONDED abrasive microgrits, the "F" series used
+# on grinding wheels and bonded stones). Definitional backbone. micron is the
+# ISO 8486-2 ds50 (median grain size). tier A-standard, no brand.
+#
+# This is the F MICROGRIT series only (F230 to F2000). The F macrogrits (F4 to
+# F220) are sieve-graded under ISO 8486-1 and have no sedimentation distribution,
+# so they are not included here. F microgrits are the bonded counterpart to the
+# FEPA-P coated microgrits (see fepa-p.yaml): same maker (FEPA), different product
+# (bonded vs coated), different distribution convention (F uses ds94, P uses ds95).
+#
+# The "F" grit number is a label; the micron column (ds50) is the physical grain
+# size. F microgrits run FINER per number than the same FEPA-P number at the
+# fine end (F400 ds50 17.3 um vs P400 35 um is NOT directly comparable: the F and
+# P series diverge below the macrogrit boundary and each carries its own value).
+#
+# DISTRIBUTION (size.spread): ISO 8486-2 grades each F microgrit by a four-point
+# distribution measured by photosedimentometer (Table 1, the canonical column set
+# used here):
+#   - ds3  = diameter at the 3 % cumulative (coarse-tail) point, a MAX.
+#   - ds50 = median diameter (50 % point), a RANGE (+/- tolerance).
+#   - ds94 = diameter at the 94 % cumulative (fine-tail) point, a MIN. (NOTE the
+#            fine point is ds94, NOT the ds95 used by the FEPA-P coated series.)
+#   - For the THREE finest grades (F1200, F1500, F2000) the standard switches the
+#     fine-tail spec from the 94 % point to the 80 % point (ds80, a min) and
+#     leaves ds94 blank. So F1200/F1500/F2000 carry NO ds94; their published
+#     fine-tail min (ds80) is recorded in notes, not in the d94 slot. This mirrors
+#     how JIS R6001 #8000 uses ds75 instead of ds94 (see jis-r6001.yaml).
+# ISO 8486-2 Table 1 has NO ds0 (max-particle) column; a ds0 / max-grit point
+# belongs to the COATED microgrit standards (ISO 6344-3 / FEPA-P), not to bonded F
+# microgrits. So no ds0 is recorded here (it does not exist in this standard).
+# central.um is the ISO 8486-2 ds50. d3/d50/d94 map directly onto the schema's
+# percentile spread.
+#
+# There is also a US sedimentation-tube table (ISO 8486-2 Table 2) with different
+# numbers and a ds95 fine point; this file uses the photosedimentometer Table 1
+# (the canonical FEPA-F / ds94 set), not Table 2.
+#
+# PRIMARY DOCUMENT and FREE REPRODUCTIONS (provenance, 2026-06-25): the standard
+# is ISO 8486-2 (Bonded abrasive products, determination and designation of grain
+# size distribution, Part 2: microgrits F230 to F2000) = FEPA Standard 42-2:2006
+# = GB/T 2481.2. The ISO full text is paywalled, but the numeric table is a fact
+# and is freely reproduced. The complete ds3 / ds50 / ds94 table below was sourced
+# and cross-checked across THREE independent free reproductions that agree to the
+# decimal on every overlapping value:
+#   1. ISO 8486-2:2007(E) official preview PDF (iTeh free sample): the standard
+#      itself, the only free source covering F1500/F2000. Full Table 1, F230-F2000.
+#      https://cdn.standards.iteh.ai/samples/42206/bffe1477016e471fa9a316226d730a92/ISO-8486-2-2007.pdf
+#   2. BIS IS 15288 (Part 2):2003 = ISO 8486-2:1996, Public.Resource.org (the free
+#      Indian national adoption, full text): Table 1 for F230-F1200 (the 1996
+#      edition stops at F1200). Matches edition 1 above exactly.
+#      https://law.resource.org/pub/in/bis/S01/is.15288.2.2003.pdf
+#   3. GNP Graystar "FEPA F Standard - Microgrits" datasheet (FEPA 42-2:2006), a
+#      freely-posted manufacturer reproduction: F240-F1200, columns D3% max /
+#      D50% / D94% min. Matches sources 1 and 2 exactly (prints ds50 as a min-max
+#      range, e.g. F240 = 42.5-46.5, identical to 44.5 +/- 2).
+#      https://gnpgraystar.com/wp-content/uploads/2020/05/FEPAFStandard.pdf
+# No disagreements among the three sources on any value. F1500 and F2000 rest on
+# source 1 only (the official ISO preview itself), as they postdate the 1996/BIS
+# edition and the GNP datasheet's range.
+meta:
+  type: wheel
+  grading_system: fepa-f
+  phase: 1
+  default_source:
+    tier: A-standard
+    ref: "PRIMARY: ISO 8486-2 (bonded abrasive microgrits F230-F2000) = FEPA Standard 42-2:2006 = GB/T 2481.2; photosedimentometer Table 1 ds3 / ds50 / ds94 (ds80 fine point for F1200-F2000). ISO full text paywalled; numeric table cross-checked across three free reproductions that agree to the decimal: ISO 8486-2:2007 official preview PDF (url below, the only free source covering F1500/F2000), BIS IS 15288 (Part 2):2003 = ISO 8486-2:1996 (law.resource.org, F230-F1200), and the GNP Graystar FEPA-F microgrit datasheet (F240-F1200)."
+    url: "https://cdn.standards.iteh.ai/samples/42206/bffe1477016e471fa9a316226d730a92/ISO-8486-2-2007.pdf"
+    verified: "2026-06-25"
+entries:
+  - id: iso-8486-f230
+    label: "F230"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 53 }
+      spread: { kind: percentile, d3: 82, d50: 53, d94: 34 }
+    notes: "ISO 8486-2 Table 1: ds3 82 (max), ds50 53 +/- 3 (50-56), ds94 34 (min). First F microgrit (macrogrit boundary; F220 and coarser are sieve-graded ISO 8486-1). Cross-checked ISO 8486-2:2007 + BIS IS 15288-2:2003 (GNP datasheet omits F230). d94 is the bonded ds94 fine-tail min (not ds95)."
+  - id: iso-8486-f240
+    label: "F240"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 44.5 }
+      spread: { kind: percentile, d3: 70, d50: 44.5, d94: 28 }
+    notes: "ISO 8486-2 Table 1: ds3 70 (max), ds50 44.5 +/- 2 (42.5-46.5), ds94 28 (min). Cross-checked across all three free sources (ISO 8486-2:2007, BIS IS 15288-2, GNP Graystar)."
+  - id: iso-8486-f280
+    label: "F280"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 36.5 }
+      spread: { kind: percentile, d3: 59, d50: 36.5, d94: 22 }
+    notes: "ISO 8486-2 Table 1: ds3 59 (max), ds50 36.5 +/- 1.5 (35.0-38.0), ds94 22 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f320
+    label: "F320"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 29.2 }
+      spread: { kind: percentile, d3: 49, d50: 29.2, d94: 16.5 }
+    notes: "ISO 8486-2 Table 1: ds3 49 (max), ds50 29.2 +/- 1.5 (27.7-30.7), ds94 16.5 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f360
+    label: "F360"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 22.8 }
+      spread: { kind: percentile, d3: 40, d50: 22.8, d94: 12 }
+    notes: "ISO 8486-2 Table 1: ds3 40 (max), ds50 22.8 +/- 1.5 (21.3-24.3), ds94 12 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f400
+    label: "F400"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 17.3 }
+      spread: { kind: percentile, d3: 32, d50: 17.3, d94: 8 }
+    notes: "ISO 8486-2 Table 1: ds3 32 (max), ds50 17.3 +/- 1 (16.3-18.3), ds94 8 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f500
+    label: "F500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 12.8 }
+      spread: { kind: percentile, d3: 25, d50: 12.8, d94: 5 }
+    notes: "ISO 8486-2 Table 1: ds3 25 (max), ds50 12.8 +/- 1 (11.8-13.8), ds94 5 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f600
+    label: "F600"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 9.3 }
+      spread: { kind: percentile, d3: 19, d50: 9.3, d94: 3 }
+    notes: "ISO 8486-2 Table 1: ds3 19 (max), ds50 9.3 +/- 1 (8.3-10.3), ds94 3 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f800
+    label: "F800"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 6.5 }
+      spread: { kind: percentile, d3: 14, d50: 6.5, d94: 2 }
+    notes: "ISO 8486-2 Table 1: ds3 14 (max), ds50 6.5 +/- 1 (5.5-7.5), ds94 2 (min). Cross-checked across all three free sources."
+  - id: iso-8486-f1000
+    label: "F1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4.5 }
+      spread: { kind: percentile, d3: 10, d50: 4.5, d94: 1 }
+    notes: "ISO 8486-2 Table 1: ds3 10 (max), ds50 4.5 +/- 0.8 (3.7-5.3), ds94 1 (min). Last grade specified by ds94; F1200 and finer switch the fine-tail spec to ds80. Cross-checked across all three free sources."
+  - id: iso-8486-f1200
+    label: "F1200"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 3 }
+      spread: { kind: percentile, d3: 7, d50: 3 }
+    notes: "ISO 8486-2 Table 1: ds3 7 (max), ds50 3 +/- 0.5 (2.5-3.5), ds80 1 (min). NO ds94 for this grade: the standard specifies the fine-tail at the 80 percent point (ds80 = 1 um min), not the 94 percent point, so the d94 slot is omitted. Cross-checked across all three free sources (BIS edition wrote it as '1 at 80 percent', ISO 8486-2:2007 formalized the ds80 column)."
+  - id: iso-8486-f1500
+    label: "F1500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2 }
+      spread: { kind: percentile, d3: 5, d50: 2 }
+    notes: "ISO 8486-2:2007 Table 1: ds3 5 (max), ds50 2 +/- 0.4 (1.6-2.4), ds80 0.8 (min). NO ds94 (fine-tail spec is ds80, not the 94 percent point). 2007-only grade: absent from the 1996/BIS edition and the GNP datasheet, so this rests on the official ISO 8486-2:2007 preview alone (the standard itself, not a third-party copy)."
+  - id: iso-8486-f2000
+    label: "F2000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.2 }
+      spread: { kind: percentile, d3: 3.5, d50: 1.2 }
+    notes: "ISO 8486-2:2007 Table 1: ds3 3.5 (max), ds50 1.2 +/- 0.3 (0.9-1.5), ds80 0.5 (min). NO ds94 (fine-tail spec is ds80). Finest F microgrit. 2007-only grade, rests on the official ISO 8486-2:2007 preview alone."

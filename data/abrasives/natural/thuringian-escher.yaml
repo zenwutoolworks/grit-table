@@ -1,0 +1,35 @@
+# Thuringian / Escher hone (Thuringia, Germany).
+# The prized vintage ultra-fine RAZOR finisher (maker J.G. Escher & Sohn; also
+# called Water Hone, Yellow-Green / Blue-Green Escher). A clay-and-quartz slate
+# that went through low-grade metamorphism (Upper Devonian). NO grit number and
+# NO measured micron: the figure is a folklore grit-equivalent only.
+#
+# WHY A RANGE, NOT A POINT: a natural slate, not graded to a particle standard,
+# with grade/color variation. The particles are described as sub-micron, but that
+# is inferred from scratch pattern, not sized. Science of Sharp imaged the scratch
+# pattern as FINER than a #8000 Shapton and noted it cuts by a slightly different
+# process than JNats or Arkansas, qualitative, not a sized-particle measurement.
+# So the micron band is our inference from a community ~10000-12000 grit-equivalent
+# anchored below the awasedo fine end, tier C-estimated.
+#
+# Collector / old-stock only: the last Thuringian mine closed in 1966 before the
+# area became a preserve. Modern Thuringian slate is sold but is not the same as
+# the older Escher stones.
+meta:
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Community grit-equivalent ~10000-12000 from naturalwhetstones.com and shavehelp.com; scratch pattern finer than #8000 Shapton (qualitative) from Science of Sharp. No measured micron exists; particles called sub-micron by inference. Last mine closed 1966, collector/old-stock only."
+    url: "https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/escher-thuringian-hone/"
+    verified: "2026-06-27"
+entries:
+  - id: thuringian-escher
+    label: "Thuringian / Escher"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 1.25 }
+      spread: { kind: range, min: 0.5, max: 2 }
+    notes: "Vintage ultra-fine razor finisher (J.G. Escher & Sohn), collector/old-stock only: last mine closed 1966. Clay-and-quartz metamorphic slate. Community grit-equivalent ~10000-12000 (best color grades), lower-grade modern slate cited ~6000-8000. https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/escher-thuringian-hone/ and https://shavehelp.com/straight-razor-hones-the-definitive-guide-part-3/ . Science of Sharp finds the scratch pattern finer than a #8000 Shapton (qualitative, not a sized measurement): https://scienceofsharp.com/2015/08/28/the-barber-hone/ . Particles called sub-micron by inference; the micron band here is our estimate from the grit-equivalent, below the awasedo fine end. No measured micron."

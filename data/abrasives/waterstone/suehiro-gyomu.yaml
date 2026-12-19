@@ -1,0 +1,51 @@
+# Suehiro gyomu (professional) #8000 finishing stones: W-8 and G-8 (Suehiro).
+# These are surfaced as a bonus during the Phase 2 Suehiro pass: unlike the Ouka, Debado,
+# and Cerax lines (all micron-dark), Suehiro publishes a particle size for the W-8 and
+# G-8 on its own site. Both are #8000 and both state "average particle size of 2 to 1.5
+# microns", so this is a genuine B-manufacturer figure. They are different formulations
+# (W-8 = white alundum WA; G-8 = a mixed WA + green carborundum GC abrasive), so each
+# gets its own entry though the published band is identical. The maker gives a band, not
+# a point, so the spread is recorded as a range (min 1.5, max 2.0) with the band midpoint
+# as the central value (a label, not a measured median).
+meta:
+  brand: Suehiro
+  line: Gyomu (W-8 / G-8)
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Suehiro product pages (suehiro-toishi.com): W-8 and G-8 both state 'average particle size of 2 to 1.5 microns'"
+    url: "https://www.suehiro-toishi.com/en/gyomu/w-8/"
+    verified: "2026-06-27"
+entries:
+  - id: suehiro-gyomu-w8-8000
+    model: W-8
+    label: "#8000"
+    bond: white-alundum
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 1.75 }
+      spread: { kind: range, min: 1.5, max: 2.0 }
+    source:
+      tier: B-manufacturer
+      ref: "Suehiro W-8 page: 'white alundum (WA) abrasive with an average particle size of 2 to 1.5 microns'"
+      url: "https://www.suehiro-toishi.com/en/gyomu/w-8/"
+      verified: "2026-06-27"
+    notes: "Suehiro's own published band. central is the band midpoint (a label, not a measured median)."
+  - id: suehiro-gyomu-g8-8000
+    model: G-8
+    label: "#8000"
+    bond: WA-GC-mix
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 1.75 }
+      spread: { kind: range, min: 1.5, max: 2.0 }
+    source:
+      tier: B-manufacturer
+      ref: "Suehiro G-8 page: 'mixed abrasive of white alundum (WA) and green carborundum (GC), average particle size of 2 to 1.5 microns'"
+      url: "https://www.suehiro-toishi.com/en/gyomu/g-8/"
+      verified: "2026-06-27"
+    notes: "Suehiro's own published band. Same #8000 figure as the W-8 but a different abrasive mix (WA + GC). central is the band midpoint."

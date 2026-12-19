@@ -1,0 +1,104 @@
+meta:
+  brand: Mirka
+  line: Microfinishing film (MI231 / Polarstar SR)
+  type: film
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Mirka states the micron per film grade; the mid grades are retailer-summarized (C-confidence)"
+    url: "https://www.mirka.com/en-us/p/MI231A-5MIL--200-50----0"
+    verified: "2026-06-29"
+entries:
+  - id: mirka-mi231-60
+    label: "MI231 60 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "Maker micron (~P220)."
+  - id: mirka-mi231-40
+    label: "MI231 40 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    notes: "~P360; retailer-summarized, not yet confirmed on the official title (C-confidence)."
+    source:
+      tier: C-estimated
+      ref: "Mirka states the micron per film grade; the mid grades are retailer-summarized (C-confidence)"
+      url: "https://www.mirka.com/en-us/p/MI231A-5MIL--200-50----0"
+      verified: "2026-06-29"
+  - id: mirka-mi231-30
+    label: "MI231 30 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "~P500; retailer-summarized (C-confidence)."
+    source:
+      tier: C-estimated
+      ref: "Mirka states the micron per film grade; the mid grades are retailer-summarized (C-confidence)"
+      url: "https://www.mirka.com/en-us/p/MI231A-5MIL--200-50----0"
+      verified: "2026-06-29"
+  - id: mirka-mi231-20
+    label: "MI231 20 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "~P800; retailer-summarized (C-confidence)."
+    source:
+      tier: C-estimated
+      ref: "Mirka states the micron per film grade; the mid grades are retailer-summarized (C-confidence)"
+      url: "https://www.mirka.com/en-us/p/MI231A-5MIL--200-50----0"
+      verified: "2026-06-29"
+  - id: mirka-mi231-15
+    label: "MI231 15 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "~P1200; retailer-summarized (C-confidence)."
+    source:
+      tier: C-estimated
+      ref: "Mirka states the micron per film grade; the mid grades are retailer-summarized (C-confidence)"
+      url: "https://www.mirka.com/en-us/p/MI231A-5MIL--200-50----0"
+      verified: "2026-06-29"
+  - id: mirka-mi231-9
+    label: "MI231 9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    notes: "Maker micron (~P2500). Mirka's micron runs slightly past the FEPA-P median for the same grit."
+  - id: mirka-sr-7
+    label: "Polarstar SR 7 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 7 }
+      spread: { kind: none }
+    notes: "Maker micron (~P2500). Micro spot-repair film."
+  - id: mirka-sr-5
+    label: "Polarstar SR 5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "Maker micron (~3000-grit class)."
+  - id: mirka-sr-3
+    label: "Polarstar SR 3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Maker micron (~5000-grit class), past the FEPA-P range."

@@ -1,0 +1,70 @@
+# Dan's Whetstone Company (Pearcy, Arkansas, est. 1976), maker-named grade line.
+# Natural novaculite, the SAME mineral as the generic Arkansas file. The novaculite
+# crystal grain is a near-constant 3-5 um across grades; grades differ by DENSITY,
+# not grain size. Dan's grades to specific gravity (a US-government density
+# measurement) and labels its grit column "Related Grit Size" with the explicit
+# header "This table does not reflect man-made stone grades", so the grit numbers
+# are a comparison, not a true grit.
+#
+# This file exists to carry Dan's OWN grade names, density specs, and comparison
+# numbers (cited to danswhetstone.com), distinct from the generic arkansas.yaml.
+# The effective-working micron is the same novaculite physics: grade-dependent
+# even though the crystal grain is constant, recorded as {min,max} ranges anchored
+# to the 2019 bestsharpeningstones.com microscopic scratch-pattern study used in
+# arkansas.yaml. tier C-estimated (the micron is third-party-measured, the grade
+# names and density are the maker's own).
+#
+# Taxonomy note specific to Dan's: it treats Translucent and Black as color
+# classifications INSIDE the True Hard grade (all at specific gravity 2.50+), and
+# uses "Black Hard Arkansas", not "Surgical Black".
+meta:
+  type: oilstone
+  grading_system: none
+  bond: novaculite
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Grade names, density (specific gravity) standards, and 'Related Grit Size' comparison from Dan's Whetstone 'Stone Grades 101' (maker states grit numbers are not man-made stone grades). Effective-working micron from Best Sharpening Stones 2019 microscopic scratch-pattern study vs 3M lapping film (third-party), same as arkansas.yaml."
+    url: "https://danswhetstone.com/information/stone-grades-101/"
+    verified: "2026-06-27"
+entries:
+  - id: dans-soft-arkansas
+    label: "Dan's Soft Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 12 }
+      spread: { kind: range, min: 10, max: 14 }
+    notes: "Dan's grade: Medium, specific gravity 2.20-2.30, 'Related Grit Size' 600-800. Effective ~12 um per the scratch study (same as generic Soft Arkansas). Maker labels the grit column 'This table does not reflect man-made stone grades'. https://danswhetstone.com/information/stone-grades-101/"
+  - id: dans-hard-arkansas
+    label: "Dan's Hard Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 10.5 }
+      spread: { kind: range, min: 9, max: 12 }
+    notes: "Dan's grade: Fine, specific gravity 2.30-2.45, 'Related Grit Size' 800-1000. Effective ~10-11 um (same as generic Hard white Arkansas). https://danswhetstone.com/information/stone-grades-101/"
+  - id: dans-true-hard-arkansas
+    label: "Dan's True Hard Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 6 }
+      spread: { kind: range, min: 5, max: 8 }
+    notes: "Dan's grade: Extra Fine, specific gravity 2.50+, 'Related Grit Size' 1200+. Dan's caps its comparison scale at 1200+ for everything True Hard and above (a conservative call vs Preyda, which runs the same stones to 4000-10000). Effective ~5-7 um, near the novaculite grain floor. https://danswhetstone.com/information/stone-grades-101/"
+  - id: dans-translucent-arkansas
+    label: "Dan's Translucent Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 5.5 }
+      spread: { kind: range, min: 4, max: 7 }
+    notes: "Color classification inside Dan's True Hard grade (specific gravity 2.50+); Dan's states color is not the determining factor, density is. Effective ~5-6 um per the scratch study for translucent novaculite (same as generic Translucent). Dan's own comparison caps it at 1200+; the finer micron here follows the measured scratch study, not Dan's comparison number. https://danswhetstone.com/information/stone-grades-101/"
+  - id: dans-black-hard-arkansas
+    label: "Dan's Black Hard Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 4.5 }
+      spread: { kind: range, min: 3, max: 6 }
+    notes: "Color classification inside Dan's True Hard grade (specific gravity 2.50+); Dan's term is 'Black Hard', not 'Surgical Black'. Densest grade, inferred at or below Translucent near the 3-5 um novaculite grain floor. The 2019 scratch study did not test the black grade directly, so this is the weakest-sourced micron here, inference from the density hierarchy, flagged for upgrade. https://danswhetstone.com/information/stone-grades-101/"

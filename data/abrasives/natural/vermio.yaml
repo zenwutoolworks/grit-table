@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Vermio (Greek)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Greek black-slate razor finisher; micron is a scratch-pattern analogy only, no SEM"
+    url: "http://www.tomonagura.com/Escher-Razor-Hones/greek-vermio-hone.html"
+    verified: "2026-06-29"
+entries:
+  - id: vermio
+    label: "Vermio"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: range, min: 1, max: 2 }
+    notes: "C-estimated from 'behaves like a high-end #8000 to #10000', a scratch-pattern analogy, not a measurement. Mt. Vermio, Macedonia; slow razor finisher used after ~#8000. Small-batch quarrying."

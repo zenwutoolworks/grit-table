@@ -1,0 +1,44 @@
+meta:
+  brand: Pride Abrasives
+  line: Pride water stones
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Retailer table (bestsharpeningstones); #1000 = 14 micron independently corroborated on knifemerchant"
+    url: "https://www.bestsharpeningstones.com/pride-abrasive-water-stones"
+    verified: "2026-06-29"
+entries:
+  - id: pride-600
+    label: "#600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 24 }
+      spread: { kind: none }
+    notes: "Retailer-table micron (B). Vitrified aluminum oxide, made in USA."
+  - id: pride-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "Retailer-table micron, independently corroborated on knifemerchant. Best-anchored Pride figure."
+  - id: pride-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "Retailer-table micron."
+  - id: pride-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Retailer-table micron. The 220/400/8000/10000 grades publish no micron."

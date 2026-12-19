@@ -1,0 +1,73 @@
+# Hall's Arkansas / R.H. Preyda (Ouachita Mountains, Hot Springs AR), maker-named.
+# Hall's is now R.H. Preyda, the same operation rebranded. Natural novaculite, the
+# SAME mineral as the generic Arkansas file: crystal grain a near-constant 3-5 um,
+# grades differ by DENSITY not grain size. Preyda grades by density labels (it
+# publishes NO specific-gravity numbers, unlike Dan's) and prints a comparison
+# chart whose grit numbers it explicitly disclaims as not the true grit.
+#
+# Preyda's own disclaimer, verbatim from rhpreyda.com/explore:
+#   "All Arkansas sharpening stones are graded by their own unique density."
+#   "This chart exemplifies our scale by which find RH Preyda natural Arkansas
+#    Stone to be comparable in performance to synthetic stone grit levels."
+#   "Grit ranges shown are not a true grit size of the crystalline that makes up
+#    Novaculite."
+#
+# This file carries Preyda's OWN grade names and comparison numbers, distinct from
+# the generic arkansas.yaml and from dans-whetstone.yaml. Worth noting: Preyda's
+# comparison scale runs FAR finer at the top end than Dan's for the same stones
+# (Preyda Translucent 8000-10000 vs Dan's True Hard 1200+), which is exactly why
+# both makers label the numbers as not-true-grit. The effective-working micron
+# follows the same novaculite physics, anchored to the 2019 scratch-pattern study;
+# the maker's comparison grit is recorded in notes but NOT used to set the micron.
+# tier C-estimated.
+meta:
+  type: oilstone
+  grading_system: none
+  bond: novaculite
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Grade names and grit-comparison chart from R.H. Preyda (formerly Hall's Arkansas), which states the chart is a performance comparison and the grit numbers are not the true crystalline size of novaculite. Effective-working micron from Best Sharpening Stones 2019 microscopic scratch-pattern study vs 3M lapping film (third-party), same as arkansas.yaml."
+    url: "https://www.rhpreyda.com/explore"
+    verified: "2026-06-27"
+entries:
+  - id: preyda-soft-arkansas
+    label: "Hall's / Preyda Soft Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 12 }
+      spread: { kind: range, min: 10, max: 14 }
+    notes: "Preyda grade: medium density. Comparison chart 400-600 grit (disclaimed as not true grit). Effective ~12 um per the scratch study (same as generic Soft Arkansas). https://www.rhpreyda.com/explore"
+  - id: preyda-hard-arkansas
+    label: "Hall's / Preyda Hard Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 10.5 }
+      spread: { kind: range, min: 9, max: 12 }
+    notes: "Preyda grade: fine density. Comparison chart 800-1000 grit (disclaimed). Effective ~10-11 um (same as generic Hard white Arkansas). https://www.rhpreyda.com/explore"
+  - id: preyda-black-arkansas
+    label: "Hall's / Preyda Black Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 7 }
+      spread: { kind: range, min: 6, max: 8 }
+    notes: "Preyda grade: extra fine density. Comparison chart 2000-3000 grit (disclaimed as not true grit). Effective ~7-7.5 um per the scratch study (same as generic Hard Black Arkansas). https://www.rhpreyda.com/explore"
+  - id: preyda-surgical-black-arkansas
+    label: "Hall's / Preyda Surgical Black Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 4.5 }
+      spread: { kind: range, min: 3, max: 6 }
+    notes: "Preyda grade: ultra fine density. Comparison chart 4000-6000 grit (disclaimed). Densest-but-one grade; the 2019 scratch study did not test surgical black directly, so the micron is inferred from the density hierarchy near the 3-5 um novaculite grain floor, flagged for upgrade. https://www.rhpreyda.com/explore"
+  - id: preyda-translucent-arkansas
+    label: "Hall's / Preyda Translucent Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 5.5 }
+      spread: { kind: range, min: 4, max: 7 }
+    notes: "Preyda grade: x-ultra fine density. Comparison chart 8000-10000 grit (disclaimed as not true grit; this is Preyda's finest comparison number and runs far above Dan's 1200+ cap for the equivalent stone). Effective ~5-6 um per the scratch study for translucent novaculite; the maker comparison grit is NOT used to set the micron. https://www.rhpreyda.com/explore"

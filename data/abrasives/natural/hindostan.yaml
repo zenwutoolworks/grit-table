@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Hindostan (Indiana)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Historic Indiana siltstone whetstone; figure is the measured geological grain (uniform fine siltstone tracks cutting well)"
+    url: "https://naturalwhetstones.com/"
+    verified: "2026-06-29"
+entries:
+  - id: hindostan
+    label: "Hindostan (Orange stone)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: range, min: 10, max: 32 }
+    notes: "C-estimated from the measured ~20 micron (10 to 32) grain of this uniform fine siltstone; tracks cutting better than coarse sandstones do. A seller #3000 claim contradicts the grain (20 micron is nearer #600 to #800) and is treated as unreliable. Historic Pike/Norton grades (Export, Washita-Finish, No.1)."

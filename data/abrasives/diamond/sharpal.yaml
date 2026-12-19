@@ -1,0 +1,52 @@
+meta:
+  brand: Sharpal
+  line: Diamond sharpening plate
+  type: diamond
+  grading_system: mesh+micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Sharpal product pages (maker grit label + published micron)"
+    url: "https://store.sharpal.com/collections/diamond-sharpening-tools"
+    verified: "2026-06-29"
+entries:
+  - id: sharpal-60
+    label: "Extra Coarse 220"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "Maker states 60 micron for this grade. Electroplated monocrystalline diamond; no distribution published."
+  - id: sharpal-45
+    label: "Coarse 325"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "Maker states 45 micron for this grade. Electroplated monocrystalline diamond; no distribution published."
+  - id: sharpal-25
+    label: "Fine 600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "Maker states 25 micron for this grade. Electroplated monocrystalline diamond; no distribution published."
+  - id: sharpal-15
+    label: "Extra Fine 1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "Maker states 15 micron for this grade. Electroplated monocrystalline diamond; no distribution published."
+  - id: sharpal-12
+    label: "Extra Fine 1200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    notes: "Maker states 12 micron for this grade. Electroplated monocrystalline diamond; no distribution published."

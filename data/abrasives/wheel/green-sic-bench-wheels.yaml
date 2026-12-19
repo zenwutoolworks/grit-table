@@ -1,0 +1,52 @@
+meta:
+  brand: ""
+  line: Green silicon-carbide bench wheels
+  type: wheel
+  grading_system: fepa-f
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Green SiC bench-wheel grit conforms to ANSI B74.12 / FEPA-F; micron is the FEPA-F d50"
+    url: "https://uama.org/abrasives-101/"
+    verified: "2026-06-29"
+entries:
+  - id: gsic-wheel-60
+    label: "60 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 260 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Green silicon carbide, for carbide and HSS. Norton 39C/Crystolon, CGW, United Abrasives."
+  - id: gsic-wheel-80
+    label: "80 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 185 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Green SiC. Norton 39C, CGW, United, POWERTEC."
+  - id: gsic-wheel-100
+    label: "100 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 129 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Green SiC. CGW, POWERTEC."
+  - id: gsic-wheel-120
+    label: "120 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 109 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Green SiC. Norton, CGW, United."
+  - id: gsic-wheel-150
+    label: "150 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 82 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Green SiC. POWERTEC."

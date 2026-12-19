@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Aoto (青砥, natural)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Natural blue middle stone (not the synthetic Aoto); dealer grit-equivalents"
+    url: "https://www.strataportland.com/"
+    verified: "2026-06-29"
+entries:
+  - id: aoto-natural
+    label: "Aoto (natural)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 8 }
+      spread: { kind: range, min: 8, max: 16 }
+    notes: "C-estimated ~#1000 to #2000, specimen-dependent (softer examples coarser/faster, harder finer). Altered slate, Kameoka/Tamba; early-to-mid polish, slurry-heavy. Distinct from the synthetic Aoto."

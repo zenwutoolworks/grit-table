@@ -1,0 +1,84 @@
+meta:
+  brand: Micro-Mesh
+  line: Cushioned abrasive (Regular SiC)
+  type: sandpaper
+  grading_system: micro-mesh
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Micro-Surface official conversion chart (proprietary cushioned-abrasive scale, cross-checked vs omniwax)"
+    url: "https://micro-surface.com/micro-mesh-types/"
+    verified: "2026-06-29"
+entries:
+  - id: mm-1500
+    label: "MM 1500"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "Maker micron. Proprietary cushioned SiC scale that does NOT match FEPA/CAMI (MM 1500 = 30 micron, near P500). Do not read the grit number as sandpaper grit."
+  - id: mm-1800
+    label: "MM 1800"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "Maker micron (~P1200 equivalent)."
+  - id: mm-2400
+    label: "MM 2400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 13 }
+      spread: { kind: none }
+    notes: "Maker micron (~P1500)."
+  - id: mm-3200
+    label: "MM 3200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9.5 }
+      spread: { kind: none }
+    notes: "Maker micron (~P2000 to P2500)."
+  - id: mm-3600
+    label: "MM 3600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 8.4 }
+      spread: { kind: none }
+    notes: "Maker micron (~P2500)."
+  - id: mm-4000
+    label: "MM 4000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "Maker micron."
+  - id: mm-6000
+    label: "MM 6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "Maker micron."
+  - id: mm-8000
+    label: "MM 8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Maker micron."
+  - id: mm-12000
+    label: "MM 12000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2.5 }
+      spread: { kind: range, min: 2, max: 3 }
+    notes: "Maker micron; official AO column reads 3, omniwax 2, recorded as 2 to 3."

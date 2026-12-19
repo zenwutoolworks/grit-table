@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Binsui (備水)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Binsui Kyushu stone; grit genuinely unsettled across sources (factor of ~4), no published micron"
+    url: "https://www.tomonagura.com/jnats/japanese-whetstone-glossary.html"
+    verified: "2026-06-29"
+entries:
+  - id: binsui
+    label: "Binsui"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: range, min: 10, max: 40 }
+    notes: "C-estimated, unsettled: sources span #220 to #1500 (coarse sword-polish to early kasumi). Harder/finer than Amakusa. No single central value is defensible; specimen-dependent. Wide spread recorded honestly."

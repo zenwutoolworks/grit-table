@@ -1,0 +1,51 @@
+# Norton (Saint-Gobain) Japanese-style waterstones: 220, 1000, 4000, 8000.
+# Norton's own pages (nortonabrasives.com) and catalog PDFs were inaccessible (HTTP 403),
+# so no manufacturer-direct figure could be confirmed. The values below are from
+# ToolsForWorkingWood product pages, which state them as JIS sizing and are consistent
+# across the single-grit and combination stones. Treated as C-estimated (a specialist
+# retailer's figures, not Norton's own published spec). Lee Valley's grit chart bins the
+# 4000 and 8000 coarser; conflicts noted per entry.
+meta:
+  brand: Norton
+  line: Waterstone
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "ToolsForWorkingWood product pages (stated as JIS sizing); Norton's own spec pages inaccessible (HTTP 403)"
+    url: "https://toolsforworkingwood.com/store/item/NO-WAT.XX"
+    verified: "2026-06-25"
+entries:
+  - id: norton-waterstone-220
+    label: "#220"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "C-estimated. ToolsForWorkingWood and silversmithing.com give 60 micron; Lee Valley gives 65 (generic CAMI-era table). Using 60."
+  - id: norton-waterstone-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "C-estimated. Consistent across ToolsForWorkingWood pages (single and combo); Lee Valley agrees at 14. (silversmithing.com's 9 micron looks like a JIS #1200 entry and was not used.)"
+  - id: norton-waterstone-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated. ToolsForWorkingWood and silversmithing.com give 3 micron; Lee Valley bins it at 6. Using 3."
+  - id: norton-waterstone-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated. ToolsForWorkingWood and silversmithing.com give 1.2 micron; Lee Valley gives 3 (which may be Norton's nominal grit-chart equivalence, vs the finer actual median). Using 1.2."

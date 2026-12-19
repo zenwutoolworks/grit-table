@@ -1,0 +1,68 @@
+meta:
+  brand: Norton
+  line: Norax engineered belts (X-grade)
+  type: sandpaper
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Norton Norax; the X-number is the particle size in microns (Work Sharp Ken Onion belts use X4/X22/X65)"
+    url: "https://www.sharpeningsupplies.com/products/work-sharp-ken-onion-edition-replacement-belt-kit"
+    verified: "2026-06-29"
+entries:
+  - id: norax-x4
+    label: "X4"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "Maker micron (X-number = micron). Aluminum-oxide engineered pyramid. Work Sharp Ken Onion 'Fine'. Norax is a Norton product, not 3M."
+  - id: norax-x16
+    label: "X16"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 16 }
+      spread: { kind: none }
+    notes: "Maker micron. Industrial grade."
+  - id: norax-x22
+    label: "X22"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 22 }
+      spread: { kind: none }
+    notes: "Maker micron. Work Sharp Ken Onion 'Medium'."
+  - id: norax-x30
+    label: "X30"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "Maker micron."
+  - id: norax-x45
+    label: "X45"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "Maker micron."
+  - id: norax-x65
+    label: "X65"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 65 }
+      spread: { kind: none }
+    notes: "Maker micron. Work Sharp Ken Onion 'Coarse' (page states 65 micron)."
+  - id: norax-x100
+    label: "X100"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 100 }
+      spread: { kind: none }
+    notes: "Maker micron."

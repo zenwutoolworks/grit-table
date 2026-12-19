@@ -1,0 +1,62 @@
+# Arkansas oilstones (natural novaculite).
+# Graded by density / finish, not by a grit number. micron is the EFFECTIVE
+# abrasion size, which is grade-dependent even though the novaculite crystal
+# grain is a near-constant 3-5 um across grades (the difference between grades
+# is density and porosity, not grain size).
+#
+# Best available micron source: bestsharpeningstones.com 2019 microscopic study,
+# which compared Arkansas scratch patterns against 3M lapping film of known
+# micron rating at 100x. Independent empirical measurement, not manufacturer-
+# published, so tier B-manufacturer is too strong; these are tier C-estimated
+# with the measurement cited. Naturals vary specimen to specimen, so several are
+# {min,max} ranges.
+meta:
+  type: oilstone
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Best Sharpening Stones, 'Arkansas Sharpening Stone Grits' (2019 microscopic scratch-pattern study vs 3M lapping film)"
+    url: "https://www.bestsharpeningstones.com/articles/arkansas-sharpening-stone-grits.php"
+    verified: "2026-06-25"
+entries:
+  - id: arkansas-soft
+    label: "Soft Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 12 }
+      spread: { kind: range, min: 10, max: 14 }
+    notes: "Effective ~12 um (about 1200 CAMI by the scratch study). Softest, most porous of the true Arkansas grades; cuts faster than grain size implies. Range covers specimen variation."
+  - id: arkansas-hard-white
+    label: "Hard Arkansas (white)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 10.5 }
+      spread: { kind: range, min: 9, max: 12 }
+    notes: "Effective ~10-11 um (about 1500 CAMI by the scratch study). Denser than Soft."
+  - id: arkansas-hard-black
+    label: "Hard Black Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 7 }
+      spread: { kind: range, min: 6, max: 8 }
+    notes: "Effective ~7-7.5 um (about 2300-2500 CAMI). Sharpening Supplies separately rates it ~4000 JIS-equivalent, a finer call; the scratch study is the conservative micron used here. https://www.sharpeningsupplies.com/blogs/articles/what-grit-is-a-hard-black-arkansas-stone"
+  - id: arkansas-translucent
+    label: "Translucent Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 6 }
+      spread: { kind: range, min: 5, max: 7 }
+    notes: "Effective ~5.5-6 um (about 3500-4000 CAMI by the scratch study). Razor forums claim up to 8000-grit, unmeasured; the measured value is more conservative. Near the novaculite crystal grain floor (3-5 um)."
+  - id: arkansas-surgical-black
+    label: "Surgical Black Arkansas"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 4.5 }
+      spread: { kind: range, min: 3, max: 6 }
+    notes: "C-estimated, weakest sourcing here. The 2019 scratch study did NOT test Surgical Black. It is the densest grade (Dan's guarantees specific gravity >= 2.50), so it is inferred to sit at or below Translucent, near the 3-5 um novaculite grain floor. No direct micron measurement found; range is inference from the grade hierarchy, flagged for upgrade."

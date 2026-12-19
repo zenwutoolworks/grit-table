@@ -1,0 +1,108 @@
+# Venev resin-bonded diamond stones (Russian). The standout micron-native diamond
+# line: the grit designation IS the micron band, written as max/min (e.g. "50/40"
+# means diamonds between 50 and 40 micron, nothing coarser or finer). So every
+# entry carries a `range` spread (min/max), not a single point, and the central
+# value is the midpoint of that band. tier B-manufacturer (a maker figure).
+# bond: resin-bonded (phenolic resin composite; coarse grits use a boron-modified
+# phenolic "B2-O1", fine grits an organic phenolic "OSB"; a newer "OCB" yellow
+# binder exists for fine grits). The bond field is load-bearing here: at the same
+# nominal micron a resin-bonded Venev cuts differently from an electroplated plate.
+# Venev also marks FEPA-F and GOST 9206 grit on the reverse; FEPA-F noted in
+# `notes` (the coarse end has minor FEPA-label ambiguity, the micron pair does not).
+# NOT conformed to FEPA-D (data/standards/fepa-d.yaml): Venev's designation is the
+# maker's own micron max/min band, not the ISO 6106 / FEPA-D D-number grade, and the
+# bands do not line up with the FEPA-D sieve bands (e.g. Venev 50/40 vs FEPA-D D46
+# 38-45 / D54 45-53). Left as its own micron-native B-manufacturer point.
+meta:
+  brand: Venev
+  line: Resin-bonded diamond
+  type: diamond
+  grading_system: micron-native
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Venev diamond designation = micron max/min band; Gritomatic Venev listings"
+    url: "https://www.gritomatic.com/collections/venev-industrial-diamonds"
+    verified: "2026-06-27"
+entries:
+  - id: venev-200-160
+    label: "200/160 (F80)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 180 }
+      spread: { kind: range, min: 160, max: 200 }
+    notes: "FEPA-F ~F80. Coarsest common Venev grade."
+  - id: venev-160-125
+    label: "160/125"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 142.5 }
+      spread: { kind: range, min: 125, max: 160 }
+    notes: "FEPA-F cited as both ~F80 and ~F90-95; the micron band itself is unambiguous."
+  - id: venev-100-80
+    label: "100/80 (F150)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 90 }
+      spread: { kind: range, min: 80, max: 100 }
+    notes: "FEPA-F ~F150."
+  - id: venev-50-40
+    label: "50/40 (F240)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 45 }
+      spread: { kind: range, min: 40, max: 50 }
+    notes: "FEPA-F ~F240. Vendor's own example of the naming: 'only diamonds between 50 and 40 microns'."
+  - id: venev-20-14
+    label: "20/14 (F400)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 17 }
+      spread: { kind: range, min: 14, max: 20 }
+    notes: "FEPA-F ~F400."
+  - id: venev-7-5
+    label: "7/5 (F800)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 6 }
+      spread: { kind: range, min: 5, max: 7 }
+    notes: "FEPA-F ~F800. OSB organic phenolic binder at this fineness."
+  - id: venev-3-2
+    label: "3/2 (F1200)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 2.5 }
+      spread: { kind: range, min: 2, max: 3 }
+    notes: "FEPA-F ~F1200. Genuine finishing grit, unusual for a diamond plate."
+  - id: venev-2-1
+    label: "2/1 (F1500)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 1.5 }
+      spread: { kind: range, min: 1, max: 2 }
+    notes: "FEPA-F ~F1500."
+  - id: venev-1-0
+    label: "1/0 (F2000)"
+    bond: resin-bonded
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 0.5 }
+      spread: { kind: range, min: 0.25, max: 1 }
+    notes: "FEPA-F ~F2000. '1/0' = sub-1 micron; the band's lower bound is effectively near zero, midpoint taken as ~0.5 micron (min recorded as 0.25 since schema forbids a zero minimum)."

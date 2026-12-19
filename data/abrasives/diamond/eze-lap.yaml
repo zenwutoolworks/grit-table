@@ -1,0 +1,73 @@
+# EZE-Lap electroplated diamond plates (single-layer nickel-bonded diamond on a
+# stainless base). The main long-standing DMT alternative. Electroplated plates
+# carry one crystal layer: the grit is an as-supplied mesh number, the effective
+# cut runs coarser during break-in, and (unlike DMT) EZE-Lap publishes NO micron.
+# So every micron here is C-estimated, derived from the mesh number via the same
+# mesh-to-micron reasoning DMT's own chart uses for its electroplated plates
+# (DMT publishes both; EZE-Lap mesh numbers track DMT's closely).
+# bond: electroplated (load-bearing: at the same mesh, electroplated cuts coarser
+# and less uniformly than resin-bonded).
+# NOT conformed to FEPA-D (data/standards/fepa-d.yaml): EZE-Lap's grit is a single
+# US-mesh number (150 / 250 / 400 / 600 / 1200), not a FEPA-D D-number or a FEPA
+# mesh pair (140/170 etc.), and the micron is our own DMT-anchored C-estimate, not
+# a standard band. Left as its own estimated mesh point.
+# SOURCE CAVEAT: eze-lap.com currently serves an expired TLS certificate, so the
+# maker page could not be loaded over HTTPS; the grit list is confirmed via the
+# cached maker page index plus the Knives and Tools distributor page.
+meta:
+  brand: EZE-Lap
+  line: Diamond plate
+  type: diamond
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "EZE-Lap publishes mesh grit only (no maker micron); micron estimated from mesh via the DMT electroplated mesh-to-micron chart"
+    url: "https://www.knivesandtools.com/en/ct/eze-lap-diamond.htm"
+    verified: "2026-06-27"
+entries:
+  - id: eze-lap-150
+    label: "150 mesh (X-Coarse)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 100 }
+      spread: { kind: none }
+    notes: "C-estimated from 150 mesh (DMT's own 120 mesh = 120 micron anchors the coarse end; 150 mesh ~ 100 micron). No EZE-Lap-published micron. Retailer conversions cite ~60-65 micron, but those map to a different scale; the DMT-anchored mesh reading is used for table consistency."
+  - id: eze-lap-250
+    label: "250 mesh (Coarse)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "C-estimated from 250 mesh (between DMT 220 mesh = 60 micron and 325 mesh = 45 micron). No EZE-Lap-published micron."
+  - id: eze-lap-400
+    label: "400 mesh (Medium)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 35 }
+      spread: { kind: none }
+    notes: "C-estimated from 400 mesh (~35-40 micron, near DMT 325 mesh = 45 / 600 mesh = 25). No EZE-Lap-published micron."
+  - id: eze-lap-600
+    label: "600 mesh (Fine)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "C-estimated from 600 mesh (DMT 600 mesh = 25 micron anchors this directly). No EZE-Lap-published micron."
+  - id: eze-lap-1200
+    label: "1200 mesh (Super Fine)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    notes: "C-estimated from 1200 mesh (DMT 1200 mesh = 9 micron anchors this directly). Finest EZE-Lap grade, no true finisher beyond. No EZE-Lap-published micron."

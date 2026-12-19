@@ -1,0 +1,36 @@
+meta:
+  brand: ""
+  line: Tam O'Shanter
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Tam O'Shanter community grit-equivalents per variant; no instrument data"
+    url: "https://www.griffithshavinggoods.com/products/tam-o-shanter-old-stock-natural-scottish-sharpening-honing-stone-5-125mm-x-1-7-8-40mm-x-3-8-10mm"
+    verified: "2026-06-29"
+entries:
+  - id: tam-dalmore-blue
+    label: "Dalmore Blue (coarse)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: range, min: 3, max: 6 }
+    notes: "C-estimated from community ~#3000 to #4000; coarsest member. Lithified siltstone. Vintage / NOS."
+  - id: tam-grey
+    label: "Grey/green (fine)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: range, min: 1.5, max: 2.5 }
+    notes: "C-estimated from community ~#6000 to #8000; trade grade Fine. Slurry state shifts effective coarseness; figures are for clean-water razor use."
+  - id: tam-white
+    label: "White (very fine)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: range, min: 1, max: 1.5 }
+    notes: "C-estimated from community ~#10000 to #12000; overlaps Water of Ayr."

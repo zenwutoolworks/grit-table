@@ -1,0 +1,110 @@
+# Stropping / honing compounds: green chromium oxide (Cr2O3) and a few related
+# aluminum-oxide compounds.
+# DISCIPLINE NOTE: the micron of green Cr2O3 honing compound is folklore, not a
+# measurement. Retailers state either 0.3 micron (European pastes, shaving
+# products) or 0.5 micron (most US-made bars). Both are unverified d50 claims
+# from the raw-powder spec; no SEM / ISO particle-size-distribution measurement
+# surfaced in any public source. So the Cr2O3 entries are tier C-estimated with
+# the conflict recorded, not A or B.
+# The one solid figure here is Tormek PA-70 (aluminum oxide, 3 micron), stated
+# directly on Tormek's own product page (B-manufacturer). It is coarser and is
+# also listed in dia-paste context; kept here as the sourced anchor.
+# Flexcut Gold is omitted entirely: no manufacturer micron exists to cite.
+meta:
+  brand: ""              # mixed compounds, not one brand
+  line: Chromium oxide / strop compound
+  type: compound
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Retailer-stated d50 figures for green Cr2O3 honing compound; no primary measurement"
+    url: "https://taytools.com/products/green-chromium-oxide-micro-fine-stropping-polishing-compound-bars"
+    verified: "2026-06-25"
+entries:
+  - id: chromium-oxide-green-0.5
+    label: "Green Cr2O3 (US bars)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "C-estimated: 0.5 micron is the most common US-bar retailer claim (Taytools, Work Sharp, Tokushu). No SEM/ISO measurement found; likely raw-powder d50. 60000-grit equivalence is marketing."
+  - id: chromium-oxide-green-paste-0.3
+    label: "Green Cr2O3 (EU paste)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.3 }
+      spread: { kind: none }
+    notes: "C-estimated: 0.3 micron appears on European pastes and shaving products (Workshop Heaven, Classic Shaving). May be a finer mill of the same mineral, or just a different unverified claim. Conflicts with the 0.5 micron US figure."
+  - id: veritas-honing-compound
+    brand: Veritas
+    label: "Veritas honing compound (green bar)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "B-manufacturer-ish: Lee Valley states 0.5 micron, but as 'average scratch pattern size', not particle size. Cr2O3 + Al2O3 blend, not pure Cr2O3."
+    source:
+      tier: B-manufacturer
+      ref: "Lee Valley Veritas honing compound product page (0.5 micron scratch pattern)"
+      url: "https://www.leevalley.com/en-us/shop/tools/sharpening/compounds-and-pastes/32984-veritas-honing-compound"
+      verified: "2026-06-25"
+  - id: tormek-pa70
+    brand: Tormek
+    label: "Tormek PA-70 honing compound"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Aluminum oxide (not chromium oxide). Tormek states 3 micron average directly on its product page. Coarser than the Cr2O3 strop compounds; used on the leather honing wheel."
+    source:
+      tier: B-manufacturer
+      ref: "Tormek PA-70 honing compound product page (3 micron average)"
+      url: "https://tormek.com/en/products/consumables/pa-70-honing-compound"
+      verified: "2026-06-25"
+  - id: flexcut-gold
+    brand: Flexcut
+    label: "Flexcut Gold (PW11)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.5 }
+      spread: { kind: range, min: 0.6, max: 3 }
+    notes: "none-published. Aluminum oxide + titanium oxide blend; Flexcut publishes no micron. Particles run from ~0.6 to several micron (a deliberate range for fast cut on hardened carving steel). Placement is community inference, NOT a Flexcut spec."
+    source:
+      tier: none-published
+      ref: "Flexcut Gold composition page; size range from community (no maker micron)"
+      url: "https://www.flexcut.com/home/product/pw11-flexcut-gold-polishing-compound"
+      verified: "2026-06-29"
+  - id: autosol
+    brand: Autosol
+    label: "Autosol metal polish"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: range, min: 2, max: 6 }
+    notes: "C-estimated: a chrome/metal polish (aluminum oxide), not a sharpening product; no maker sharpening micron. Vadim Kraichuk (Knife Deburring) places it 3 to 6 micron; ~3 micron central. Used as a fine stropping compound."
+    source:
+      tier: C-estimated
+      ref: "Community sizing (Kraichuk, BladeForums); composition via CAMEO"
+      url: "https://cameo.mfa.org/wiki/Autosol_Metal_Polish"
+      verified: "2026-06-29"
+  - id: worksharp-green-crox
+    brand: Work Sharp
+    label: "Work Sharp green CrOx"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "none-published: Work Sharp states only 'ultra-fine green', no micron. ~0.5 is the generic green Cr2O3 retailer claim, NOT a Work Sharp figure. Chromium oxide."
+    source:
+      tier: none-published
+      ref: "Work Sharp chromium oxide stropping compound (grade name only, no micron)"
+      url: "https://worksharptools.com/collections/strops"
+      verified: "2026-06-29"

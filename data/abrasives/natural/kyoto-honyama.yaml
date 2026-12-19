@@ -1,0 +1,44 @@
+meta:
+  brand: ""
+  line: Kyoto honyama finishers (named mines)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Named Kyoto honyama awasedo mines; grit-equivalents from dealers / sibling-stone proxies, no mine-specific SEM"
+    url: "https://www.chefknivestogo.com/atmequ.html"
+    verified: "2026-06-29"
+entries:
+  - id: ohira
+    label: "Ohira (大平)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.1 }
+      spread: { kind: none }
+    notes: "C-estimated from dealer ~#8000 to #10000 (Tomae/Suita); western Tanba honyama, mine closed decades ago, pre-closure stock. No SEM."
+  - id: okudo
+    label: "Okudo / Ozuku (奥殿)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from dealer feel ~#6000 to #15000 (king of suita); the cited #20000 is off the JIS scale and unconvertible. Mine worked-out/intermittent. No SEM."
+  - id: hideriyama
+    label: "Hideriyama (日照山)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated ~#8000 to #10000; softer stone, favored for plane irons and chisels and kasumi. Mine closed ~2005. Effective fineness varies with pressure."
+  - id: shoubu
+    label: "Shoubu / Shobudani (菖蒲谷)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.5 }
+      spread: { kind: none }
+    notes: "C-estimated ~#6000 to #8000, borrowed from sibling Umegahata awasedo (no Shobudani-specific figure). Original honyama with Nakayama. Proxy-flagged."

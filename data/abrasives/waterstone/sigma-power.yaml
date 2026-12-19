@@ -1,0 +1,46 @@
+# Sigma Power Select II (Sigma Power, Tokyo). Vitrified SiC/alumina line for high-alloy
+# and HSS steels. Sigma itself publishes only grit numbers, no micron. The micron values
+# below are Lee Valley's "effective micron" comparison chart, a third-party placement
+# (NOT a Sigma-published spec, and NOT a naive JIS conversion: Lee Valley places #1000 and
+# #3000 measurably coarser than the nominal JIS median, reflecting that Select II runs
+# coarse). Tier C-estimated throughout: cited third-party assessment, not maker or standard.
+meta:
+  brand: Sigma Power
+  line: Select II
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Lee Valley effective-micron comparison chart (third-party placement, not a Sigma-published or measured figure)"
+    url: "https://www.leevalley.com/en-us/tools/grit-charts"
+    verified: "2026-06-29"
+entries:
+  - id: sigma2-240
+    label: "#240"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 60 }, spread: { kind: none } }
+    notes: "C-estimated: Lee Valley effective-micron 60 (matches the JIS #240 band). Aluminum oxide, vitrified, for high-alloy/HSS steels."
+  - id: sigma2-400
+    label: "#400"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 30 }, spread: { kind: none } }
+    notes: "C-estimated from JIS (#400 = 28 to 32); not separately listed by Lee Valley."
+  - id: sigma2-1000
+    label: "#1000"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 14 }, spread: { kind: none } }
+    notes: "C-estimated: Lee Valley effective-micron 14, COARSER than the JIS #1000 median (10.5 to 12.5). Select II grades #1000 coarse; this is Lee Valley's placement, not a Sigma spec."
+  - id: sigma2-3000
+    label: "#3000"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 7 }, spread: { kind: none } }
+    notes: "C-estimated: Lee Valley effective-micron 7, coarser than JIS #3000 (3.5 to 4.5). Lee Valley placement."
+  - id: sigma2-6000
+    label: "#6000"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 2 }, spread: { kind: none } }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4); treat as a floor since the line runs coarse."
+  - id: sigma2-10000
+    label: "#10000"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 1.5 }, spread: { kind: none } }
+    notes: "C-estimated: Lee Valley effective-micron 1.5. Finer than the JIS-defined range (JIS stops at #8000)."
+  - id: sigma2-13000
+    label: "#13000"
+    size: { measure: diameter, basis: effective-working, central: { stat: median, um: 0.9 }, spread: { kind: none } }
+    notes: "C-estimated: Lee Valley effective-micron 0.9. Maker-convention grade beyond JIS scope."

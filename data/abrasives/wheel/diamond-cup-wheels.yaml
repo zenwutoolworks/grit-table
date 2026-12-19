@@ -1,0 +1,68 @@
+meta:
+  brand: Artco
+  line: Resin-bond diamond cup wheels
+  type: wheel
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Artco states particle size in inches per grade (11A2 / 11V9 resin-bond cup wheels); microns are conversions of the maker inch values"
+    url: "https://www.artcotools.com/products/diamond-grinding-wheel-11a2"
+    verified: "2026-06-29"
+entries:
+  - id: artco-80
+    label: "80 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 229 }
+      spread: { kind: none }
+    notes: "Artco states .009 inch (~229 micron). Resin-bond diamond cup wheel for carbide / cutter grinding."
+  - id: artco-100
+    label: "100 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 152 }
+      spread: { kind: none }
+    notes: "Artco states .006 inch (~152 micron)."
+  - id: artco-150
+    label: "150 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 102 }
+      spread: { kind: none }
+    notes: "Artco states .004 inch (~102 micron)."
+  - id: artco-220
+    label: "220 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 64 }
+      spread: { kind: none }
+    notes: "Artco states .0025 inch (~64 micron)."
+  - id: artco-320
+    label: "320 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "Artco states .0012 inch (~30 micron)."
+  - id: artco-600
+    label: "600 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 13 }
+      spread: { kind: none }
+    notes: "Artco states .0005 inch (~13 micron)."
+  - id: artco-800
+    label: "800 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 7.6 }
+      spread: { kind: none }
+    notes: "Artco states .0003 inch (~7.6 micron). Wood Turners Wonders face wheels (80/180/350) are grit-only, C-estimated, not listed here."

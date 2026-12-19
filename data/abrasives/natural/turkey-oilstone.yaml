@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Turkey oilstone (Cretan)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Turkey/Cretan oilstone descriptive grit-equivalents; no SEM published"
+    url: "https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/turkey-oilstone-cretan-oilstone/"
+    verified: "2026-06-29"
+entries:
+  - id: turkey-oilstone
+    label: "Cretan (standard)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: range, min: 3, max: 10 }
+    notes: "C-estimated ~#3000 to #4000 central; flint siliceous limestone (microquartz + lime), mostly Elounda, Crete (the Ottoman trade gave the Turkey name). Coarser than Hard Arkansas, finer than Washita. Wide spread by pressure/slurry. Amazon 8000-grit claims are unsupported."

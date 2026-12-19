@@ -1,0 +1,25 @@
+# Suehiro Debado (professional line; Suehiro). Sub-series MD / LD / SNE, large formats.
+# NO micron data recorded. Suehiro publishes only grit numbers for every Debado model,
+# and no distributor reproduces a manufacturer particle size. The entries list is
+# intentionally empty pending a citable source.
+#
+# Structural caution (the load-bearing finding for this line): the Debado model number
+# does NOT equal the grit. Recorded here so a later micron pass indexes the right grade.
+#   MD series:  MD-20 = #200 (coarse, NOT #2000), MD-100 = #1000, MD-400 = #4000.
+#   LD series:  LD-21 = #180, LD-101 = #1000, LD-601 = #4000
+#               (LD-601 was previously rated/sold as #6000; Suehiro retested and
+#                rerated it to #4000 with the formula unchanged).
+#   SNE series: No.400-SNE = #320, No.800-SNE = #600, No.1200-SNE = #1000,
+#               No.2000-SNE = #1500, No.4000-SNE = #3000, No.8000-SNE = #6000.
+meta:
+  brand: Suehiro
+  line: Debado
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "No Suehiro-published or distributor-cited micron found for any Debado MD/LD/SNE model as of 2026-06-27"
+    url: "https://www.suehiro-toishi.com/en/category/debadoseries/"
+    verified: "2026-06-27"
+entries: []

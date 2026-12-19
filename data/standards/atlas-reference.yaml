@@ -1,0 +1,99 @@
+# The reference scale: JIS R6001, fitted across its range and extended past its
+# ends in JIS's own manner, to give ONE continuous yardstick across the sharpening
+# region.
+#
+# This is NOT a new standard and does not replace ISO or JIS. It is a reading aid.
+# Construction: the real JIS R6001 medians; a piecewise log-log fit between them so
+# any grit number in range maps to a micron; and extrapolation past #240 (coarse)
+# and past #8000 (fine) by continuing JIS's own trend at each end (the local log-log
+# slope of the boundary segment). Extending past the standard is inherently
+# uncertain, and it diverges from the maker numbers: extended #16000 lands at
+# 0.35 um where makers call their own #16000 about 0.9 um. That gap is the finding,
+# maker ultra-fine grits run far coarser than an extended JIS would put them. The
+# extrapolated rungs are flagged tier C-estimated; read them as "where JIS's own
+# trend would put this number", not as a measured value.
+#
+# tier A-standard  = a real JIS R6001 grade (#240 to #8000).
+# tier C-estimated = interpolated between real JIS points (#5000), or extrapolated
+#                    past the JIS ends (#150, #220, and #10000 and finer).
+meta:
+  type: sandpaper
+  grading_system: jis-r6001
+  phase: 1
+  default_source:
+    tier: A-standard
+    ref: "Reference scale: JIS R6001 (Resonac and Washington Mills reproductions), log-log fit and end-trend extrapolation"
+    url: "https://www.washingtonmills.com/silicon-carbide/sic-particle-sizes"
+    verified: "2026-06-27"
+entries:
+  - id: ref-150
+    label: "#150"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 96.3 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated below JIS R6001 #240, continuing the coarse end-trend" }
+  - id: ref-220
+    label: "#220"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 62.8 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated below JIS R6001 #240, continuing the coarse end-trend" }
+  - id: ref-240
+    label: "#240"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 57 }, spread: { kind: none } }
+  - id: ref-320
+    label: "#320"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 40 }, spread: { kind: none } }
+  - id: ref-400
+    label: "#400"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 30 }, spread: { kind: none } }
+  - id: ref-600
+    label: "#600"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 20 }, spread: { kind: none } }
+  - id: ref-800
+    label: "#800"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 14 }, spread: { kind: none } }
+  - id: ref-1000
+    label: "#1000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 11.5 }, spread: { kind: none } }
+  - id: ref-1200
+    label: "#1200"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 9.5 }, spread: { kind: none } }
+  - id: ref-1500
+    label: "#1500"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 8 }, spread: { kind: none } }
+  - id: ref-2000
+    label: "#2000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 6.7 }, spread: { kind: none } }
+  - id: ref-3000
+    label: "#3000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 4 }, spread: { kind: none } }
+  - id: ref-4000
+    label: "#4000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 3 }, spread: { kind: none } }
+  - id: ref-5000
+    label: "#5000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 2.4 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Interpolated between JIS R6001 #4000 and #6000 (log-log)" }
+  - id: ref-6000
+    label: "#6000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 2 }, spread: { kind: none } }
+  - id: ref-8000
+    label: "#8000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 1.2 }, spread: { kind: none } }
+  - id: ref-10000
+    label: "#10000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 0.81 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated past JIS R6001 #8000, continuing the fine end-trend (uncertain)" }
+  - id: ref-12000
+    label: "#12000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 0.58 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated past JIS R6001 #8000, continuing the fine end-trend (uncertain)" }
+  - id: ref-16000
+    label: "#16000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 0.35 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated past #8000 (uncertain; makers call their #16000 about 0.9 um)" }
+  - id: ref-20000
+    label: "#20000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 0.24 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated past JIS R6001 #8000, continuing the fine end-trend (uncertain)" }
+  - id: ref-30000
+    label: "#30000"
+    size: { measure: diameter, basis: nominal-grain, central: { stat: median, um: 0.11 }, spread: { kind: none } }
+    source: { tier: C-estimated, ref: "Extrapolated past #8000 (uncertain; makers call their #30000 about 0.5 um)" }

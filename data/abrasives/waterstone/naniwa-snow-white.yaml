@@ -1,0 +1,25 @@
+# Naniwa Snow White (Junpaku) #8000.
+# No manufacturer or product-specific micron value exists in any accessible source;
+# distributor pages list the grit number only. The single entry below is a JIS-standard
+# inference (#8000 corresponds to FEPA F2000, about 1.2 micron median), recorded
+# C-estimated. This is a standard-based estimate, not a measured Snow White figure.
+meta:
+  brand: Naniwa
+  line: Snow White
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "JIS #8000 to FEPA F2000 standard approximation (about 1.2 micron); no Naniwa-published or product-specific value found"
+    url: "https://www.fine-tools.com/blog/conversion-chart-abrasives-grit-sizes"
+    verified: "2026-06-25"
+entries:
+  - id: naniwa-snow-white-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from the JIS #8000 standard (FEPA F2000, ~1.2 micron). No measured Snow White particle size found on any product page."

@@ -1,0 +1,84 @@
+meta:
+  brand: Boride
+  line: Polishing stones (CS-HD / T2 / PC / AS-9)
+  type: ceramic
+  grading_system: fepa-f
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Boride application page publishes grit only (no micron); microns are FEPA-F d50 C-estimates (FEPA-F mapping is reseller-asserted, not Boride-confirmed)"
+    url: "https://www.borideabrasives.com/PublicStore/BEA/pages/PolishingStonesbyApplication.aspx"
+    verified: "2026-06-29"
+entries:
+  - id: boride-f120
+    label: "120 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 109 }
+      spread: { kind: none }
+    notes: "C-estimated: Boride states grit 120, no micron; 109 micron is the FEPA-F d50 (sieve-graded). Spans CS-HD/AS-9."
+  - id: boride-f150
+    label: "150 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 82 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50; Boride states grit only. CS-HD/T2/PC."
+  - id: boride-f220
+    label: "220 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 58 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50; Boride states grit only."
+  - id: boride-f320
+    label: "320 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 29.2 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50 (+/-1.5). All four lines."
+  - id: boride-f400
+    label: "400 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 17.3 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50."
+  - id: boride-f600
+    label: "600 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9.3 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50."
+  - id: boride-f800
+    label: "800 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.5 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50."
+  - id: boride-f1000
+    label: "1000 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4.5 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50."
+  - id: boride-f1200
+    label: "1200 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated from FEPA-F d50; Boride's finest grade. Maker publishes no micron."

@@ -1,0 +1,67 @@
+meta:
+  brand: ""
+  line: Buffing and rouge compounds
+  type: compound
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Traditional buffing-bar family; most publish no particle size, the honest answer is none-published"
+    url: "https://www.ganoksin.com/article/buffing-and-polishing-materials/"
+    verified: "2026-06-29"
+entries:
+  - id: menzerna-ceramic
+    label: "Menzerna ceramic (SIP / PF2500)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.3 }
+      spread: { kind: none }
+    notes: "Maker states <=0.3 micron, but as the FLOOR of a diminishing ceramic micro-particle, not a median. The only solid published number in the traditional-compound space."
+    source:
+      tier: B-manufacturer
+      ref: "Menzerna states a sub-0.3 micron diminishing-abrasive floor"
+      url: "https://www.menzerna.com/industrial-polishing/polishing-agent/solid-compounds/product-overview"
+      verified: "2026-06-29"
+  - id: red-rouge
+    label: "Red rouge (jeweler's)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: range, min: 3.5, max: 5 }
+    notes: "C-estimated 3.5 to 5 micron from an unnamed source; iron(III) oxide (Fe2O3). Bars publish no median."
+    source:
+      tier: C-estimated
+      ref: "Traditional buffing-bar family; most publish no particle size, the honest answer is none-published"
+      url: "https://www.ganoksin.com/article/buffing-and-polishing-materials/"
+      verified: "2026-06-29"
+  - id: tripoli
+    label: "Tripoli"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: range, min: 0.5, max: 10 }
+    notes: "C-estimated from the raw mineral 0.5 to 10 micron (geological, not a screened median); microcrystalline silica. A cutting/coloring buffing bar."
+    source:
+      tier: C-estimated
+      ref: "Traditional buffing-bar family; most publish no particle size, the honest answer is none-published"
+      url: "https://www.ganoksin.com/article/buffing-and-polishing-materials/"
+      verified: "2026-06-29"
+  - id: white-rouge
+    label: "White rouge"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "none-published. Calcined alumina bar; no maker median. ~5 micron is a rough placement, not a spec."
+  - id: black-emery
+    label: "Black emery bar"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "none-published. Emery (corundum + magnetite); coarse cutting bar, roughly 300 to 400 grit class. Placement is a rough estimate."

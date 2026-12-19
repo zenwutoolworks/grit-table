@@ -1,0 +1,76 @@
+meta:
+  brand: Falcon (Boride)
+  line: Falcon diamond compound
+  type: compound
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Falcon/Boride diamond compound; grade number is the nominal central micron, with a published distribution"
+    url: "https://www.borideabrasives.com/PublicStore/product/FalconDiamondCompound,777.aspx"
+    verified: "2026-06-29"
+entries:
+  - id: falcon-0.5
+    label: "1/2 Grey (0.5)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: range, min: 0.1, max: 1 }
+    notes: "Diamond compound; maker grade 0.5 micron, distribution 0 to 1 micron (60000 mesh). Lower bound near zero; min set to 0.1 for the log scale."
+  - id: falcon-1
+    label: "1 Blue"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: range, min: 0.1, max: 2 }
+    notes: "Maker grade 1 micron, distribution 0 to 2 (14000 mesh)."
+  - id: falcon-3
+    label: "3 Green"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: range, min: 1, max: 5 }
+    notes: "Maker grade 3 micron, distribution 1 to 5 (8000 mesh)."
+  - id: falcon-6
+    label: "6 Yellow"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: range, min: 4, max: 8 }
+    notes: "Maker grade 6 micron, distribution 4 to 8 (3000 mesh)."
+  - id: falcon-9
+    label: "9 Red"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: range, min: 6, max: 12 }
+    notes: "Maker grade 9 micron, distribution 6 to 12 (1800 mesh)."
+  - id: falcon-15
+    label: "15 Brown"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: range, min: 8, max: 22 }
+    notes: "Maker grade 15 micron, distribution 8 to 22 (1200 mesh)."
+  - id: falcon-30
+    label: "30 Mahogany"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: range, min: 20, max: 40 }
+    notes: "Maker grade 30 micron, distribution 20 to 40 (600 mesh)."
+  - id: falcon-45
+    label: "45 Purple"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: range, min: 30, max: 60 }
+    notes: "Maker grade 45 micron, distribution 30 to 60 (325 mesh)."

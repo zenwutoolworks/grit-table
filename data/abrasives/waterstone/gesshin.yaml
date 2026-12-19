@@ -1,0 +1,68 @@
+meta:
+  brand: Gesshin
+  line: Gesshin toishi (JKI)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; JKI publishes no micron (its 'cuts like' language describes speed, not size)"
+    url: "https://www.japaneseknifeimports.com/collections/gesshin-toishi"
+    verified: "2026-06-29"
+entries:
+  - id: gesshin-220
+    label: "#220"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS. Ceramic/vitrified, white alumina."
+  - id: gesshin-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#400 = 28 to 32)."
+  - id: gesshin-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#1000 = 10.5 to 12.5)."
+  - id: gesshin-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.7 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#2000 = 6.1 to 7.3). 'Cuts like a 1000' refers to speed, not particle size."
+  - id: gesshin-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS."
+  - id: gesshin-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4)."
+  - id: gesshin-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#8000 = 0.9 to 1.5). Note: JKI also sells an #800 vitrified-diamond stone (diamond abrasive, JIS mapping invalid), not listed here."

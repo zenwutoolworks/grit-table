@@ -1,0 +1,20 @@
+meta:
+  brand: Kitayama
+  line: Kitayama #8000
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; no maker micron"
+    url: "https://www.gritomatic.com/products/kitayama-semi-natural-whetstone-8000-6-x-1"
+    verified: "2026-06-29"
+entries:
+  - id: kitayama-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#8000 = 0.9 to 1.5). Semi-natural: synthetic alumina matrix plus natural whetstone powder, resinoid bond. Made by Imanishi. Often mislabeled #12000 by US retailers (slurry breaks finer in use); nominal grade is #8000."

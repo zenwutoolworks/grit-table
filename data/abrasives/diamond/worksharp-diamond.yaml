@@ -1,0 +1,52 @@
+meta:
+  brand: Work Sharp (Darex)
+  line: Diamond plate
+  type: diamond
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Work Sharp diamond plate pages state grit only, no micron; placement microns are C-estimates from mesh"
+    url: "https://worksharptools.com/products/professional-precision-adjust-knife-sharpener"
+    verified: "2026-06-29"
+entries:
+  - id: worksharp-dia-220
+    label: "220 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 63 }
+      spread: { kind: none }
+    notes: "none-published. ~63 micron is a C-estimate from 220 mesh (DMT-style plate conversion), NOT a Work Sharp spec; Work Sharp publishes no micron for its diamond plates."
+  - id: worksharp-dia-320
+    label: "320 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "none-published. ~45 micron is a C-estimate from 320 mesh (DMT-style plate conversion), NOT a Work Sharp spec; Work Sharp publishes no micron for its diamond plates."
+  - id: worksharp-dia-400
+    label: "400 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 35 }
+      spread: { kind: none }
+    notes: "none-published. ~35 micron is a C-estimate from 400 mesh (DMT-style plate conversion), NOT a Work Sharp spec; Work Sharp publishes no micron for its diamond plates."
+  - id: worksharp-dia-600
+    label: "600 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "none-published. ~25 micron is a C-estimate from 600 mesh (DMT-style plate conversion), NOT a Work Sharp spec; Work Sharp publishes no micron for its diamond plates."
+  - id: worksharp-dia-800
+    label: "800 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "none-published. ~14 micron is a C-estimate from 800 mesh (DMT-style plate conversion), NOT a Work Sharp spec; Work Sharp publishes no micron for its diamond plates."

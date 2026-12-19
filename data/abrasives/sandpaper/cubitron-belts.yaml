@@ -1,0 +1,44 @@
+meta:
+  brand: 3M
+  line: Cubitron II 984F belt
+  type: sandpaper
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "3M Cubitron II precision-shaped ceramic belt; 3M states grit only, no micron; placement is a CAMI C-estimate"
+    url: "https://www.sparkyabrasives.com/3m-cubitron-ii-cloth-belt-984f-yf-weight-single-flex/"
+    verified: "2026-06-29"
+entries:
+  - id: cubitron-36
+    label: "36+"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 538 }
+      spread: { kind: none }
+    notes: "none-published. ~538 micron is a CAMI C-estimate from 36 grit, NOT a 3M figure. Precision-shaped ceramic grain; the + marks that it cuts above nominal grit."
+  - id: cubitron-60
+    label: "60+"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 268 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 60 grit. Shaped ceramic."
+  - id: cubitron-80
+    label: "80+"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 192 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 80 grit."
+  - id: cubitron-120
+    label: "120+"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 127 }
+      spread: { kind: none }
+    notes: "none-published. CAMI C-estimate from 120 grit (947A backing). Finest stocked."

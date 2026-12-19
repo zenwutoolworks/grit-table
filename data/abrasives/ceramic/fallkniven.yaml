@@ -1,0 +1,28 @@
+meta:
+  brand: Fallkniven
+  line: Ceramic whetstone
+  type: ceramic
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Fallkniven CC4/DC4/DC3 product pages (maker states ceramic micron directly)"
+    url: "https://fallkniven.se/en/knife/cc4/"
+    verified: "2026-06-29"
+entries:
+  - id: fallkniven-cc4-grey
+    label: "CC4 grey side"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "Maker states 5 micron (grey side). Synthetic sapphire / sintered alumina. The DC4 and DC3 ceramic sides are the same 5 micron. No distribution published."
+  - id: fallkniven-cc4-white
+    label: "CC4 white side"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "Maker states 2 micron (white side). The often-cited ~3000 grit is a retailer conversion, not a Fallkniven figure."

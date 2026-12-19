@@ -1,0 +1,25 @@
+# Nubatama (brand sold by ToolsFromJapan / Stuart Tierney; undisclosed Japanese OEM).
+# Bamboo and Ume sub-lines, color-coded by hardness, with one of the widest single-brand
+# grit ladders in the market (~#150 to #10000).
+# NO micron data recorded. A grit-to-micron table is known to exist (the old
+# ChefKnivesToGo forum thread "Nubatama Bamboo & Ume Grit to Micron Ratings", t7627) and
+# the publisher's ToolsFromJapan waterstone-testing posts likely held figures too, but
+# both are inaccessible (the CKTG forum returns 403, toolsfromjapan.com is offline) and
+# no live source reproduces a citable Nubatama-specific micron for any grit. The figures
+# that surface in search snippets (16/8/4/2 micron for 1K/2K/4K/8K) are a generic JIS
+# "Shapton standard" conversion, not a Nubatama spec. Recording any of these would be
+# unverifiable or fabrication. The entries list is intentionally empty pending a citable,
+# live Nubatama-published or measured source (next step: Wayback snapshot of t7627, or
+# contact Ken Schwartz / Stuart Tierney).
+meta:
+  brand: Nubatama
+  line: Bamboo / Ume
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Nubatama grit-to-micron table exists (CKTG forum t7627) but is access-blocked; no live citable per-grit micron found as of 2026-06-27"
+    url: "http://www.chefknivestogoforum.com/nubatama-bamboo-ume-grit-to-micron-ratings-t7627.html"
+    verified: "2026-06-27"
+entries: []

@@ -1,0 +1,49 @@
+# Spyderco ceramic bench stones (Medium / Fine / Ultra Fine). Sintered solid
+# alumina ceramic (synthetic-sapphire alumina, kiln-fired): these do NOT shed
+# grit, they burnish when loaded and need diamond dressing. A final-apex / touch-up
+# hone, not a primary woodworking stone.
+# THE CANONICAL none-published CASE. Spyderco's own product page and packaging
+# give grade NAMES only (Medium / Fine / Ultra Fine): no grit number, no micron,
+# anywhere. So tier is none-published. The micron values below are THIRD-PARTY
+# INFERENCE (community/forum figures), not a Spyderco spec, and must render as
+# such. The commonly cited ladder is ~15 / 6 / 3 micron (Medium/Fine/UF); an
+# alternate ~25 / 15 / 4 also circulates. The ~15/6/3 set is recorded as the
+# inference with the alternate noted. UF is the worst offender: no maker number
+# at all, and the finest-grade figure is the least anchored.
+meta:
+  brand: Spyderco
+  line: Ceramic benchstone
+  type: ceramic
+  bond: sintered-ceramic
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Spyderco publishes grade names only (Medium/Fine/UF), no grit or micron; micron below is third-party forum inference, NOT a Spyderco figure"
+    url: "https://spyderco.com/products/benchstones-2-x-8"
+    verified: "2026-06-27"
+entries:
+  - id: spyderco-medium
+    label: "Medium"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "none-published. ~15 micron is third-party community inference (alternate ~25 micron also circulates), NOT a Spyderco spec. Sintered alumina ceramic, burnishes rather than sheds."
+  - id: spyderco-fine
+    label: "Fine"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "none-published. ~6 micron is third-party inference (alternate ~15 micron also circulates), NOT a Spyderco spec."
+  - id: spyderco-ultra-fine
+    label: "Ultra Fine"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "none-published, least anchored of the three. ~3 micron is third-party inference (alternate ~4 micron also circulates), NOT a Spyderco spec. Spyderco states no grit number for UF at all."

@@ -1,0 +1,38 @@
+# CAMI-graded wet/dry sandpaper (coated abrasive), North American grit scale.
+# The CAMI counterpart to fepa-p-wetdry.yaml. This is the same clean conforming
+# case: premium US wet/dry paper is MADE to the CAMI/ANSI (ANSI/UAMA B74.18) grade,
+# so the product IS the standard grade. It carries no independent particle size; it
+# inherits the CAMI distribution via conforms_to (basis: graded-to). The grit is
+# printed as a BARE number (400, 600, 1000), no "P" prefix, which is the tell that
+# it is CAMI, not FEPA-P. The reference product is 3M Wetordry (the classic US auto
+# wet/dry SiC paper, sold individually by CAMI grit 400/600/800/1000/1500/2000/2500,
+# 413Q paper through 600 and 401Q through 2500). Norton Black Ice and other US
+# "scary sharp" SiC papers run the same CAMI numbers.
+#
+# WHY THIS MATTERS: at the SAME printed number CAMI is FINER than FEPA-P (CAMI 400
+# = 23.6 um vs FEPA P400 = 35 um, see cami.yaml). A "400-grit" 3M Wetordry sheet is
+# physically finer than a "P400" Mirka sheet. Linking each product to its actual
+# standard grade is the only way the table keeps that straight, instead of treating
+# the two 400s as the same point.
+meta:
+  brand: ""
+  line: CAMI wet/dry sandpaper (3M Wetordry and peers)
+  type: sandpaper
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Size inherited from ANSI/UAMA B74.18 (CAMI), the coated-abrasive grading the paper is made to. Reference product 3M Wetordry, sold by bare CAMI grit number (3M product page b20002002)."
+    url: "https://www.3m.com/3M/en_US/p/d/b20002002/"
+    verified: "2026-06-27"
+entries:
+  - id: cami-paper-400
+    label: "400"
+    conforms_to: { ref: cami-400, basis: graded-to, source: { tier: A-standard, ref: "CAMI / ANSI B74.18 coated abrasive grade" } }
+  - id: cami-paper-600
+    label: "600"
+    conforms_to: { ref: cami-600, basis: graded-to, source: { tier: A-standard, ref: "CAMI / ANSI B74.18 coated abrasive grade" } }
+  # CAMI 800/1000/1500/2000 deliberately omitted: those numbers fall outside the
+  # B74.18 coated range (240-600) and are vendor extensions; 3M Wetordry at those
+  # numbers is often FEPA-P graded, so conformance to a B74.18 CAMI grade cannot be
+  # honestly claimed. Only 400 and 600 are kept (genuine B74.18 coated grades).

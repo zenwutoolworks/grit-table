@@ -1,0 +1,52 @@
+# British natural finishing stones: Welsh slate and Charnley Forest.
+# Fine-finisher naturals with NO grit number and, unlike the coticule, NO measured
+# micron. Every figure here is a community grit-equivalent, framed as such by its
+# own sources, and translated into a wide effective-working micron band. The
+# abrasive is fine silica/quartz and mica in a slate or novaculite matrix; none of
+# these has been sized by SEM or petrography (Science of Sharp has not published on
+# Welsh slate or Charnley Forest).
+#
+# WHY A RANGE, NOT A POINT: natural stones, not graded to a particle standard,
+# with documented specimen-to-specimen variation. Welsh "Dragon's Tongue",
+# "Yellow Lake" and the vintage "Llyn Melynllyn" are partly the SAME Aberllefenni
+# slate at different points in time (Inigo Jones once supplied Salmen's "Yellow
+# Lake"), which is why an ~8000 grit-equivalent figure recurs across them.
+#
+# Micron translation: the grit-equivalent bands are mapped to microns only loosely,
+# anchored against the awasedo/coticule fine-finisher range (a #8000-equivalent
+# natural finisher sits roughly 1-3 um effective). These are tier C-estimated and
+# the micron is our inference from a folklore grit number, NOT a sourced size.
+meta:
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Community grit-equivalents from naturalwhetstones.com, Sharp Razor Palace, Badger & Blade, and Inigo Jones Slateworks (the producer states 'finishing'/'honing' with no grit number). No measured micron exists for any British slate or Charnley Forest stone."
+    url: "https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/yellow-lake-oilstone-welsh-slate-dragons-tongue/"
+    verified: "2026-06-27"
+entries:
+  - id: welsh-dragons-tongue
+    label: "Welsh slate (Dragon's Tongue / Llyn Idwal)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 2.25 }
+      spread: { kind: range, min: 1, max: 4 }
+    notes: "In production (Inigo Jones Slateworks). Producer gives no grit number, only 'finishing'/'honing': https://www.inigojones.co.uk/honing-stones-a-speciality-product-made-by-inigo-jones/ . Community grit-equivalent most consistently ~#8000, with a 3000-10000 spread by specimen (darker greys behave as a ~5000-6000 pre-finisher). https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/yellow-lake-oilstone-welsh-slate-dragons-tongue/ and https://sharprazorpalace.com/honing/126824-dragons-tongue.html . Provenance note: the commercial Dragon's Tongue traces to Aberllefenni slate, not literally Llyn Idwal; the names are conflated in the trade. Micron is our inference from the grit-equivalent, not measured."
+  - id: welsh-yellow-lake
+    label: "Welsh slate (Yellow Lake / Llyn Melynllyn, vintage)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 2 }
+      spread: { kind: range, min: 1, max: 4 }
+    notes: "Vintage / collector only: the Melynllyn ('Yellow Lake') hone quarry is marked disused on OS maps, no current production. Community grit-equivalents disagree, 8000-10000 to 10000-12000 depending on source, because 'Yellow Lake' is a trade label covering several stones (mostly Aberllefenni slate, one finer near-black calcareous-siltstone variant). https://naturalwhetstones.com/natural-whetstones/european-natural-stones-hone/yellow-lake-oilstone-welsh-slate-dragons-tongue/ and https://sharprazorpalace.com/hones/139201-real-melynllyn-yellow-lake-hone.html . No measured micron; band is inference."
+  - id: charnley-forest
+    label: "Charnley Forest"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 2.5 }
+      spread: { kind: range, min: 1, max: 5 }
+    notes: "Historical / collector: no longer quarried, last (Whittle Hill) quarry closed in the early 1900s as imported Washita displaced it from ~1889; the source area is now a protected National Character Area. https://seanhellman.com/natural-stones-the-charnley-forest-stone/ . A silica/novaculite (cryptocrystalline quartz) abrasive in a hard matrix, likened to Arkansas. Very fine but slow-cutting; community grit-equivalents spread widely, ~6000-8000 with water and 8000-10000 with oil per retailers (https://hapstone.pro/stones/natural/charnley-forest), up to ~12000-15000 in razor-honing circles for good specimens. The spread is real specimen variation plus the oil-vs-water cutting difference. No measured micron; band is inference."

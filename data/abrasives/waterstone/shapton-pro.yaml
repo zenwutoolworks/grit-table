@@ -1,0 +1,95 @@
+# Shapton Pro / Kuromaku (刃の黒幕), the ceramic "professional" line.
+# As with the Glass line, Shapton's per-grit micron figures are reproduced by distributors
+# (Lee Valley grit chart, SharpeningSupplies) and treated as B-manufacturer. Note the
+# Kuromaku grit ladder differs from the Glass HR ladder: there is no #500, and the line
+# adds #1500, #5000, #12000. The #120 grit has no published micron from any source and
+# is therefore omitted (recording it would mean fabricating a number).
+meta:
+  brand: Shapton
+  line: Pro (Kuromaku)
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "Lee Valley Tools grit chart (Shapton Kuromaku published particle sizes)"
+    url: "https://www.leevalley.com/en-us/tools/grit-charts"
+    verified: "2026-06-25"
+entries:
+  - id: shapton-pro-220
+    label: "#220"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 66.82 }
+      spread: { kind: none }
+    notes: "Lee Valley chart. Same value as Glass HR 220 (both lines share the coarse abrasive grade)."
+  - id: shapton-pro-320
+    label: "#320"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 45.94 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14.7 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-1500
+    label: "#1500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 9.8 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 7.35 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-5000
+    label: "#5000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2.94 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.84 }
+      spread: { kind: none }
+    notes: "Lee Valley chart."
+  - id: shapton-pro-12000
+    label: "#12000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Lee Valley chart (listed as 1 micron, no decimal precision)."
+  - id: shapton-pro-30000
+    label: "#30000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 0.48 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Shapton's own product text: 'With a .48 micron particle size, the #30000 is the finest sharpening stone in the world.'"
+      url: "https://www.sharpeningsupplies.com/products/shapton-kuromaku-professional-stones"
+      verified: "2026-06-25"
+    notes: "Conflict: Lee Valley's chart rounds this to 0.49; Shapton's own text says 0.48. Using Shapton's figure."

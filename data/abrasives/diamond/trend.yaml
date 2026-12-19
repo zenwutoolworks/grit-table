@@ -1,0 +1,74 @@
+# Trend diamond sharpening plates (UK), electroplated. The rare electroplated line
+# that actually PRINTS a micron per grit, so unlike EZE-Lap these are tier
+# B-manufacturer (maker micron), not estimates. Monocrystalline diamond bonded by
+# an electroless nickel process to a precision-ground pre-plated EN43A carbon-steel
+# base. bond: electroplated (the maker's "electroless" plating is the single-layer
+# electroplated class; load-bearing vs resin-bonded).
+# NOT conformed to FEPA-D (data/standards/fepa-d.yaml): Trend prints its own micron
+# per grit (a maker single figure, B-manufacturer), keyed to a marketing grit number
+# (300 / 600 / 1000), not the ISO 6106 / FEPA-D D-number grade. Left as its own
+# maker micron point.
+# DISCREPANCY: Trend publishes two slightly different figure sets.
+#   - Product / kit pages (DWS/KIT etc.): Coarse 300 grit = 50 micron,
+#     Extra-Fine 1000 grit = 15 micron. These are the retail-printed values.
+#   - "Sharpen with Diamond Stones" how-to guide (labelled nominal):
+#     Coarse 350 = 42 micron, Fine 600 = 25 micron, Fine 1000 = 12 micron.
+# The two disagree on both the grit label (300 vs 350) and the micron (50 vs 42,
+# 15 vs 12). The retail product-page pair is recorded as the entry value
+# (tier B-manufacturer); the how-to nominal figures are noted, and the 600 grit
+# = 25 micron (which only the how-to gives) is entered as its own grade so the
+# table carries Trend's mid grit too.
+meta:
+  brand: Trend
+  line: Diamond plate (DWS / Classic)
+  type: diamond
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Trend publishes micron per grit on product/kit pages"
+    url: "https://www.trend-usa.com/u-dws-kit-h-diamond-sharpening-essential-kit"
+    verified: "2026-06-27"
+entries:
+  - id: trend-coarse-300
+    label: "300 grit (Coarse)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 50 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Trend DWS product/kit pages: Coarse 300 grit = 50 micron"
+      url: "https://www.trend-usa.com/u-dws-kit-h-diamond-sharpening-essential-kit"
+      verified: "2026-06-27"
+    notes: "Retail-printed value. Trend's how-to guide instead labels the coarse stone 350 grit / 42 micron (nominal); the product-page 300/50 figure is recorded here."
+  - id: trend-fine-600
+    label: "600 grit (Fine)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Trend 'Sharpen with Diamond Stones' guide: Fine 600 grit = 25 micron (nominal)"
+      url: "https://www.trend-usa.com/sharpen-with-diamond-stones-overview"
+      verified: "2026-06-27"
+    notes: "Only Trend's how-to guide gives this mid grit (600 = 25 micron, nominal). Entered so the table carries Trend's middle grade."
+  - id: trend-extra-fine-1000
+    label: "1000 grit (Extra-Fine)"
+    bond: electroplated
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Trend DWS product/kit pages: Extra-Fine 1000 grit = 15 micron"
+      url: "https://www.trend-usa.com/u-dws-kit-h-diamond-sharpening-essential-kit"
+      verified: "2026-06-27"
+    notes: "Retail-printed value. Trend's how-to guide instead gives 1000 grit = 12 micron (nominal); the product-page 15 micron figure is recorded here."

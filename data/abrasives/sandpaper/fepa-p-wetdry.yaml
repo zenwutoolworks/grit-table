@@ -1,0 +1,31 @@
+# FEPA-P wet/dry sandpaper (coated abrasive).
+# This is the clean conforming case: premium wet/dry sandpaper is MADE to the FEPA-P
+# grade, so the product is the standard grade. It carries no independent particle size;
+# it inherits the FEPA-P distribution via conforms_to (basis: graded-to). Real examples
+# of FEPA-P graded paper: Mirka, Indasa Rhynowet, 3M Wetordry, Klingspor.
+# Contrast with waterstones, which borrow a grit number without conforming.
+meta:
+  brand: ""
+  line: FEPA-P wet/dry sandpaper
+  type: sandpaper
+  grading_system: fepa-p
+  phase: 1
+  default_source:
+    tier: A-standard
+    ref: "Size inherited from FEPA 43 / ISO 6344, the coated-abrasive grading the paper is made to"
+entries:
+  - id: fepa-p-paper-400
+    label: "P400"
+    conforms_to: { ref: fepa-p400, basis: graded-to, source: { tier: A-standard, ref: "FEPA-P coated abrasive grade" } }
+  - id: fepa-p-paper-800
+    label: "P800"
+    conforms_to: { ref: fepa-p800, basis: graded-to, source: { tier: A-standard, ref: "FEPA-P coated abrasive grade" } }
+  - id: fepa-p-paper-1500
+    label: "P1500"
+    conforms_to: { ref: fepa-p1500, basis: graded-to, source: { tier: A-standard, ref: "FEPA-P coated abrasive grade" } }
+  - id: fepa-p-paper-2000
+    label: "P2000"
+    conforms_to: { ref: fepa-p2000, basis: graded-to, source: { tier: A-standard, ref: "FEPA-P coated abrasive grade" } }
+  - id: fepa-p-paper-2500
+    label: "P2500"
+    conforms_to: { ref: fepa-p2500, basis: graded-to, source: { tier: A-standard, ref: "FEPA-P coated abrasive grade" } }

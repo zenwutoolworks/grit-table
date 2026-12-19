@@ -1,0 +1,52 @@
+meta:
+  brand: Suehiro
+  line: Cerax (New Cerax)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; Suehiro publishes no Cerax micron"
+    url: "https://www.suehiro-toishi.com/en/category/ceraxseries/newcerax/"
+    verified: "2026-06-29"
+entries:
+  - id: cerax-320
+    label: "#320"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#320 = 37.5 to 42.5). White aluminum oxide."
+  - id: cerax-700
+    label: "#700"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 17 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#700 = 15.7 to 18.3). Coarser, harder medium (Cerax 707)."
+  - id: cerax-800
+    label: "#800"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#800 = 13 to 15). A/WA mixed."
+  - id: cerax-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#1000 = 10.5 to 12.5). Flagship medium (Cerax 1010)."
+  - id: cerax-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4). WA finishing. Suehiro Corp (Niigata), not Imanishi."

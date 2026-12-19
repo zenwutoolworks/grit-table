@@ -1,0 +1,68 @@
+# Atoma diamond plates (Tsuboman, Japan). Monocrystalline diamond on a
+# regular dot pattern. The printed grade number is JIS-mesh-like, but the
+# product is effectively micron-native.
+# Tsuboman's own English spec sheet was not reachable; micron values below are
+# the single-point figures Workshop Heaven publishes (wording reads as direct
+# Tsuboman data). SharpeningSupplies lists broader ranges (in notes). Because
+# the micron is retailer-quoted rather than from Tsuboman direct, tier is
+# C-estimated (retailer-quoted micron). Only the four production grades exist
+# (no Atoma 2000 found).
+meta:
+  brand: Atoma
+  line: Diamond plate
+  type: diamond
+  grading_system: mesh
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Workshop Heaven Atoma plate product pages (Tsuboman-sourced micron figures)"
+    url: "https://workshopheaven.com/atoma-diamond-sharpening-plate-400-medium/"
+    verified: "2026-06-25"
+entries:
+  - id: atoma-140
+    label: "#140"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 120 }
+      spread: { kind: none }
+    notes: "Workshop Heaven: 120 micron. SharpeningSupplies gives 88-105 micron; expect a wide distribution at this coarse grade."
+  - id: atoma-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    notes: "Workshop Heaven and SharpeningSupplies (37-44) agree."
+    source:
+      tier: C-estimated
+      ref: "Workshop Heaven Atoma 400 product page"
+      url: "https://workshopheaven.com/atoma-diamond-sharpening-plate-400-medium/"
+      verified: "2026-06-25"
+  - id: atoma-600
+    label: "#600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 29 }
+      spread: { kind: none }
+    notes: "Workshop Heaven: 29 micron. SharpeningSupplies gives 30-40 micron."
+    source:
+      tier: C-estimated
+      ref: "Workshop Heaven Atoma 600 product page"
+      url: "https://workshopheaven.com/atoma-diamond-sharpening-plate-600-fine/"
+      verified: "2026-06-25"
+  - id: atoma-1200
+    label: "#1200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 13 }
+      spread: { kind: none }
+    notes: "Workshop Heaven: 13 micron. SharpeningSupplies gives 10-20 micron."
+    source:
+      tier: C-estimated
+      ref: "Workshop Heaven Atoma 1200 product page"
+      url: "https://workshopheaven.com/atoma-diamond-sharpening-plate-1200-x-fine/"
+      verified: "2026-06-25"

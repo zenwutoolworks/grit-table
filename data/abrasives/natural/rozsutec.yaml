@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Rozsutec
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Rozsutec seller grit-equivalents (#6000 to #8000); a retailer 9 micron figure conflicts and is treated as rough, not measured"
+    url: "https://mstein.eu/en/product/naural-sharpening-stone-rozsutec-brick-shape-grit-6000-8000/"
+    verified: "2026-06-29"
+entries:
+  - id: rozsutec
+    label: "Rozsutec"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2.2 }
+      spread: { kind: range, min: 1.5, max: 3 }
+    notes: "C-estimated from primary-seller #6000 to #8000; fine even-grained sandstone, Mala Fatra, Slovakia. In production. Workshop Heaven states ~9 micron, which contradicts the #6000 to #8000 claim (likely undressed-surface); recorded as a flag, not the abrasive micron."

@@ -1,0 +1,52 @@
+meta:
+  brand: Ohishi
+  line: Ohishi (大石)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; no maker micron; abrasive/bond not confirmed from a primary source"
+    url: "https://www.lie-nielsen.com/products/blade-sharpening-ohishi-waterstones-"
+    verified: "2026-06-29"
+entries:
+  - id: ohishi-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#400 = 28 to 32)."
+  - id: ohishi-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS. Splash and go (#1000 and up). Sold by Lie-Nielsen."
+  - id: ohishi-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS."
+  - id: ohishi-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS."
+  - id: ohishi-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#8000 = 0.9 to 1.5). The #10000 is maker convention, no JIS basis, not listed."

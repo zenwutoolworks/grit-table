@@ -1,0 +1,119 @@
+# Shapton GlassStone HR (the "glass stone" / HR line).
+# Shapton is unusual: it derives each grit's micron by a fixed formula (about 14700/grit)
+# and prints the resulting particle size on the underside of every stone. Distributors
+# (ToolsFromJapan UK, SharpeningSupplies, Lee Valley) reproduce these printed figures
+# verbatim, so they are treated as Shapton's own published particle size (B-manufacturer).
+# Shapton's own site (shapton.co.jp) does not publish a full per-grit table, only defines
+# "class" as the approximate median particle diameter in microns.
+meta:
+  brand: Shapton
+  line: Glass HR
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "Shapton GlassStone HR published particle sizes (printed on stone, reproduced by SharpeningSupplies)"
+    url: "https://www.sharpeningsupplies.com/products/shapton-glassstone-hr-series"
+    verified: "2026-06-25"
+entries:
+  - id: shapton-glass-220
+    label: "#220"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 66.82 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "ToolsFromJapan UK product title (printed micron on stone)"
+      url: "https://toolsfromjapan.co.uk/shop/ols/products/shapton-glass-stone-hr-grain-220-coarse-66-82-micron-61586a"
+      verified: "2026-06-25"
+  - id: shapton-glass-500
+    label: "#500"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 29.4 }
+      spread: { kind: none }
+    notes: "Consistent across SharpeningSupplies and Lee Valley GS-500."
+  - id: shapton-glass-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 14.7 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "ToolsFromJapan UK product title (printed micron on stone)"
+      url: "https://toolsfromjapan.co.uk/shop/ols/products/shapton-glass-stone-hr-grain-1000-medium-147-micron"
+      verified: "2026-06-25"
+  - id: shapton-glass-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 7.35 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "ToolsFromJapan UK product title (printed micron on stone)"
+      url: "https://toolsfromjapan.co.uk/shop/ols/products/shapton-glass-stone-hr-grain-2000-coarse-7-dot-35-micron"
+      verified: "2026-06-25"
+  - id: shapton-glass-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4.9 }
+      spread: { kind: none }
+    notes: "SharpeningSupplies HR table; Lee Valley GS-3000 = 4.9 micron."
+  - id: shapton-glass-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 3.68 }
+      spread: { kind: none }
+    notes: "SharpeningSupplies HR table; Lee Valley."
+  - id: shapton-glass-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2.45 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "ToolsFromJapan UK product title (printed micron on stone)"
+      url: "https://toolsfromjapan.co.uk/shop/ols/products/shapton-glass-stone-hr-grain-6000-coarse-2-45-micron-c0396b"
+      verified: "2026-06-25"
+  - id: shapton-glass-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1.84 }
+      spread: { kind: none }
+    notes: "SharpeningSupplies HR table; Lee Valley."
+  - id: shapton-glass-16000
+    label: "#16000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 0.92 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "ToolsFromJapan UK product title (printed micron on stone)"
+      url: "https://toolsfromjapan.co.uk/shop/ols/products/shapton-glass-stone-hr-grain-16000-coarse-0-92-micron-3d1d5a"
+      verified: "2026-06-25"
+  - id: shapton-glass-30000
+    label: "#30000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 0.49 }
+      spread: { kind: none }
+    notes: "SharpeningSupplies HR table; Lee Valley. (Note: the Kuromaku 30000 is 0.48 per Shapton's own text; the HR 30000 is published as 0.49.)"

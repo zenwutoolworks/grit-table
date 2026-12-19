@@ -1,0 +1,68 @@
+meta:
+  brand: ""
+  line: Ceramic honing rods (kitchen)
+  type: ceramic
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Kitchen/butcher ceramic honing rods; most makers state a JIS grit but no micron, so the micron is a JIS conversion (C-estimate)"
+    url: "https://www.messermeister.com/products/1200-grit-ceramic-sharpening-rod-12-2"
+    verified: "2026-06-29"
+entries:
+  - id: rod-idahone-fine
+    label: "Idahone Fine"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 16 }
+      spread: { kind: range, min: 10, max: 20 }
+    notes: "none-published by Idahone; a retailer '1200 grit' and a community ~20 micron review conflict (20 micron implies coarser than #1200, nearer #800 to #1000). Placement spans the conflict. High-alumina rod."
+  - id: rod-messer-white
+    label: "Messermeister white (1200)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9.5 }
+      spread: { kind: none }
+    notes: "Maker prints '1200 grit'; micron is the JIS #1200 d50 (8.7 to 10.3), a C-estimate, not a Messermeister figure."
+  - id: rod-messer-black
+    label: "Messermeister black (2200)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5.5 }
+      spread: { kind: none }
+    notes: "Maker prints '2200 grit' (some US listings say 2000); micron interpolated between JIS #2000 and #2500. C-estimate."
+  - id: rod-mac-black
+    label: "MAC black (~2000)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.7 }
+      spread: { kind: none }
+    notes: "Maker states 'approximately 2000 grit'; micron is JIS #2000 d50 (6.1 to 7.3). C-estimate."
+  - id: rod-wusthof-3000
+    label: "Wusthof J3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "Maker states J3000 (J = JIS); micron is JIS #3000 d50 (3.5 to 4.5). C-estimate."
+  - id: rod-wusthof-800
+    label: "Wusthof 800"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 14 }
+      spread: { kind: none }
+    notes: "Maker grit 800 (JIS); micron is JIS #800 d50 (13 to 15). C-estimate."
+  - id: rod-kyocera
+    label: "Kyocera (~1000)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "Kyocera publishes no grit; a single reseller (Dictum) says 'approx 1000'. Weak single-source C-estimate, micron from JIS #1000."

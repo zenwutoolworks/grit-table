@@ -1,0 +1,20 @@
+meta:
+  brand: ""
+  line: Technical jasper (Ural)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Ural jasper seller grit-equivalent (#8000 to #10000); Hapstone notes grit does not strictly apply"
+    url: "https://hapstone.pro/stones/natural/jasper_en"
+    verified: "2026-06-29"
+entries:
+  - id: technical-jasper
+    label: "Technical jasper"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.5 }
+      spread: { kind: range, min: 1, max: 2.5 }
+    notes: "C-estimated from seller #6000 to #10000; cryptocrystalline jasper / Fe-oxide microquartz, Ural Mountains (distinct from Arkansas novaculite). Geological matrix grain ~8 to 10 micron is coarser than the grit claim, but the dense surface burnishes rather than sheds, so effective size is finer. No SEM."

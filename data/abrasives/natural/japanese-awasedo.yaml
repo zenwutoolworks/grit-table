@@ -1,0 +1,55 @@
+# Japanese natural stones (tennen toishi), grade bands by use.
+# This file exists to make the point the whole table is built on: a natural
+# stone has NO grit number and no single micron. The abrasive is silica
+# (radiolarian chert, measured at ~2-3 um in Kyoto honyama) suspended in a
+# variable clay matrix; particle sizes are not sieved, the slurry state shifts
+# during use with nagura and dilution, and no two stones from the same quarry
+# stratum are identical. So each grade band is a {min,max} micron RANGE, not a
+# point. grading_system: none, type: natural, tier C-estimated.
+#
+# The grit-equivalent numbers in the notes are community-consensus analogies to
+# the JIS waterstone scale, not measurements. The one genuinely MEASURED figure
+# is ~2-3 um radiolarian silica for Kyoto honyama finishers, measured directly by
+# Science of Sharp SEM/EDX (2016) and corroborated by Mikami et al. (2002, peer
+# reviewed) for the Tamba-belt chert the Kyoto stones come from. A "Masumura 1979"
+# figure is popularly attributed but we could not verify the primary, so it is not
+# relied on. This anchors the fine end of the awasedo band.
+#
+# Why a range, not a point (citable): Japanese naturals are not graded to a
+# particle standard; the silica abrasive sits in varying clay concentration and
+# the slurry is modulated by nagura, water, and binder breakdown, so a single
+# stone operates across a range of effective fineness even within one session.
+meta:
+  type: natural
+  grading_system: none
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Grade bands and grit-equivalents from naturalwhetstones.com and the Fikira/historyrazors JNAT guide; measured fine-end silica ~2-3 um from Science of Sharp SEM/EDX (2016), corroborated by Mikami et al. 2002 (peer-reviewed); a Masumura 1979 figure is popularly attributed but unverified."
+    url: "https://scienceofsharp.com/2016/03/29/jnat-slurry-part-2/"
+    verified: "2026-06-25"
+entries:
+  - id: jnat-arato
+    label: "荒砥 (arato, coarse)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 60 }
+      spread: { kind: range, min: 20, max: 100 }
+    notes: "Rough JIS-equivalent #150-#800 (sources spread: #150-800, #200-600, #500-1000). Coarse natural for heavy stock removal. Wide range is real, not imprecision. https://naturalwhetstones.com/natural-whetstones/japanese-natural-stones-jnats/"
+  - id: jnat-nakato
+    label: "中砥 (nakato, medium)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 13.5 }
+      spread: { kind: range, min: 2, max: 25 }
+    notes: "Rough JIS-equivalent #800-#5000. Medium naturals (Aizu, Amakusa, Iyo, etc.) blur into both coarser and finer grades; the band is intentionally broad. No measured micron found for nakato specifically. https://historyrazors.wordpress.com/2017/03/31/kanji-japanese-natural-stones/"
+  - id: jnat-awasedo
+    label: "合砥 / 仕上げ砥 (awasedo / shiageto, finishing)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 2.75 }
+      spread: { kind: range, min: 0.5, max: 5 }
+    notes: "The headline category (Nakayama, Ohira, Ozuku, Suita and the rest). Rough JIS-equivalent #3000 to >#20000, typically cited #6000-#12000+. Fine end anchored by MEASURED data: ~2-3 um radiolaria silica in Kyoto honyama (Science of Sharp SEM/EDX 2016, corroborated by Mikami et al. 2002, peer-reviewed). Most working awasedo land ~1-3 um; the finest tomae go below. https://scienceofsharp.com/2014/05/28/does-j-nat-slurry-break-down/"

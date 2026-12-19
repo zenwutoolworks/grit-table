@@ -1,0 +1,206 @@
+# FEPA-D diamond grain grades (superabrasive diamond), also published as
+# ISO 6106 and ANSI B74.16. This is the diamond counterpart of the FEPA-P
+# sandpaper backbone: it defines each diamond grade as a particle-size BAND in
+# microns (an upper and a lower sieve size), not a single median. So every grade
+# here carries spread: range {min, max}, and central is the band midpoint with
+# stat midpoint (a label, not a real statistic). tier A-standard, no brand.
+#
+# DESIGNATION CONVENTION (load-bearing): the D-number is NOT a median. Per the
+# FEPA / ISO 6106 rule the grade number is "the largest grain in micrometres,
+# plus 1" (Haefeli, fepa-abrasives.org). So D181 means grains up to ~180 um
+# (the band runs 150 to 180 um), D46 means up to ~45 um (band 38 to 45 um). The
+# band, not the number, is the physical quantity. This is the same convention
+# the CBN file (fepa-b.yaml) and the cbn-wheels product file already note.
+#
+# GRADING_SYSTEM: the schema enum has no fepa-d / superabrasive value (its only
+# diamond-relevant members are mesh and micron-native). FEPA-D grades are sieve-
+# graded by US-mesh-equivalent electroformed sieves (the D-number maps 1:1 to a
+# US mesh pair, e.g. D107 = 140/170 mesh), so grading_system: mesh is the closest
+# honest fit; the actual standard is FEPA-D / ISO 6106, recorded in the source
+# ref and this header, not micron-native (these are not a maker's single micron
+# figure, they are a standard-defined band).
+#
+# PRIMARY DOCUMENTS:
+#   - ISO 6106:2005, "Abrasive products - Checking the grit size of
+#     superabrasives" (current edition ISO 6106:2013), and the equivalent
+#     ANSI B74.16-2002. Both define the same D-number-to-sieve-band table. ISO
+#     catalog (paywalled full text): https://www.iso.org/standard/56014.html .
+#   - The freely readable reproduction of the ISO 6106-2005 / ANSI B74.16-2002
+#     Table 2.0 (ISO size designation, equivalent mesh, upper/lower control
+#     sieve in um) is the Engis Corporation technical reprint (Ion C. Benea,
+#     "Particle Size and Size Distribution of Superabrasive Powders", Finer
+#     Points, Summer 2007), which prints the standard's narrow-range grade table
+#     verbatim. That is the PRIMARY accessible citation for the bands below.
+#
+# CROSS-CHECK (two further independent free reproductions agree to the micron on
+# every mesh-graded grade D851 to D46):
+#   - Haefeli Diamantwerkzeugfabrik "Grit sizes (D & BN)" FEPA table.
+#   - China-Superabrasives diamond grain mesh size comparison chart.
+# All three give D107 = 90-106, D91 = 75-90, D76 = 63-75, D64 = 53-63,
+# D54 = 45-53, D46 = 38-45 um, etc. The bands below are that agreed set.
+#
+# SCOPE / OMISSIONS: only the mesh-graded grades (D851 down to D46), which are
+# the part of FEPA-D / ISO 6106 that all three sources reproduce identically, are
+# included. FEPA notes (and the search confirms) that for grades finer than
+# D46/BN46 the makers do NOT use a uniform designation: the finer diamond is a
+# micron-graded micropowder (FEPA "Standard for diamond micro powders" is a
+# separate document, member-distributed, not freely posted). Haefeli prints its
+# OWN finer ladder (D41, D31, D26, D21, D16, D6, D2) but flags it as a Haefeli
+# convention, not the FEPA standard, so those finer grades are deliberately
+# OMITTED here rather than recorded as if standard-defined. A diamond paste or
+# plate finer than ~38 um therefore has no FEPA-D grade to conform to in this
+# file and stays its own micron-native maker point.
+meta:
+  type: diamond
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "PRIMARY (accessible): ISO 6106-2005 / ANSI B74.16-2002 Table 2.0 narrow-range grades, reproduced verbatim in the Engis Corporation reprint (Ion C. Benea, Finer Points, Summer 2007). D-number = largest grain in um + 1; the grade is a sieve band (min/max), not a median. Cross-confirmed to the micron against Haefeli and China-Superabrasives free FEPA tables. ISO full text paywalled (https://www.iso.org/standard/56014.html)."
+    url: "https://www.engis.com/hubfs/PDF/Particle-Size-and-Size-Distribution-of-Superabrasive-Powders-summer07.pdf"
+    verified: "2026-06-27"
+entries:
+  - id: fepa-d851
+    label: "D851 (20/25 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 780 }
+      spread: { kind: range, min: 710, max: 850 }
+    notes: "ISO 6106 / ANSI B74.16 narrow-range grade; mesh 20/25; band 710 to 850 um. D-number = largest grain + 1, so a band not a median. Engis Table 2.0; cross-checked Haefeli."
+  - id: fepa-d711
+    label: "D711 (25/30 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 655 }
+      spread: { kind: range, min: 600, max: 710 }
+    notes: "ISO 6106 narrow-range; mesh 25/30; band 600 to 710 um. Engis Table 2.0; cross-checked Haefeli."
+  - id: fepa-d601
+    label: "D601 (30/35 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 550 }
+      spread: { kind: range, min: 500, max: 600 }
+    notes: "ISO 6106 narrow-range; mesh 30/35; band 500 to 600 um. Engis Table 2.0."
+  - id: fepa-d501
+    label: "D501 (35/40 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 462.5 }
+      spread: { kind: range, min: 425, max: 500 }
+    notes: "ISO 6106 narrow-range; mesh 35/40; band 425 to 500 um. Engis Table 2.0."
+  - id: fepa-d426
+    label: "D426 (40/45 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 390 }
+      spread: { kind: range, min: 355, max: 425 }
+    notes: "ISO 6106 narrow-range; mesh 40/45; band 355 to 425 um. Engis Table 2.0."
+  - id: fepa-d356
+    label: "D356 (45/50 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 327.5 }
+      spread: { kind: range, min: 300, max: 355 }
+    notes: "ISO 6106 narrow-range; mesh 45/50; band 300 to 355 um. Engis Table 2.0."
+  - id: fepa-d301
+    label: "D301 (50/60 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 275 }
+      spread: { kind: range, min: 250, max: 300 }
+    notes: "ISO 6106 narrow-range; mesh 50/60; band 250 to 300 um. Engis Table 2.0."
+  - id: fepa-d251
+    label: "D251 (60/70 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 231 }
+      spread: { kind: range, min: 212, max: 250 }
+    notes: "ISO 6106 narrow-range; mesh 60/70; band 212 to 250 um. Engis Table 2.0; cross-checked Haefeli (212 to 250)."
+  - id: fepa-d213
+    label: "D213 (70/80 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 196 }
+      spread: { kind: range, min: 180, max: 212 }
+    notes: "ISO 6106 narrow-range; mesh 70/80; band 180 to 212 um. Engis Table 2.0; cross-checked Haefeli (180 to 212)."
+  - id: fepa-d181
+    label: "D181 (80/100 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 165 }
+      spread: { kind: range, min: 150, max: 180 }
+    notes: "ISO 6106 narrow-range; mesh 80/100; band 150 to 180 um. Engis Table 2.0; Haefeli and China-Superabrasives agree (150 to 180)."
+  - id: fepa-d151
+    label: "D151 (100/120 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 137.5 }
+      spread: { kind: range, min: 125, max: 150 }
+    notes: "ISO 6106 narrow-range; mesh 100/120; band 125 to 150 um. Engis Table 2.0; cross-checked Haefeli (125 to 150)."
+  - id: fepa-d126
+    label: "D126 (120/140 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 115.5 }
+      spread: { kind: range, min: 106, max: 125 }
+    notes: "ISO 6106 narrow-range; mesh 120/140; band 106 to 125 um. Engis Table 2.0; Haefeli and China-Superabrasives agree (106 to 125). The textbook example: D126 = grains up to 125 um."
+  - id: fepa-d107
+    label: "D107 (140/170 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 98 }
+      spread: { kind: range, min: 90, max: 106 }
+    notes: "ISO 6106 narrow-range; mesh 140/170; band 90 to 106 um. Engis, Haefeli, China-Superabrasives all give 90 to 106."
+  - id: fepa-d91
+    label: "D91 (170/200 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 82.5 }
+      spread: { kind: range, min: 75, max: 90 }
+    notes: "ISO 6106 narrow-range; mesh 170/200; band 75 to 90 um. Engis, Haefeli, China-Superabrasives all give 75 to 90."
+  - id: fepa-d76
+    label: "D76 (200/230 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 69 }
+      spread: { kind: range, min: 63, max: 75 }
+    notes: "ISO 6106 narrow-range; mesh 200/230; band 63 to 75 um. Engis, Haefeli, China-Superabrasives all give 63 to 75."
+  - id: fepa-d64
+    label: "D64 (230/270 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 58 }
+      spread: { kind: range, min: 53, max: 63 }
+    notes: "ISO 6106 narrow-range; mesh 230/270; band 53 to 63 um. Engis, Haefeli, China-Superabrasives all give 53 to 63."
+  - id: fepa-d54
+    label: "D54 (270/325 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 49 }
+      spread: { kind: range, min: 45, max: 53 }
+    notes: "ISO 6106 narrow-range; mesh 270/325; band 45 to 53 um. Engis, Haefeli, China-Superabrasives all give 45 to 53."
+  - id: fepa-d46
+    label: "D46 (325/400 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 41.5 }
+      spread: { kind: range, min: 38, max: 45 }
+    notes: "ISO 6106 narrow-range; mesh 325/400; band 38 to 45 um. Engis, Haefeli, China-Superabrasives all give 38 to 45. Finest grade that is uniformly mesh-graded across makers; finer diamond is a micron-graded micropowder with no uniform FEPA-D designation, so this file stops here."

@@ -1,0 +1,52 @@
+meta:
+  brand: Gatco
+  line: Ceramic hones
+  type: ceramic
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Gatco states CAMI-style grit, no micron; microns are CAMI-conversion C-estimates"
+    url: "https://www.knifecenter.com/item/GA15010/"
+    verified: "2026-06-29"
+entries:
+  - id: gatco-80
+    label: "Extra-Coarse 80 (black)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 192 }
+      spread: { kind: none }
+    notes: "C-estimated from CAMI 80 = 192 micron; Gatco states grit only."
+  - id: gatco-120
+    label: "Coarse 120 (yellow)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 116 }
+      spread: { kind: none }
+    notes: "C-estimated from CAMI 120 = 116 micron."
+  - id: gatco-220
+    label: "Medium 220 (green)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 66 }
+      spread: { kind: none }
+    notes: "C-estimated from CAMI 220 = 66 micron."
+  - id: gatco-400
+    label: "Fine 400 (red)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 23.6 }
+      spread: { kind: none }
+    notes: "C-estimated from CAMI 400 = 23.6 micron."
+  - id: gatco-1200
+    label: "Ultimate Finishing 1200 (blue)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "C-estimated, ambiguous: ~3 micron by CAMI extrapolation (Gatco uses CAMI numbers), but ~15 micron if read as FEPA-P1200. 96 percent alumina finishing hone; placed at the CAMI reading, flagged."

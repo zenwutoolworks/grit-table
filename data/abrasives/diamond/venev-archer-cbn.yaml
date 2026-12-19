@@ -1,0 +1,76 @@
+meta:
+  brand: Venev
+  line: Archer CBN stone
+  type: diamond
+  grading_system: fepa-f
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Venev Archer-series metallic CBN; maker pairs each FEPA-F grit with a stated micron (Gritomatic)"
+    url: "https://www.gritomatic.com/products/venev-archer-series-metallic-cbn-stone-6-x-1"
+    verified: "2026-06-29"
+entries:
+  - id: venev-cbn-f46
+    label: "F46"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 300 }
+      spread: { kind: none }
+    notes: "Cubic boron nitride (CBN), metallic (copper-tin) bond; maker states 300 micron for FEPA-F 46. Not diamond, but a superabrasive bench stone."
+  - id: venev-cbn-f80
+    label: "F80"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 180 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 180 micron (FEPA-F 80)."
+  - id: venev-cbn-f100
+    label: "F100"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 140 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 140 micron (FEPA-F 100)."
+  - id: venev-cbn-f150
+    label: "F150"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 90 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 90 micron (FEPA-F 150)."
+  - id: venev-cbn-f240
+    label: "F240"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 45 micron (FEPA-F 240)."
+  - id: venev-cbn-f400
+    label: "F400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 18 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 18 micron (FEPA-F 400)."
+  - id: venev-cbn-f800
+    label: "F800"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 6 micron (FEPA-F 800)."
+  - id: venev-cbn-f1200
+    label: "F1200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2.5 }
+      spread: { kind: none }
+    notes: "CBN, maker-stated 2.5 micron (FEPA-F 1200). Single nominal micron, no tolerance spread published."

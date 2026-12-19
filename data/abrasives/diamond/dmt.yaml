@@ -1,0 +1,81 @@
+# DMT (Diamond Machining Technology) monocrystalline diamond plates.
+# DMT publishes BOTH a mesh/grit label AND a micron value per grade in its
+# color-coded grit chart. micron is the value; mesh goes in label.
+# Tier B-manufacturer: the manufacturer states the micron directly.
+# NOTE on "EE-Fine / EEF": dmtsharp.com uses EEF as the abbreviation for
+# Extra-Extra-Fine (the Tan 8000 mesh / 3 micron grade), NOT a separate finer
+# plate. There is no DMT bonded plate at 0.5 micron (that figure belongs to
+# diamond paste/spray, a different product). So the series ends at 3 micron.
+meta:
+  brand: DMT
+  line: Diamond plate
+  type: diamond
+  grading_system: mesh
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "DMT color-coded grit chart, dmtsharp.com FAQ"
+    url: "https://dmtsharp.com/pages/dmt%C2%AE-faq"
+    verified: "2026-06-25"
+entries:
+  - id: dmt-xx-coarse-120
+    label: "120 mesh (XX-Coarse)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 120 }
+      spread: { kind: none }
+    notes: "Silver color code."
+  - id: dmt-x-coarse-220
+    label: "220 mesh (X-Coarse)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "Black color code."
+  - id: dmt-coarse-325
+    label: "325 mesh (Coarse)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: none }
+    notes: "Blue color code. Woodcraft lists 352 mesh (transcription artifact); DMT's own site says 325."
+  - id: dmt-fine-600
+    label: "600 mesh (Fine)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "Red color code."
+  - id: dmt-x-fine-1200
+    label: "1200 mesh (X-Fine)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    notes: "Green color code."
+  - id: dmt-xx-fine-8000
+    label: "8000 mesh (XX-Fine / EE / EEF)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Tan color code. DMT calls this the finest bonded-diamond grade; EEF = Extra-Extra-Fine, not a separate 0.5 micron plate."
+  - id: dmt-dia-flat-95
+    label: "Dia-Flat 95 (160 mesh)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 95 }
+      spread: { kind: none }
+    notes: "DMT Dia-Flat lapping plate, 95 micron / 160 mesh, maker-stated. For flattening waterstones; sits between the XX-Coarse 120 and X-Coarse 60 bench grades. Dia-Sharp Continuous uses the same color grades, so it is not listed separately."
+    source:
+      tier: B-manufacturer
+      ref: "DMT Dia-Flat 95 micron lapping plate product page"
+      url: "https://www.dmtsharp.com/sharpeners/lapping/dia-flat_lapping-plate-95-micron.html"
+      verified: "2026-06-29"

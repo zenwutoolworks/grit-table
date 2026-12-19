@@ -1,0 +1,394 @@
+# Diamond sprays and emulsions, the fine end of stropping.
+# These are micron-native: the grade printed on the bottle IS the median diamond
+# diameter in microns. tier B-manufacturer (a maker figure stated in microns;
+# the unit being microns does not raise it to A). One file, one entry per
+# brand+grade, because the ladders differ per brand and each is sourced to that
+# brand's own product page.
+# The brand sits on each entry (not in meta) since this file spans five brands.
+# Most are polycrystalline diamond; recorded in notes, not in `bond` (the schema
+# bond field is for binder/bond that changes cut at the same grit, e.g.
+# electroplated vs resin-bonded plates; a loose spray has no bond matrix).
+meta:
+  brand: ""              # multi-brand file; brand is per-entry
+  line: Diamond spray / emulsion
+  type: compound
+  grading_system: micron-native
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Diamond spray/emulsion maker product pages (grade = median micron)"
+    verified: "2026-06-27"
+entries:
+  # --- Richmond Diamond Spray (CKTG) : 0.125 / 0.25 / 0.5 / 1.0 ---
+  - id: richmond-spray-1.0
+    brand: Richmond
+    label: "1.0 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.0 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Richmond Diamond Spray 2oz, CKTG (Chef Knives To Go)"
+      url: "https://www.chefknivestogo.com/ri1midisp2oz.html"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond, 10 carat per 2oz bottle."
+  - id: richmond-spray-0.5
+    brand: Richmond
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Richmond Diamond Spray 2oz, CKTG"
+      url: "https://www.chefknivestogo.com/ri5mistsp2oz.html"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond."
+  - id: richmond-spray-0.25
+    brand: Richmond
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Richmond Diamond Spray 2oz, CKTG"
+      url: "https://www.chefknivestogo.com/ri2ozdisp25m.html"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond."
+  - id: richmond-spray-0.125
+    brand: Richmond
+    label: "0.125 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.125 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Richmond Diamond Spray 2oz, CKTG"
+      url: "https://www.chefknivestogo.com/ri2ozdisp1mi.html"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond. Finest grade Richmond offers."
+
+  # --- Hand American Diamond Spray (USA) : 0.25 / 0.5 / 1.0 ---
+  - id: hand-american-spray-1.0
+    brand: Hand American
+    label: "1.0 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.0 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Hand American Diamond Spray, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Micro+Lapping+Film&product_id=188"
+      verified: "2026-06-27"
+    notes: "USA-made, 2oz, 10 carat. Crystal type (mono vs poly) not stated by vendor."
+  - id: hand-american-spray-0.5
+    brand: Hand American
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Hand American Diamond Spray, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Micro+Lapping+Film&product_id=188"
+      verified: "2026-06-27"
+  - id: hand-american-spray-0.25
+    brand: Hand American
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Hand American Diamond Spray, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Micro+Lapping+Film&product_id=188"
+      verified: "2026-06-27"
+    notes: "Finest Hand American grade."
+
+  # --- Gunny Juice Diamond Emulsion : 0.25 / 0.5 / 1 / 3 / 6 / 9 / 12 ---
+  - id: gunny-juice-12
+    brand: Gunny Juice
+    label: "12 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond emulsion (suspension), 10ml. Coarsest of the confirmed ladder."
+  - id: gunny-juice-9
+    brand: Gunny Juice
+    label: "9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+  - id: gunny-juice-6
+    brand: Gunny Juice
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+  - id: gunny-juice-3
+    brand: Gunny Juice
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+  - id: gunny-juice-1
+    brand: Gunny Juice
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+  - id: gunny-juice-0.5
+    brand: Gunny Juice
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+  - id: gunny-juice-0.25
+    brand: Gunny Juice
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Gunny Juice Diamond Emulsion, Best Sharpening Stones"
+      url: "https://www.bestsharpeningstones.com/product_details.php?category_name=Diamond+Emulsions&product_id=344"
+      verified: "2026-06-27"
+    notes: "A finer 0.10 micron Gunny Juice grade also circulates (seen at WickedEdgeUSA) but was not confirmed on a fetched maker page; not entered."
+
+  # --- Jende Poly Diamond Spray/Emulsion : 0.025 / 0.10 / 0.25 / 0.5 / 1 / 4 ---
+  - id: jende-4
+    brand: Jende
+    label: "4 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Emulsion, Gritomatic (range 4 to 0.025 micron)"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond. Coarsest Jende poly grade, a distinct aggressive working-edge emulsion."
+  - id: jende-1
+    brand: Jende
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Emulsion, Gritomatic"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+    notes: "Polycrystalline diamond."
+  - id: jende-0.5
+    brand: Jende
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Emulsion, Gritomatic"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+  - id: jende-0.25
+    brand: Jende
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Emulsion, Gritomatic"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+  - id: jende-0.10
+    brand: Jende
+    label: "0.10 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.10 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Emulsion, Gritomatic"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+  - id: jende-0.025
+    brand: Jende
+    label: "0.025 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.025 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Jende Poly Diamond Stropping Emulsion 0.025 micron (own product page); range cited at Gritomatic"
+      url: "https://www.gritomatic.com/products/jende-poly-diamond-emulsion-7-ml"
+      verified: "2026-06-27"
+    notes: "Finest Jende grade, carries the Ken Schwartz nano lineage. Gritomatic states the Jende poly range runs 4 to 0.025 micron."
+
+  # --- KME Diamond Emulsion : 0.1 / 0.25 / 0.5 / 1 / 3 / 6 / 9 ---
+  - id: kme-9
+    brand: KME
+    label: "9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions (Ken Schwartz formulation), kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+    notes: "USA polycrystalline diamond, 10ml. Coarsest of KME's current ladder."
+  - id: kme-6
+    brand: KME
+    label: "6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+  - id: kme-3
+    brand: KME
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+  - id: kme-1
+    brand: KME
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+  - id: kme-0.5
+    brand: KME
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+  - id: kme-0.25
+    brand: KME
+    label: "0.25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.25 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+  - id: kme-0.1
+    brand: KME
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "KME Diamond Emulsions, kmesharp.com"
+      url: "https://kmesharp.com/products/diamond-emulsions"
+      verified: "2026-06-27"
+    notes: "Finest grade in KME's CURRENT catalog. The 0.05 and 0.025 micron nano grades attributed to the original Ken Schwartz line are NOT on the current KME store; that lineage now lives in the Jende poly emulsion line (see jende-0.025)."

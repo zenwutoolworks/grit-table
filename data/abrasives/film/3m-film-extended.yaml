@@ -1,0 +1,61 @@
+# 3M micron-film grades beyond the Phase 1 generic 3M lapping-film ladder.
+# Phase 1 (3m-lapping-film.yaml) recorded a generic 0.3 to 60 micron ladder
+# without pinning the series. This file adds the SPECIFIC-SERIES grades the
+# Phase 1 file did not carry: the very fine 266X aluminum-oxide grades
+# (0.05 / 0.1 micron) and the coarse 468L silicon-carbide grade (100 micron).
+# Micron-native, tier B-manufacturer (3M states the grade as the micron).
+# MINERAL CORRECTIONS carried from sourcing:
+#   - 468L Microfinishing Film is SILICON CARBIDE (not AlOx).
+#   - 266X Lapping Film is ALUMINUM OXIDE, spanning 0.05 to 60 micron.
+# Only the grades NOT already represented in the Phase 1 generic ladder are
+# entered here, to avoid duplicating microns already in the table.
+meta:
+  brand: 3M
+  line: Lapping / microfinishing film (series-specific extension)
+  type: film
+  grading_system: micron-native
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "3M 266X lapping film and 468L microfinishing film product listings (grade = micron)"
+    verified: "2026-06-27"
+entries:
+  - id: 3m-film-266x-0.05
+    label: "0.05 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.05 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Lapping Film 266X (aluminum oxide), stated range 0.05 to 60 micron"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005132004/"
+      verified: "2026-06-27"
+    notes: "Finest 266X AlOx grade, optical-grade. Below the Phase 1 ladder's 0.3 micron floor."
+  - id: 3m-film-266x-0.1
+    label: "0.1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Lapping Film 266X (aluminum oxide)"
+      url: "https://www.3m.com/3M/en_US/p/d/b5005132004/"
+      verified: "2026-06-27"
+    notes: "266X AlOx 0.1 micron grade. Below the Phase 1 generic ladder's 0.3 micron floor."
+  - id: 3m-film-468l-100
+    label: "100 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 100 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Microfinishing Film 468L (silicon carbide), ladder 15/30/40/60/80/100 micron"
+      url: "https://www.3m.com/3M/en_US/p/d/b40071434/"
+      verified: "2026-06-27"
+    notes: "468L is silicon carbide (corrects the AO assumption). 100 micron is the coarse end, above the Phase 1 ladder's 60 micron top. The 70 micron grade some sources list is not confirmed on 3M's ladder (jumps 60 to 80), so not entered."

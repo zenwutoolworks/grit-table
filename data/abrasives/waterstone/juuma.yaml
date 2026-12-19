@@ -1,0 +1,52 @@
+meta:
+  brand: Juuma
+  line: Whetstone Pro
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Fine-Tools (Dictum/Dick) product pages state the micron per grade"
+    url: "https://www.fine-tools.com/Whetstone-Pro-grit-12000-jUUMA/402004"
+    verified: "2026-06-29"
+entries:
+  - id: juuma-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9.1 }
+      spread: { kind: none }
+    notes: "Maker-stated 9.1 micron. Corundum (aluminum oxide), tempered-glass backed, splash and go. OEM unnamed."
+  - id: juuma-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4.2 }
+      spread: { kind: none }
+    notes: "Maker-stated 4.2 micron."
+  - id: juuma-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3.2 }
+      spread: { kind: none }
+    notes: "Maker-stated 3.2 micron. Anomalous: barely finer than #3000 (4.2); a possible fine-tools typo, but recorded as the stated value with this caveat."
+  - id: juuma-10000
+    label: "#10000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.2 }
+      spread: { kind: none }
+    notes: "Maker-stated 1.2 micron."
+  - id: juuma-12000
+    label: "#12000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.92 }
+      spread: { kind: none }
+    notes: "Maker-stated 0.92 micron, mirror finish."

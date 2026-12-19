@@ -1,0 +1,100 @@
+# 3M lapping / microfinishing film (PSA-backed), as used for scary-sharp style
+# sharpening on a flat plate. These products are micron-GRADED: the grade number
+# IS the median particle size in microns, so tier is B-manufacturer and the
+# micron equals the label.
+# The abrasive mineral and 3M series differ by grade: aluminum oxide (AO) in the
+# 26x family, silicon carbide (SC) in the 46x / 468L families, diamond in 661X.
+# Several grades exist in more than one series/mineral; notes record the common
+# PSA-backed option per grade. All 10 grades are real 3M offerings.
+meta:
+  brand: 3M
+  line: Lapping / microfinishing film
+  type: film
+  grading_system: micron-native
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "3M lapping / microfinishing film product listings (grade = micron)"
+    url: "https://www.3m.com/3M/en_US/p/d/b5005035282/"
+    verified: "2026-06-25"
+entries:
+  - id: 3m-film-60
+    label: "60 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    notes: "468L microfinishing film (silicon carbide), PSA. Also AO at 60 micron in some regions."
+  - id: 3m-film-40
+    label: "40 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    notes: "263X / 266X aluminum oxide (266X is the PSA variant); 468L silicon carbide also at 40 micron."
+  - id: 3m-film-30
+    label: "30 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "261X aluminum oxide; 461X / 468L silicon carbide."
+  - id: 3m-film-15
+    label: "15 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    notes: "461X / 468L silicon carbide (468L PSA)."
+  - id: 3m-film-9
+    label: "9 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9 }
+      spread: { kind: none }
+    notes: "261X aluminum oxide; 461X / 468X silicon carbide (468X PSA). Same micron, different mineral by series."
+  - id: 3m-film-5
+    label: "5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    notes: "261X aluminum oxide; 461X / 466X silicon carbide (466X PSA)."
+  - id: 3m-film-3
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "261X aluminum oxide; 661X diamond also at 3 micron."
+  - id: 3m-film-1
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "262X aluminum oxide; 661X diamond also at 1 micron."
+  - id: 3m-film-0.5
+    label: "0.5 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "Current 3M product at this grade is diamond (661X / 661XU). The old chrome-oxide 068X PSA at 0.5 micron is discontinued."
+  - id: 3m-film-0.3
+    label: "0.3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.3 }
+      spread: { kind: none }
+    notes: "261X aluminum oxide. Finest AO lapping film grade."

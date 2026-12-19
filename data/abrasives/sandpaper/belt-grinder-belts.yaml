@@ -1,0 +1,76 @@
+meta:
+  brand: ""
+  line: Belt-grinder belts (AlOx / SiC)
+  type: sandpaper
+  grading_system: cami
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Generic 2x72 and 1x30 coated belts; grit conforms to ANSI B74.18 / CAMI (bare number) or FEPA-P (P prefix); micron is the standard value"
+    url: "https://www.metallography.org/resources/grit-size-chart"
+    verified: "2026-06-29"
+entries:
+  - id: belt-40
+    label: "40 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 428 }
+      spread: { kind: none }
+    notes: "Conforms to ANSI B74.18 / CAMI; micron is the standard d50. Aluminum oxide or silicon carbide. A P-prefixed belt instead grades to FEPA-P."
+  - id: belt-60
+    label: "60 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 268 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron. The coarse end of belt sharpening."
+  - id: belt-80
+    label: "80 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 192 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron."
+  - id: belt-120
+    label: "120 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 127 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron."
+  - id: belt-220
+    label: "220 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 66 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron. CAMI and FEPA-P agree to about here, then diverge."
+  - id: belt-400
+    label: "400 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 23.6 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron (FEPA P400 would be 35)."
+  - id: belt-600
+    label: "600 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 16 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron."
+  - id: belt-1000
+    label: "1000 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 9.5 }
+      spread: { kind: none }
+    notes: "CAMI grit; standard micron. CAMI has no 1200 grade."

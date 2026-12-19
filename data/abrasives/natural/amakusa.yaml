@@ -1,0 +1,28 @@
+meta:
+  brand: ""
+  line: Amakusa (天草)
+  type: natural
+  grading_system: jis-equivalent
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Amakusa Kyushu sandstone foundation stone; grit-equivalents from dealers, no measured micron"
+    url: "https://www.fine-tools.com/natural-stones-from-kyushu.html"
+    verified: "2026-06-29"
+entries:
+  - id: amakusa-white
+    label: "White (白)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: range, min: 16, max: 29 }
+    notes: "C-estimated ~#600 to #1000 depending on quarry/brand; finer, slower; foundation/medium stone."
+  - id: amakusa-red
+    label: "Red (赤/tora)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: range, min: 16, max: 29 }
+    notes: "C-estimated ~#800; coarser/faster than white. The real split is White vs Red; no graded blue/black Amakusa exists."

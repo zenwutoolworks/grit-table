@@ -1,0 +1,19 @@
+# Suehiro Rika #5000.
+# NO micron data recorded. Suehiro's own page for the Rika #5000
+# lists no particle size, and no distributor cites a
+# manufacturer figure. Forum discussion references a ~3 micron range by analogy with a
+# JIS #5000, but the Grit Table does not treat cross-brand JIS analogy as a sourced micron
+# (the line warns against assuming #5000 means the same micron across brands). Entry left
+# out pending a citable Suehiro-published or measured value.
+meta:
+  brand: Suehiro
+  line: Rika
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: none-published
+    ref: "No Suehiro-published or distributor-cited micron found for Rika #5000 as of 2026-06-25"
+    url: "https://www.suehiro-toishi.com/en/rika-5000/"
+    verified: "2026-06-25"
+entries: []

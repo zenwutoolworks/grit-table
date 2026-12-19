@@ -1,0 +1,52 @@
+meta:
+  brand: Ultra Sharp
+  line: Diamond sharpening plate
+  type: diamond
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Ultra Sharp lists grit only, no micron; placement microns are C-estimates from mesh, not a maker spec"
+    url: "https://ultrasharpeners.com/"
+    verified: "2026-06-29"
+entries:
+  - id: ultrasharp-300
+    label: "Coarse 300"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 50 }
+      spread: { kind: none }
+    notes: "none-published. ~50 micron C-estimated from 300 mesh, anchored by Sharpal/DMT plates at the same grit. Ultra Sharp states no micron."
+  - id: ultrasharp-600
+    label: "Fine 600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "none-published. ~25 micron C-estimated from 600 mesh, anchored by DMT 600 mesh = 25 micron. Ultra Sharp states no micron."
+  - id: ultrasharp-1200
+    label: "Extra Fine 1200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    notes: "none-published. ~12 micron C-estimated from 1200 mesh, anchored by DMT/Sharpal at 1200. Ultra Sharp states no micron."
+  - id: ultrasharp-2200
+    label: "Super Fine 2200"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.5 }
+      spread: { kind: none }
+    notes: "none-published. ~6.5 micron C-estimated from 2200 mesh, interpolated, weakly anchored. Ultra Sharp states no micron."
+  - id: ultrasharp-3000
+    label: "Ultra Fine 3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4.5 }
+      spread: { kind: none }
+    notes: "none-published. ~4.5 micron C-estimated from 3000 mesh, interpolated, weakly anchored. Ultra Sharp states no micron."

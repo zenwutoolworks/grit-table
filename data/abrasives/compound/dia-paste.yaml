@@ -1,0 +1,86 @@
+# DMT Dia-Paste diamond honing compound (and the matching Lee Valley diamond
+# paste progression). The three Dia-Paste grades are micron-native; DMT prints
+# both the micron and a mesh equivalent, so micron is the value and mesh goes in
+# label. Tier B-manufacturer (manufacturer states the micron directly).
+# Schwarz (Sharpen This) lists these as 6 / 3 / 1 micron; DMT's own figures
+# match exactly, so the seed upgrades cleanly to manufacturer-direct.
+# Lee Valley sells an independent 6 / 3 / 1 micron diamond paste (monocrystalline
+# in mineral oil) with the same progression; included as separate entries.
+# (Note: the Veritas green honing-compound bar and Tormek PA-70 are NOT diamond;
+# they live in chromium-oxide.yaml.)
+meta:
+  brand: DMT
+  line: Dia-Paste diamond compound
+  type: compound
+  grading_system: micron-native
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "DMT Dia-Paste product page (micron + mesh per grade)"
+    url: "https://dmtsharp.com/products/dia-paste-diamond-compound"
+    verified: "2026-06-25"
+entries:
+  - id: dmt-dia-paste-6
+    label: "6 micron (4000 mesh)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "Copper color code. Matches Schwarz, Sharpen This (6 micron)."
+  - id: dmt-dia-paste-3
+    label: "3 micron (8000 mesh)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Yellow color code. Matches Schwarz (3 micron)."
+  - id: dmt-dia-paste-1
+    label: "1 micron (15000 mesh)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Gray color code. Matches Schwarz (1 micron)."
+  - id: leevalley-diamond-paste-6
+    brand: Lee Valley
+    label: "Lee Valley diamond paste 6 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: none }
+    notes: "Monocrystalline diamond in mineral oil; independent product, same 6/3/1 progression as DMT."
+    source:
+      tier: B-manufacturer
+      ref: "Lee Valley diamond paste product page"
+      url: "https://www.leevalley.com/en-us/shop/tools/sharpening/compounds-and-pastes/58754-diamond-paste"
+      verified: "2026-06-25"
+  - id: leevalley-diamond-paste-3
+    brand: Lee Valley
+    label: "Lee Valley diamond paste 3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Lee Valley diamond paste product page"
+      url: "https://www.leevalley.com/en-us/shop/tools/sharpening/compounds-and-pastes/58754-diamond-paste"
+      verified: "2026-06-25"
+  - id: leevalley-diamond-paste-1
+    brand: Lee Valley
+    label: "Lee Valley diamond paste 1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "Lee Valley diamond paste product page"
+      url: "https://www.leevalley.com/en-us/shop/tools/sharpening/compounds-and-pastes/58754-diamond-paste"
+      verified: "2026-06-25"

@@ -1,0 +1,61 @@
+# King (Matsunaga) standard whetstones.
+# Matsunaga publishes no micron values (kingwhetstone.com unreachable, matsunaga-ss.co.jp
+# cert failure). The figures below come from the Lee Valley grit chart, which Lee Valley
+# compiled as its own "effective micron size" estimate and does not attribute to Matsunaga.
+# They are therefore C-estimated, not manufacturer-published. They do track the JIS
+# standard for each grit, which lends some credibility. The classic combo #6000 side has
+# no citable micron from any source and is omitted; the Neo and Hyper sub-lines are not
+# distinguished in any source and are omitted (applying the standard-King value to them
+# would add unstated formulation differences).
+meta:
+  brand: King
+  line: Standard
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: C-estimated
+    ref: "Lee Valley Tools grit chart ('effective micron size', not Matsunaga-published)"
+    url: "https://www.leevalley.com/en-us/tools/grit-charts"
+    verified: "2026-06-25"
+entries:
+  - id: king-800
+    label: "#800"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley grit chart; not Matsunaga-published."
+  - id: king-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 16 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley grit chart; consistent with the JIS #1000 = 16 micron standard. Not Matsunaga-published."
+  - id: king-1200
+    label: "#1200"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 13 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley grit chart; not Matsunaga-published."
+  - id: king-4000
+    label: "#4000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 4.5 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley grit chart; not Matsunaga-published."
+  - id: king-8000
+    label: "#8000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated. Lee Valley grit chart 'effective' value (coarser than the JIS #8000 theoretical 1.2 micron). Not Matsunaga-published."

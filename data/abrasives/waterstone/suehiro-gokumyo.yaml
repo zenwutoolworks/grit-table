@@ -1,0 +1,32 @@
+# Suehiro Gokumyo #20000 (GMN200).
+# This is the one genuinely manufacturer-published value in the Suehiro range: Suehiro's
+# own product page states the abrasive was enhanced "from #13,000 (1.0 micron) to #20,000
+# (0.5 micron)." Both figures recorded; both are Suehiro's own words (B-manufacturer).
+meta:
+  brand: Suehiro
+  line: Gokumyo
+  type: waterstone
+  grading_system: jis-waterstone
+  phase: 1
+  default_source:
+    tier: B-manufacturer
+    ref: "Suehiro Gokumyo GMN200 product page: 'enhanced from #13,000 (1.0 micron) to #20,000 (0.5 micron)'"
+    url: "https://www.suehiro-toishi.com/en/gmn200/"
+    verified: "2026-06-25"
+entries:
+  - id: suehiro-gokumyo-13000
+    label: "#13000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Suehiro's own figure for the predecessor stone, cited on the GMN200 page."
+  - id: suehiro-gokumyo-20000
+    label: "#20000"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: median, um: 0.5 }
+      spread: { kind: none }
+    notes: "Suehiro's own published particle size. Independently corroborated by rpwoodwork.com review ('nominally 20,000 grit / 0.5 micron')."

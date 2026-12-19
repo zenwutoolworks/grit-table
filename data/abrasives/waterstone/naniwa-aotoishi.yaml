@@ -1,0 +1,20 @@
+meta:
+  brand: Naniwa
+  line: Aotoishi (青砥石)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "JIS R6001 ds-50 estimate; no maker micron"
+    url: "https://www.knivesandtools.com/en/pt/-naniwa-aotoishi-sharpening-stone-grain-2000-ir0260.htm"
+    verified: "2026-06-29"
+entries:
+  - id: naniwa-aoto-2000
+    label: "#2000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6.7 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#2000 = 6.1 to 7.3). White aluminum oxide per retailer spec; extra-thick green brick (the synthetic Aotoishi, code IR-0260). Users report a #3000 to #4000-class finish. Distinct from the natural Aoto."

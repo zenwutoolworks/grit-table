@@ -1,0 +1,142 @@
+# FEPA-B CBN (cubic boron nitride) grain grades, also published as ISO 6106 and
+# ANSI B74.16 (where the CBN grade is written BN<number>; "B" and "BN" are the
+# same designation). The CBN counterpart of fepa-d.yaml, identical structure:
+# each grade is a particle-size BAND in microns (an upper and a lower sieve
+# size), not a single median. spread: range {min, max} on every grade, central
+# is the band midpoint with stat midpoint (a label, not a real statistic). tier
+# A-standard, no brand.
+#
+# DESIGNATION CONVENTION (load-bearing, same as FEPA-D): the B-number is NOT the
+# median, it relates to the LARGEST grain. Per the FEPA / ISO 6106 rule the grade
+# number is "the largest grain in micrometres, plus 1" (Haefeli,
+# fepa-abrasives.org). So B181 means grains up to ~180 um (band 150 to 180 um),
+# B46 means up to ~45 um (band 38 to 45 um). This is exactly the caveat the
+# cbn-wheels product file already bakes in (FEPA-B number = largest grain +1, not
+# a median, per Haefeli), now anchored to the standard. The CBN grade ladder and
+# its micron bands are IDENTICAL to the diamond D ladder (ISO 6106 / ANSI B74.16
+# define one electroformed-sieve table for both superabrasives); the difference
+# is only the material (CBN vs diamond) and the B/BN prefix.
+#
+# GRADING_SYSTEM: as in fepa-d.yaml, the schema enum has no fepa-b / superabrasive
+# value, and these grades are sieve-graded by US-mesh-equivalent electroformed
+# sieves (B181 = 80/100 mesh, etc.), so grading_system: mesh is the closest honest
+# fit; the actual standard is FEPA-B / ISO 6106, recorded in the source ref and
+# this header, not micron-native.
+#
+# PRIMARY DOCUMENTS:
+#   - ISO 6106:2005 / ISO 6106:2013, "Abrasive products - Checking the grit size
+#     of superabrasives", and the equivalent ANSI B74.16-2002. Both define the
+#     same B/BN-number-to-sieve-band table (the same Table 2.0 that defines the D
+#     grades). ISO catalog (paywalled): https://www.iso.org/standard/56014.html .
+#   - The freely readable reproduction of ISO 6106-2005 / ANSI B74.16-2002 Table
+#     2.0 is the Engis Corporation technical reprint (Ion C. Benea, "Particle
+#     Size and Size Distribution of Superabrasive Powders", Finer Points, Summer
+#     2007), which prints the standard's narrow-range grade table verbatim and
+#     states the table applies to "diamond AND CBN powders". That is the PRIMARY
+#     accessible citation for the bands below.
+#
+# CROSS-CHECK (independent free reproduction agreeing to the micron on every
+# grade): Haefeli Diamantwerkzeugfabrik "Grit sizes (D & BN)" FEPA table, which
+# lists the BN column side by side with the D column at the same micron bands
+# (BN251 212-250, BN181 150-180, BN126 106-125, BN107 90-106, BN91 75-90,
+# BN76 63-75, BN64 53-63, BN54 45-53, BN46 38-45 um). The bands below are that
+# agreed set, restricted to the grades that the CBN bench-grinder-wheel products
+# actually cite (B251 down to B46).
+#
+# SCOPE / OMISSIONS: same boundary as FEPA-D. Only the mesh-graded grades (B251
+# to B46) are included, the part of the standard all free sources reproduce
+# identically. Per FEPA, makers do NOT use a uniform designation for CBN finer
+# than BN46: those are micron-graded micropowders (a separate, member-only FEPA
+# micro-powder standard). So a CBN wheel labelled finer than ~400 mesh / B46
+# (e.g. the 600 / 1000 "grit" turning wheels) has no FEPA-B grade to conform to
+# here and stays its own micron-native / estimated point.
+meta:
+  type: wheel
+  grading_system: mesh
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "PRIMARY (accessible): ISO 6106-2005 / ANSI B74.16-2002 Table 2.0 narrow-range grades (one table for diamond and CBN), reproduced verbatim in the Engis Corporation reprint (Ion C. Benea, Finer Points, Summer 2007). B/BN-number = largest grain in um + 1; the grade is a sieve band (min/max), not a median. Cross-confirmed to the micron against the Haefeli FEPA D & BN table. ISO full text paywalled (https://www.iso.org/standard/56014.html)."
+    url: "https://www.engis.com/hubfs/PDF/Particle-Size-and-Size-Distribution-of-Superabrasive-Powders-summer07.pdf"
+    verified: "2026-06-27"
+entries:
+  - id: fepa-b251
+    label: "B251 (60/70 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 231 }
+      spread: { kind: range, min: 212, max: 250 }
+    notes: "ISO 6106 / ANSI B74.16 narrow-range CBN grade; mesh 60/70; band 212 to 250 um. B-number = largest grain + 1, so a band not a median. Engis Table 2.0; Haefeli BN251 = 212 to 250."
+  - id: fepa-b181
+    label: "B181 (80/100 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 165 }
+      spread: { kind: range, min: 150, max: 180 }
+    notes: "ISO 6106 narrow-range CBN; mesh 80/100; band 150 to 180 um. Engis Table 2.0; Haefeli BN181 = 150 to 180."
+  - id: fepa-b151
+    label: "B151 (100/120 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 137.5 }
+      spread: { kind: range, min: 125, max: 150 }
+    notes: "ISO 6106 narrow-range CBN; mesh 100/120; band 125 to 150 um. Engis Table 2.0; Haefeli BN151 = 125 to 150."
+  - id: fepa-b126
+    label: "B126 (120/140 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 115.5 }
+      spread: { kind: range, min: 106, max: 125 }
+    notes: "ISO 6106 narrow-range CBN; mesh 120/140; band 106 to 125 um. Engis Table 2.0; Haefeli BN126 = 106 to 125."
+  - id: fepa-b107
+    label: "B107 (140/170 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 98 }
+      spread: { kind: range, min: 90, max: 106 }
+    notes: "ISO 6106 narrow-range CBN; mesh 140/170; band 90 to 106 um. Engis Table 2.0; Haefeli BN107 = 90 to 106."
+  - id: fepa-b91
+    label: "B91 (170/200 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 82.5 }
+      spread: { kind: range, min: 75, max: 90 }
+    notes: "ISO 6106 narrow-range CBN; mesh 170/200; band 75 to 90 um. Engis Table 2.0; Haefeli BN91 = 75 to 90."
+  - id: fepa-b76
+    label: "B76 (200/230 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 69 }
+      spread: { kind: range, min: 63, max: 75 }
+    notes: "ISO 6106 narrow-range CBN; mesh 200/230; band 63 to 75 um. Engis Table 2.0; Haefeli BN76 = 63 to 75."
+  - id: fepa-b64
+    label: "B64 (230/270 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 58 }
+      spread: { kind: range, min: 53, max: 63 }
+    notes: "ISO 6106 narrow-range CBN; mesh 230/270; band 53 to 63 um. Engis Table 2.0; Haefeli BN64 = 53 to 63."
+  - id: fepa-b54
+    label: "B54 (270/325 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 49 }
+      spread: { kind: range, min: 45, max: 53 }
+    notes: "ISO 6106 narrow-range CBN; mesh 270/325; band 45 to 53 um. Engis Table 2.0; Haefeli BN54 = 45 to 53."
+  - id: fepa-b46
+    label: "B46 (325/400 mesh)"
+    size:
+      measure: diameter
+      basis: nominal-grain
+      central: { stat: midpoint, um: 41.5 }
+      spread: { kind: range, min: 38, max: 45 }
+    notes: "ISO 6106 narrow-range CBN; mesh 325/400; band 38 to 45 um. Engis Table 2.0; Haefeli BN46 = 38 to 45. Finest grade uniformly mesh-graded across makers; finer CBN is a micron-graded micropowder with no uniform FEPA-B designation, so this file stops here (the 600 / 1000 grit turning wheels do not conform)."

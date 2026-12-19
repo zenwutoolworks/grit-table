@@ -1,0 +1,52 @@
+meta:
+  brand: ""
+  line: Budget synthetic waterstones (Chinese)
+  type: waterstone
+  grading_system: jis
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Budget Chinese synthetic AlOx waterstones (FINDKING, SHAN ZU, HornTide, Sharp Pebble, LANBAOSHI); grit printed, no maker micron; microns are JIS R6001 ds-50 C-estimates"
+    url: "https://www.shanzuchef.com/products/shan-zu-whetstone-3000-8000-grit"
+    verified: "2026-06-29"
+entries:
+  - id: cn-synth-240
+    label: "#240"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 57 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#240 = 54 to 60). White-corundum budget stones (FINDKING etc.); no maker micron."
+  - id: cn-synth-400
+    label: "#400"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 30 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#400 = 28 to 32)."
+  - id: cn-synth-1000
+    label: "#1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 11.5 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#1000 = 10.5 to 12.5). The ubiquitous budget medium grade."
+  - id: cn-synth-3000
+    label: "#3000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#3000 = 3.5 to 4.5)."
+  - id: cn-synth-6000
+    label: "#6000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2 }
+      spread: { kind: none }
+    notes: "C-estimated from JIS (#6000 = 1.6 to 2.4). These interchangeable AlOx stones publish no micron; treat as a family, not one maker."

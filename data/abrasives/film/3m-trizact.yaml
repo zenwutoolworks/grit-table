@@ -1,0 +1,157 @@
+# 3M Trizact structured (microreplicated) abrasive, A-grade system.
+# Trizact is micron-graded aluminum oxide formed into 3D pyramids that self-dress
+# as they wear, exposing fresh mineral. Used on film (268XA) and cloth/belt
+# (237AA, 217EA, 307EA, ProEdge belts). The A-grade IS approximately the micron
+# size of the structured abrasive, so tier B-manufacturer.
+# IMPORTANT honesty flag: A-number = micron only APPROXIMATELY, and the
+# correspondence is tight only at the fine grades (A5 ~ 5um, A10 ~ 10um,
+# A16 ~ 15um). It diverges at the coarse end (A45 ~ 40um, A65 ~ 50um,
+# A80 ~ 60um, A100 ~ 70um, A160 ~ 120um). 3M does NOT publish A-number = micron
+# as a literal equation; the A-grade is a 3M designation that correlates to
+# micron. So: fine grades A5-A16 are tier B-manufacturer (maker figure tracks
+# the micron); coarse grades A35-A160 are tier C-estimated, since the single
+# micron value is our reading of a 3M-correlated-but-not-stated grade.
+# grading_system is micron-native at the fine end but the A-scale is really its
+# own thing; recorded as micron-native with the divergence flagged per entry.
+meta:
+  brand: 3M
+  line: Trizact (structured abrasive, A-grade)
+  type: film
+  grading_system: micron-native
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "3M Trizact abrasives brochure; A-grade chart (FEPA cross-ref)"
+    url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+    verified: "2026-06-27"
+entries:
+  - id: 3m-trizact-a5
+    label: "A5"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Trizact A5; A-grade tracks micron at the fine end"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "~2500-3000 grit equivalent. Fine grade where A-number ~ micron holds tightly."
+  - id: 3m-trizact-a6
+    label: "A6"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 5 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Trizact A6 (~2500 grit)"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "Often listed at ~5 micron, near-identical to A5; ~2500 grit."
+  - id: 3m-trizact-a10
+    label: "A10"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 10 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Trizact A10 (~1500 grit)"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "A-number ~ micron holds; ~1500 grit equivalent."
+  - id: 3m-trizact-a16
+    label: "A16"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 15 }
+      spread: { kind: none }
+    source:
+      tier: B-manufacturer
+      ref: "3M Trizact A16 (~1000-1200 grit)"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "~15 micron (note: NOT 16). Last grade where A-number ~ micron is close. 268XA film common at A16."
+  - id: 3m-trizact-a35
+    label: "A35"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 35 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A35 (~600 grit); micron read off A-grade chart, 3M does not state a single micron"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A-number begins to diverge from micron here; ~35 micron is the chart reading, ~600 grit."
+  - id: 3m-trizact-a45
+    label: "A45"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 40 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A45 (~400 grit, ~P400); chart shows ~40 micron, not 45"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A45 is ~40 micron (A-number > micron here). ~400 grit / near P400."
+  - id: 3m-trizact-a65
+    label: "A65"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 50 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A65 (~240 grit, ~P240); chart ~50 micron"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A65 ~ 50 micron. ~240 grit."
+  - id: 3m-trizact-a80
+    label: "A80"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 60 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A80 (~220 grit); chart ~60 micron"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A80 ~ 60 micron."
+  - id: 3m-trizact-a100
+    label: "A100"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 70 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A100 (~180 grit, ~P180); chart ~70 micron"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A100 ~ 70 micron."
+  - id: 3m-trizact-a160
+    label: "A160"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 120 }
+      spread: { kind: none }
+    source:
+      tier: C-estimated
+      ref: "3M Trizact A160 (~120 grit, ~P120); chart ~120 micron"
+      url: "https://abrasiflex.com.au/wp-content/uploads/2025/02/TRIZACT-GRADES-CHART.pdf"
+      verified: "2026-06-27"
+    notes: "C-estimated: A160 ~ 120 micron. Coarsest, where A-number most overstates micron."

@@ -1,0 +1,164 @@
+meta:
+  brand: Poltava (PDT)
+  line: Expert resin-bonded diamond
+  type: diamond
+  grading_system: micron-pair
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "PDT Expert resin-bonded diamond table via authorized distributor Hapstone"
+    url: "https://hapstone.pro/stones/diamond-and-cbn1/pdt%20expert%20diamond%20resin%20bonded%20en"
+    verified: "2026-06-29"
+entries:
+  - id: poltava-60
+    label: "60 (250/200)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 225 }
+      spread: { kind: range, min: 200, max: 250 }
+    notes: "PDT grain 250/200 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-80
+    label: "80 (200/160)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 180 }
+      spread: { kind: range, min: 160, max: 200 }
+    notes: "PDT grain 200/160 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-100
+    label: "100 (160/125)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 142.5 }
+      spread: { kind: range, min: 125, max: 160 }
+    notes: "PDT grain 160/125 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-160
+    label: "160 (125/100)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 112.5 }
+      spread: { kind: range, min: 100, max: 125 }
+    notes: "PDT grain 125/100 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-225
+    label: "225 (100/80)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 90 }
+      spread: { kind: range, min: 80, max: 100 }
+    notes: "PDT grain 100/80 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-240
+    label: "240 (80/63)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 71.5 }
+      spread: { kind: range, min: 63, max: 80 }
+    notes: "PDT grain 80/63 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-285
+    label: "285 (63/50)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 56.5 }
+      spread: { kind: range, min: 50, max: 63 }
+    notes: "PDT grain 63/50 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-300
+    label: "300 (60/40)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 50 }
+      spread: { kind: range, min: 40, max: 60 }
+    notes: "PDT grain 60/40 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-325
+    label: "325 (50/40)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 45 }
+      spread: { kind: range, min: 40, max: 50 }
+    notes: "PDT grain 50/40 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-550
+    label: "550 (40/28)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 34 }
+      spread: { kind: range, min: 28, max: 40 }
+    notes: "PDT grain 40/28 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-650
+    label: "650 (28/20)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 24 }
+      spread: { kind: range, min: 20, max: 28 }
+    notes: "PDT grain 28/20 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-1100
+    label: "1100 (20/14)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 17 }
+      spread: { kind: range, min: 14, max: 20 }
+    notes: "PDT grain 20/14 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-1500
+    label: "1500 (14/10)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: range, min: 10, max: 14 }
+    notes: "PDT grain 14/10 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-1700
+    label: "1700 (10/7)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 8.5 }
+      spread: { kind: range, min: 7, max: 10 }
+    notes: "PDT grain 10/7 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-3000
+    label: "3000 (7/5)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 6 }
+      spread: { kind: range, min: 5, max: 7 }
+    notes: "PDT grain 7/5 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-4000
+    label: "4000 (5/3)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 4 }
+      spread: { kind: range, min: 3, max: 5 }
+    notes: "PDT grain 5/3 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-5000
+    label: "5000 (3/2)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 2.5 }
+      spread: { kind: range, min: 2, max: 3 }
+    notes: "PDT grain 3/2 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-10000
+    label: "10000 (2/1)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1.5 }
+      spread: { kind: range, min: 1, max: 2 }
+    notes: "PDT grain 2/1 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond."
+  - id: poltava-15000
+    label: "15000 (1/0)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 0.5 }
+      spread: { kind: range, min: 0.1, max: 1 }
+    notes: "PDT grain 1/0 micron (the X/Y pair IS the published band); central is its mean. Resin-bonded monocrystalline diamond. Lower bound is effectively near zero; min set to 0.1 for the log scale."

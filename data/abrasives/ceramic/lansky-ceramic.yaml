@@ -1,0 +1,44 @@
+meta:
+  brand: Lansky
+  line: Ceramic hones
+  type: ceramic
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: none-published
+    ref: "Lansky states its own grit numbers, no micron; placement is a rough JIS-style C-estimate, not a Lansky spec"
+    url: "https://www.lansky.com/sharp-stick.html"
+    verified: "2026-06-29"
+entries:
+  - id: lansky-cer-600
+    label: "Medium 600"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 20 }
+      spread: { kind: none }
+    notes: "none-published. ~20 micron is a rough C-estimate from Lansky's 600 grit, NOT a Lansky figure. High-alumina ceramic."
+  - id: lansky-cer-1000
+    label: "Fine 1000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 12 }
+      spread: { kind: none }
+    notes: "none-published. ~12 micron rough C-estimate from 1000 grit."
+  - id: lansky-cer-2000
+    label: "Super Sapphire 2000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 7 }
+      spread: { kind: none }
+    notes: "none-published. ~7 micron rough C-estimate from 2000 grit. Polishing grade."
+  - id: lansky-cer-4000
+    label: "Hyper-Fine 4000"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "none-published. ~3 micron rough C-estimate from 4000 grit."

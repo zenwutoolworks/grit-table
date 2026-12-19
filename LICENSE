@@ -1,0 +1,18 @@
+Dual License Notice
+
+Copyright (c) 2026 Zen-Wu Toolworks
+
+This repository is licensed under two separate licenses depending on file type:
+
+1. Dataset and documentation (CC BY 4.0)
+   All files under data/, schema/, and exports/, together with README.md,
+   REFERENCES.md, and CONTRIBUTING.md, are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0). See LICENSE-DATA for the
+   full legal text, or https://creativecommons.org/licenses/by/4.0/.
+
+   When reusing the dataset, credit Zen-Wu Toolworks and link to
+   https://grit.zenwutoolworks.com.
+
+2. Scripts and workflows (MIT)
+   All code under scripts/ and .github/workflows/ is licensed under the MIT
+   License. See LICENSE-CODE for the full license text.

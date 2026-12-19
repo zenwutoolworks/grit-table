@@ -1,0 +1,33 @@
+# Aizu (会津砥), a Japanese MEDIUM natural (nakato), not a finisher.
+# The famous Kyoto finisher mines (Nakayama, Ozuku, Okudo, Shobudani, Maruka-
+# stamped Nakayama) do NOT get their own table rows: none has a distinct measured
+# micron, they all collapse into the same honyama awasedo finishing band already
+# in japanese-awasedo.yaml (~0.5-5 um, fine end anchored at 2-3 um radiolarian
+# silica by Science of Sharp SEM/EDX 2016). They differ in character, hardness and
+# collectibility, not in measured particle size. Adding a Nakayama or Ozuku row
+# would duplicate the awasedo band.
+#
+# Aizu is the one defensible second Japanese natural row because it sits at a
+# genuinely DIFFERENT position: it is a nakatoishi (medium), coarser than any
+# finisher, so it does not collapse into the awasedo cell. Like all naturals it
+# has NO grit number and no measured micron; the grit-equivalent is folklore and
+# the sources diverge widely (a sign Aizu's "grit" is loosely defined), so the
+# range is deliberately broad. tier C-estimated.
+meta:
+  type: natural
+  grading_system: none
+  phase: 2
+  default_source:
+    tier: C-estimated
+    ref: "Aizu grit-equivalent from community sources that disagree: historyrazors.wordpress.com (Fikira) ~3000-5000 (nakato, similar to Aoto), jnats.eu ~800-1500. No measured micron. Range spans both cited bands."
+    url: "https://historyrazors.wordpress.com/2017/05/08/nakato-%E2%86%92-shiage-toishi/"
+    verified: "2026-06-27"
+entries:
+  - id: jnat-aizu
+    label: "会津砥 (Aizu, medium natural)"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: midpoint, um: 9 }
+      spread: { kind: range, min: 3, max: 15 }
+    notes: "A nakatoishi (中砥, medium natural), coarser than any awasedo finisher, so it sits in a distinct cell from the Kyoto finisher band. Community grit-equivalent diverges sharply by source: ~3000-5000 (historyrazors.wordpress.com, Fikira, likening it to Aoto: https://historyrazors.wordpress.com/2017/05/08/nakato-%E2%86%92-shiage-toishi/) vs ~800-1500 (jnats.eu: https://jnats.eu/en/product-2/gorges/). The wide disagreement is the honest finding; Aizu's grit is loosely defined. Micron is our inference from the grit-equivalent spread, not measured. No single famous-finisher mine (Nakayama, Ozuku, etc.) has a distinct measured micron, so they stay folded into japanese-awasedo.yaml rather than getting their own rows."

@@ -1,0 +1,68 @@
+meta:
+  brand: Nano Hone
+  line: Diamond resin plate
+  type: diamond
+  grading_system: micron
+  phase: 2
+  default_source:
+    tier: B-manufacturer
+    ref: "Nano Hone diamond resin plate product pages (maker states micron, rejects grit numbers)"
+    url: "https://nanohone.com/products/nano-hone-diamond-resin-plate"
+    verified: "2026-06-29"
+entries:
+  - id: nanohone-200
+    label: "200 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 200 }
+      spread: { kind: none }
+    notes: "Maker states 200 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-100
+    label: "100 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 100 }
+      spread: { kind: none }
+    notes: "Maker states 100 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-50
+    label: "50 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 50 }
+      spread: { kind: none }
+    notes: "Maker states 50 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-25
+    label: "25 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 25 }
+      spread: { kind: none }
+    notes: "Maker states 25 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-10
+    label: "10 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 10 }
+      spread: { kind: none }
+    notes: "Maker states 10 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-3
+    label: "3 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 3 }
+      spread: { kind: none }
+    notes: "Maker states 3 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."
+  - id: nanohone-1
+    label: "1 micron"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 1 }
+      spread: { kind: none }
+    notes: "Maker states 1 micron; Nano Hone publishes microns only and rejects grit equivalence (retailer cross-refs exist but are not Nano Hone figures). No distribution published. Resin-bonded monocrystalline diamond."

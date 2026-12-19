@@ -1,0 +1,68 @@
+meta:
+  brand: ""
+  line: Aluminum-oxide bench/pedestal wheels
+  type: wheel
+  grading_system: fepa-f
+  phase: 2
+  default_source:
+    tier: A-standard
+    ref: "Bench-grinder wheel grit conforms to ANSI B74.12 / FEPA-F; micron is the FEPA-F d50 (makers publish no micron)"
+    url: "https://uama.org/abrasives-101/"
+    verified: "2026-06-29"
+entries:
+  - id: alox-wheel-46
+    label: "46 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 370 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Covers Norton 38A (white friable AlOx) and 3X (ceramic alumina), Rikon, Baldor, CGW WA. Coarse roughing."
+  - id: alox-wheel-60
+    label: "60 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 260 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Norton 38A/3X, Rikon, Baldor, CGW."
+  - id: alox-wheel-80
+    label: "80 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 185 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Norton 38A/3X, CGW."
+  - id: alox-wheel-100
+    label: "100 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 129 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Norton 38A/3X, CGW."
+  - id: alox-wheel-120
+    label: "120 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 109 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Norton 38A, Rikon, CGW."
+  - id: alox-wheel-150
+    label: "150 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 82 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Norton 38A toolroom."
+  - id: alox-wheel-220
+    label: "220 grit"
+    size:
+      measure: diameter
+      basis: effective-working
+      central: { stat: median, um: 58 }
+      spread: { kind: none }
+    notes: "ANSI B74.12 / FEPA-F (ISO 8486-1) bonded-abrasive grit; micron is the FEPA-F d50 median for that grit. Finest common bench grade; F230 and up cross into microgrit."
